@@ -1,19 +1,20 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-11-30T16:52+08:00",
+  "generated_at": "2026-12-01T20:37+08:00",
   "report_window": {
     "start_date": "2026-11-23",
     "end_date": "2026-11-29",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "国际品牌财报与渠道调整并行，本土体育消费政策与区域数据提供需求侧参照，儿童赛道直接证据有限。",
-    "week_in_one_paragraph": "本周On昂跑与Misto集团披露上季度业绩，显示国际运动品牌仍保持增长但分化；Nike在跑步门店与腰旗橄榄球签约上持续投入，迪卡侬加码广东门店；青海体育娱乐用品零售额高增与人民时评关注体育消费长效化，为需求侧提供政策与区域参照。儿童运动鞋仅有Nike配色讨论，直接产品证据有限。",
+    "weekly_thesis": "运动品牌财报与渠道调整并行，儿童运动消费需关注成人品牌下沉与区域消费升级信号。",
+    "week_in_one_paragraph": "本周On昂跑与FILA母公司披露上季度营收表现，DTC与多品牌组合受关注；Nike签约腰旗橄榄球运动员并回归Gyakusou跑步系列，同时调整上海跑步门店；迪卡侬加码广东门店，lululemon中国增速放缓。儿童运动领域直接证据有限，需从成人品牌渠道与产品动向中观察外溢影响。",
     "next_week_focus": [
-      "关注国际运动品牌财报是否披露儿童品类表现",
-      "跟踪Nike跑步门店与迪卡侬新店开业后的品类布局",
-      "观察体育消费政策是否延伸至儿童运动场景",
-      "补充儿童运动鞋服直接产品与渠道证据"
+      "跟踪On昂跑、FILA母公司财报后市场反应及儿童线影响",
+      "关注Nike跑步专营店开业后客流与儿童产品陈列",
+      "观察迪卡侬广州新店开业筹备及儿童品类布局",
+      "留意区域体育消费数据是否延伸至儿童运动品类",
+      "监测lululemon中国增速放缓后的促销或渠道调整"
     ]
   },
   "key_developments": [
@@ -65,7 +66,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "On昂跑Q3营收与DTC增长披露，反映国际运动品牌渠道结构变化。"
+      "editorial_reason": "On昂跑Q3营收与DTC增长披露，反映运动品牌直营渠道扩张趋势，对儿童渠道策略有参照意义。"
     },
     {
       "event_id": "evt_80040161794fae",
@@ -105,106 +106,97 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "FILA母公司Misto集团上季度营收增长，提供多品牌运营方财务参照。"
+      "editorial_reason": "FILA母公司Misto集团上季度营收增长，多品牌组合表现值得关注，与儿童运动服饰品牌竞争相关。"
     },
     {
-      "event_id": "evt_eae2dff83d01fd",
-      "title": "耐克打响反击战，新乐路新开门店专攻跑步，原址曾为上海NikeLab",
+      "event_id": "evt_21690b735274cb",
+      "title": "Nike 签约两届世界冠军戴安娜·弗洛雷斯，进一步壮大腰旗橄榄球运动员阵容— NIKE, Inc.",
       "category": "行业动态",
-      "event_family": "store_channel",
+      "event_family": "endorsement_partnership",
       "reporting_period": "",
       "brands": [
         "Nike"
       ],
-      "source": "上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT25kWm8zbkNXeUYwS0RzZTJsczFsREJLUTdnWkVEeVFGcW5KMTRKM0s0Z2ZOUGpMd0Q5X0dWMkZLVjJnU2syQlNTS043Sm50YnJDMVlWLWt4aTJKYmc?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT25kWm8zbkNXeUYwS0RzZTJsczFsREJLUTdnWkVEeVFGcW5KMTRKM0s0Z2ZOUGpMd0Q5X0dWMkZLVjJnU2syQlNTS043Sm50YnJDMVlWLWt4aTJKYmc?oc=5",
-      "published_at": "2026-11-29T21:02+08:00",
-      "published_date": "2026-11-29",
+      "source": "About Nike",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHR2SUJQOFl2XzEtemhHcVM3bWNjRXRsZzl1Nk9wQzlGcTFPSmYwOXhCeGZtTW1BajJBLUdHTlhkRThjenBJUzU3TVhwdzgtU2l3WVQyRjZrTTVjQTBfZFZoVGs4aEhxY1BkQTVOeTBhLUhBSUUxMVhkc2h2YUR3bU5QdXZlVmdVLUtxQ3BNRzdtZlhtYTFXVW16dVNxZnJ4S2FvV3k1NHltMlhFNEwzUEg0LXdudUVYcENoenRuYlh4VDZqYTBoRg?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHR2SUJQOFl2XzEtemhHcVM3bWNjRXRsZzl1Nk9wQzlGcTFPSmYwOXhCeGZtTW1BajJBLUdHTlhkRThjenBJUzU3TVhwdzgtU2l3WVQyRjZrTTVjQTBfZFZoVGs4aEhxY1BkQTVOeTBhLUhBSUUxMVhkc2h2YUR3bU5QdXZlVmdVLUtxQ3BNRzdtZlhtYTFXVW16dVNxZnJ4S2FvV3k1NHltMlhFNEwzUEg0LXdudUVYcENoenRuYlh4VDZqYTBoRg?oc=5",
+      "published_at": "2026-11-23T20:30+08:00",
+      "published_date": "2026-11-23",
       "status": "new",
-      "verification": "single_source",
-      "is_official": false,
+      "verification": "official_source",
+      "is_official": true,
       "source_count": 1,
       "direct_source_count": 0,
       "mention_count": 1,
-      "editorial_score": 44,
-      "selection_score": 51,
+      "editorial_score": 55,
+      "selection_score": 71,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_eae2dff83d01fd"
+        "evt_21690b735274cb"
       ],
       "evidence": [
         {
-          "item_id": "src_a398b0d6c6fc66",
-          "title": "耐克打响反击战，新乐路新开门店专攻跑步，原址曾为上海NikeLab",
-          "source": "上观新闻",
-          "source_tier": "tier_3",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT25kWm8zbkNXeUYwS0RzZTJsczFsREJLUTdnWkVEeVFGcW5KMTRKM0s0Z2ZOUGpMd0Q5X0dWMkZLVjJnU2syQlNTS043Sm50YnJDMVlWLWt4aTJKYmc?oc=5",
-          "published_at": "2026-11-29T21:02+08:00",
+          "item_id": "src_3f1657a2500510",
+          "title": "Nike 签约两届世界冠军戴安娜·弗洛雷斯，进一步壮大腰旗橄榄球运动员阵容— NIKE, Inc.",
+          "source": "About Nike",
+          "source_tier": "official",
+          "is_official": true,
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHR2SUJQOFl2XzEtemhHcVM3bWNjRXRsZzl1Nk9wQzlGcTFPSmYwOXhCeGZtTW1BajJBLUdHTlhkRThjenBJUzU3TVhwdzgtU2l3WVQyRjZrTTVjQTBfZFZoVGs4aEhxY1BkQTVOeTBhLUhBSUUxMVhkc2h2YUR3bU5QdXZlVmdVLUtxQ3BNRzdtZlhtYTFXVW16dVNxZnJ4S2FvV3k1NHltMlhFNEwzUEg0LXdudUVYcENoenRuYlh4VDZqYTBoRg?oc=5",
+          "published_at": "2026-11-23T20:30+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "Nike上海新开跑步专营门店，显示品牌以跑步品类强化线下体验。"
+      "editorial_reason": "Nike签约腰旗橄榄球世界冠军，加码新兴运动项目，可能影响儿童运动培训与装备需求方向。"
     },
     {
-      "event_id": "evt_36bf164fed57b6",
-      "title": "迪卡侬广州两新店预计12月底开业 持续深耕广东运动消费市场",
+      "event_id": "evt_ed27a3489b9d39",
+      "title": "Nike Gyakusou 重磅回归，挑战性能跑步的未来形态— NIKE, Inc.",
       "category": "行业动态",
-      "event_family": "store_channel",
+      "event_family": "industry_event",
       "reporting_period": "",
       "brands": [
-        "迪卡侬"
+        "Nike"
       ],
-      "source": "广州日报新花城",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVkU2gwNXJMU3dELWhGRVBndG5IbGxHb2hJaEhiTVljR0NGNFpKc2tqRm9hZk44bWlvWmR0Y1pTSy03Qmg5eTdBWWFMMjIyUEJHTno5UHZNN3VTOTczbkJ6MWlkYkFscFZPdVVUTFFLX185R2ZOUU8zQWtnX1BBYjlUV0FjUDYxSEE?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVkU2gwNXJMU3dELWhGRVBndG5IbGxHb2hJaEhiTVljR0NGNFpKc2tqRm9hZk44bWlvWmR0Y1pTSy03Qmg5eTdBWWFMMjIyUEJHTno5UHZNN3VTOTczbkJ6MWlkYkFscFZPdVVUTFFLX185R2ZOUU8zQWtnX1BBYjlUV0FjUDYxSEE?oc=5",
-      "published_at": "2026-11-29T12:53+08:00",
-      "published_date": "2026-11-29",
+      "source": "About Nike",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+      "published_at": "2026-11-26T13:47+08:00",
+      "published_date": "2026-11-26",
       "status": "new",
-      "verification": "multi_source",
-      "is_official": false,
-      "source_count": 2,
+      "verification": "official_source",
+      "is_official": true,
+      "source_count": 1,
       "direct_source_count": 0,
-      "mention_count": 2,
-      "editorial_score": 48,
-      "selection_score": 61,
+      "mention_count": 1,
+      "editorial_score": 54,
+      "selection_score": 70,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_36bf164fed57b6"
+        "evt_ed27a3489b9d39"
       ],
       "evidence": [
         {
-          "item_id": "src_5599ae699d0ebc",
-          "title": "迪卡侬深圳华强北店开业，持续深耕广东运动消费市场",
-          "source": "腾讯新闻",
-          "source_tier": "tier_3",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WVWhEYjR5NjZIelkxLUZVV0k0QmY4QS1hV1c4YkJuVEh2RlgzY1A2UGE3ZlI3VFVXQjRodTBHOWFxSkVZSWZzRVZ4ZFB4M2NlZjFhS013?oc=5",
-          "published_at": "2026-11-29T15:30+08:00",
-          "summary": ""
-        },
-        {
-          "item_id": "src_79b2c5eca0b0ab",
-          "title": "迪卡侬广州两新店预计12月底开业 持续深耕广东运动消费市场",
-          "source": "广州日报新花城",
-          "source_tier": "tier_3",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVkU2gwNXJMU3dELWhGRVBndG5IbGxHb2hJaEhiTVljR0NGNFpKc2tqRm9hZk44bWlvWmR0Y1pTSy03Qmg5eTdBWWFMMjIyUEJHTno5UHZNN3VTOTczbkJ6MWlkYkFscFZPdVVUTFFLX185R2ZOUU8zQWtnX1BBYjlUV0FjUDYxSEE?oc=5",
-          "published_at": "2026-11-29T12:53+08:00",
+          "item_id": "src_a0fd7369e646f3",
+          "title": "Nike Gyakusou 重磅回归，挑战性能跑步的未来形态— NIKE, Inc.",
+          "source": "About Nike",
+          "source_tier": "official",
+          "is_official": true,
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+          "published_at": "2026-11-26T13:47+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "迪卡侬广州两新店预计12月底开业，持续深耕广东运动消费市场。"
+      "editorial_reason": "Nike Gyakusou回归，性能跑步产品线更新，体现跑步品类创新节奏，对儿童跑鞋设计有间接参考。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "国际运动品牌财报与渠道信号",
-      "analysis": "On昂跑Q3营收9.3亿瑞士法郎、DTC销售额增长25%，Misto集团上季度营收同比增长3.4%至约55亿元。两则财报分别来自单品牌与多品牌运营方，显示国际运动品牌仍在增长，但DTC渠道与多品牌组合的节奏差异值得关注。对儿童事业部而言，可观察成人运动品牌渠道策略向童装线传导的可能性，但本周无直接儿童业务数据。",
+      "headline": "运动品牌财报与渠道策略调整",
+      "analysis": "On昂跑Q3营收9.3亿瑞士法郎且DTC销售额增长25%，显示直营渠道对品牌增长的拉动；FILA母公司Misto集团上季度营收同比增长3.4%至约55亿元，多品牌组合保持增长；lululemon中国市场营收增速降至4%，并计划三年投入910万做公益。三者共同反映运动品牌在华增长分化，直营与多品牌策略成为应对竞争的手段，对儿童运动品牌的渠道与品牌组合有参照意义。",
       "event_ids": [
         "evt_8f618feb54bb85",
-        "evt_80040161794fae"
+        "evt_80040161794fae",
+        "evt_7be16a102640a3"
       ],
       "evidence": [
         {
@@ -220,54 +212,61 @@
           "source": "华丽志",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCRHFBd3pKZmk2YU1uMk5wN1JIeFJuTGdTRlhiR0hyTkVhRFdPLWJVSnRfNG5IYzJZbzdCWmIxYW0?oc=5",
           "published_date": "2026-11-28"
+        },
+        {
+          "event_id": "evt_7be16a102640a3",
+          "title": "中国市场营收增速掉到4%，lululemon三年拿出910万做公益",
+          "source": "腾讯新闻",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NX014dmhOTVdVQUN1LU1SaFJqelByUmZiZGdwWVdjZVlsXzNpX3F6d0Q1dWktVU5sa0Y5RkxFem5XU0xpUDRHTmlQLW5tako4TnQzdzl3?oc=5",
+          "published_date": "2026-11-27"
         }
       ]
     },
     {
-      "headline": "线下门店与跑步场景投入",
-      "analysis": "Nike在上海新乐路开设跑步专营门店，原址曾为NikeLab；迪卡侬广州两新店预计12月底开业，持续深耕广东。两则事件均指向运动品牌以线下门店强化区域覆盖与场景体验。对儿童运动消费而言，门店形态变化可能影响家庭一站式购买路径，但本周证据未涉及儿童专区或童装陈列。",
+      "headline": "跑步品类创新与线下场景重构",
+      "analysis": "Nike Gyakusou系列回归，聚焦性能跑步未来形态；同时Nike在上海新乐路开设跑步专营门店，原址曾为NikeLab。两件事共同指向跑步品类从产品创新到线下场景的联动，品牌通过联名设计与专营店强化跑步心智，对儿童跑鞋产品设计与门店体验有间接启示。",
       "event_ids": [
-        "evt_eae2dff83d01fd",
-        "evt_36bf164fed57b6"
+        "evt_ed27a3489b9d39",
+        "evt_eae2dff83d01fd"
       ],
       "evidence": [
+        {
+          "event_id": "evt_ed27a3489b9d39",
+          "title": "Nike Gyakusou 重磅回归，挑战性能跑步的未来形态— NIKE, Inc.",
+          "source": "About Nike",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+          "published_date": "2026-11-26"
+        },
         {
           "event_id": "evt_eae2dff83d01fd",
           "title": "耐克打响反击战，新乐路新开门店专攻跑步，原址曾为上海NikeLab",
           "source": "上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT25kWm8zbkNXeUYwS0RzZTJsczFsREJLUTdnWkVEeVFGcW5KMTRKM0s0Z2ZOUGpMd0Q5X0dWMkZLVjJnU2syQlNTS043Sm50YnJDMVlWLWt4aTJKYmc?oc=5",
           "published_date": "2026-11-29"
-        },
+        }
+      ]
+    },
+    {
+      "headline": "大众运动渠道下沉与区域消费升温",
+      "analysis": "迪卡侬在广州两新店预计12月底开业，持续深耕广东运动消费市场；青海前10个月体育娱乐用品类零售额增长86.6%，显示区域升级类消费势头强劲。两者分别从渠道布局和消费数据反映运动消费向更广区域渗透，提示儿童运动品牌关注下沉市场门店机会与区域消费差异。",
+      "event_ids": [
+        "evt_36bf164fed57b6",
+        "evt_a1fd27f3cc5529"
+      ],
+      "evidence": [
         {
           "event_id": "evt_36bf164fed57b6",
           "title": "迪卡侬广州两新店预计12月底开业 持续深耕广东运动消费市场",
           "source": "广州日报新花城",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVkU2gwNXJMU3dELWhGRVBndG5IbGxHb2hJaEhiTVljR0NGNFpKc2tqRm9hZk44bWlvWmR0Y1pTSy03Qmg5eTdBWWFMMjIyUEJHTno5UHZNN3VTOTczbkJ6MWlkYkFscFZPdVVUTFFLX185R2ZOUU8zQWtnX1BBYjlUV0FjUDYxSEE?oc=5",
           "published_date": "2026-11-29"
-        }
-      ]
-    },
-    {
-      "headline": "体育消费需求侧的政策与区域信号",
-      "analysis": "青海省统计局数据显示前10个月体育娱乐用品类零售额增长86.6%，人民时评则讨论把体育“一阵火”变消费“长久热”。两者分别从区域数据和政策评论角度反映体育消费受到关注。需注意区域数据不代表全国热度，政策评论也不等同于具体品牌动作；对儿童事业部的启示在于关注家庭体育消费场景的持续政策环境。",
-      "event_ids": [
-        "evt_a1fd27f3cc5529",
-        "evt_15d1c04fd5d51b"
-      ],
-      "evidence": [
+        },
         {
           "event_id": "evt_a1fd27f3cc5529",
           "title": "【省统计局】前10个月青海升级类消费势头强劲体育娱乐用品类零售额增长86.6%-政务公开",
           "source": "青海省人民政府",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WNVBWYmN1YVRIQUJ3SlJEdEJWSjdSaHhrMWY3NHBKSjYyVlgySHA1LXJMN0RqWl9EaDViMmJUVHNkVEhOeU5Gam9FRVR6T1lmR1U5LTZOS29oTmpiTmtremh0NW90UEpkZWZOOHhPWko1Zw?oc=5",
           "published_date": "2026-11-23"
-        },
-        {
-          "event_id": "evt_15d1c04fd5d51b",
-          "title": "把体育“一阵火”变消费“长久热”（人民时评）",
-          "source": "人民网",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oS2k0ekdxaV84Ty0wNmc0dXRlQWx5Tm1INUJpT1NON1JGSl9lcS1yN19QS0g5dlVhN3I1N2JQSDJYRmRHUDZuVFNEd1doLVhpdlE2Y3ZQMU9kREJOVU5xbTB5a21QWndhWjZxdmM0LTd1REZpeE02WGEwNElVUlE?oc=5",
-          "published_date": "2026-11-27"
         }
       ]
     }
@@ -328,7 +327,7 @@
           "published_date": "2026-11-29"
         }
       ],
-      "editorial_reason": "Nike官方颂扬女性运动服饰，是本周唯一可核验的具体产品信息，可观察运动服饰性别叙事。"
+      "editorial_reason": "Nike官方发布颂扬女性运动服饰的Apparel系列，体现运动品牌对女性运动场景的持续投入，对儿童运动服饰性别化设计有参考价值。"
     }
   ],
   "competitor_channel": [
@@ -413,38 +412,38 @@
   ],
   "kids_consumer": [
     {
-      "event_id": "evt_6cb8d4938ca41a",
-      "title": "抖音电商发布2026双11十大经营案例：线上经营如何带动线下多重增量- 业界",
-      "category": "电商与平台",
-      "event_family": "platform_channel",
+      "event_id": "evt_a1fd27f3cc5529",
+      "title": "【省统计局】前10个月青海升级类消费势头强劲体育娱乐用品类零售额增长86.6%-政务公开",
+      "category": "行业动态",
+      "event_family": "industry_event",
       "reporting_period": "",
       "brands": [],
-      "source": "亿邦动力",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JYmtXN2FkSkEzNzl1bUsxbExsQXBRcGhNRHZtdlo0bFMyU1R4WVVrNHcxeDlSZUhZbTl1b1ZpY044emwtbjl3QXFNSV81dzNIVUhFRzJB?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JYmtXN2FkSkEzNzl1bUsxbExsQXBRcGhNRHZtdlo0bFMyU1R4WVVrNHcxeDlSZUhZbTl1b1ZpY044emwtbjl3QXFNSV81dzNIVUhFRzJB?oc=5",
-      "published_at": "2026-11-27T11:33+08:00",
-      "published_date": "2026-11-27",
+      "source": "青海省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WNVBWYmN1YVRIQUJ3SlJEdEJWSjdSaHhrMWY3NHBKSjYyVlgySHA1LXJMN0RqWl9EaDViMmJUVHNkVEhOeU5Gam9FRVR6T1lmR1U5LTZOS29oTmpiTmtremh0NW90UEpkZWZOOHhPWko1Zw?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WNVBWYmN1YVRIQUJ3SlJEdEJWSjdSaHhrMWY3NHBKSjYyVlgySHA1LXJMN0RqWl9EaDViMmJUVHNkVEhOeU5Gam9FRVR6T1lmR1U5LTZOS29oTmpiTmtremh0NW90UEpkZWZOOHhPWko1Zw?oc=5",
+      "published_at": "2026-11-23T07:18+08:00",
+      "published_date": "2026-11-23",
       "status": "new",
-      "verification": "single_source",
-      "is_official": false,
+      "verification": "official_source",
+      "is_official": true,
       "source_count": 1,
       "direct_source_count": 0,
       "mention_count": 1,
-      "editorial_score": 46,
-      "selection_score": 57,
+      "editorial_score": 52,
+      "selection_score": 73,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_6cb8d4938ca41a"
+        "evt_a1fd27f3cc5529"
       ],
       "evidence": [
         {
-          "item_id": "src_7404b0ceac014a",
-          "title": "抖音电商发布2026双11十大经营案例：线上经营如何带动线下多重增量- 业界",
-          "source": "亿邦动力",
-          "source_tier": "tier_2",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JYmtXN2FkSkEzNzl1bUsxbExsQXBRcGhNRHZtdlo0bFMyU1R4WVVrNHcxeDlSZUhZbTl1b1ZpY044emwtbjl3QXFNSV81dzNIVUhFRzJB?oc=5",
-          "published_at": "2026-11-27T11:33+08:00",
+          "item_id": "src_f2824a168ba948",
+          "title": "【省统计局】前10个月青海升级类消费势头强劲体育娱乐用品类零售额增长86.6%-政务公开",
+          "source": "青海省人民政府",
+          "source_tier": "official",
+          "is_official": true,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WNVBWYmN1YVRIQUJ3SlJEdEJWSjdSaHhrMWY3NHBKSjYyVlgySHA1LXJMN0RqWl9EaDViMmJUVHNkVEhOeU5Gam9FRVR6T1lmR1U5LTZOS29oTmpiTmtremh0NW90UEpkZWZOOHhPWko1Zw?oc=5",
+          "published_at": "2026-11-23T07:18+08:00",
           "summary": ""
         }
       ]
@@ -452,31 +451,20 @@
   ],
   "watchlist": [
     {
-      "title": "国际品牌财报后的渠道与产品策略",
+      "title": "运动品牌下沉市场门店拓展",
       "event_ids": [
-        "evt_8f618feb54bb85",
-        "evt_80040161794fae"
-      ],
-      "product_ids": [],
-      "reason": "观察DTC增长与多品牌运营方后续是否披露童装或儿童品类相关动作。"
-    },
-    {
-      "title": "运动品牌线下门店调整",
-      "event_ids": [
-        "evt_eae2dff83d01fd",
         "evt_36bf164fed57b6"
       ],
       "product_ids": [],
-      "reason": "关注新店开业后是否涉及儿童运动场景或家庭消费动线。"
+      "reason": "观察迪卡侬广州新店开业后是否带动周边儿童运动消费，以及其他品牌在广东的门店动作。"
     },
     {
-      "title": "体育消费政策与区域数据",
+      "title": "跑步品类联名与儿童线延伸",
       "event_ids": [
-        "evt_a1fd27f3cc5529",
-        "evt_15d1c04fd5d51b"
+        "evt_ed27a3489b9d39"
       ],
       "product_ids": [],
-      "reason": "跟踪后续是否出现全国性体育消费促进措施或儿童体育用品相关数据。"
+      "reason": "关注Nike Gyakusou等跑步联名系列是否延伸至儿童产品线，以及儿童跑鞋设计趋势。"
     }
   ],
   "tracking": {
@@ -529,7 +517,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "On昂跑Q3营收与DTC增长披露，反映国际运动品牌渠道结构变化。"
+        "editorial_reason": "On昂跑Q3营收与DTC增长披露，反映运动品牌直营渠道扩张趋势，对儿童渠道策略有参照意义。"
       },
       {
         "event_id": "evt_80040161794fae",
@@ -569,97 +557,87 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "FILA母公司Misto集团上季度营收增长，提供多品牌运营方财务参照。"
+        "editorial_reason": "FILA母公司Misto集团上季度营收增长，多品牌组合表现值得关注，与儿童运动服饰品牌竞争相关。"
       },
       {
-        "event_id": "evt_eae2dff83d01fd",
-        "title": "耐克打响反击战，新乐路新开门店专攻跑步，原址曾为上海NikeLab",
+        "event_id": "evt_21690b735274cb",
+        "title": "Nike 签约两届世界冠军戴安娜·弗洛雷斯，进一步壮大腰旗橄榄球运动员阵容— NIKE, Inc.",
         "category": "行业动态",
-        "event_family": "store_channel",
+        "event_family": "endorsement_partnership",
         "reporting_period": "",
         "brands": [
           "Nike"
         ],
-        "source": "上观新闻",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT25kWm8zbkNXeUYwS0RzZTJsczFsREJLUTdnWkVEeVFGcW5KMTRKM0s0Z2ZOUGpMd0Q5X0dWMkZLVjJnU2syQlNTS043Sm50YnJDMVlWLWt4aTJKYmc?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT25kWm8zbkNXeUYwS0RzZTJsczFsREJLUTdnWkVEeVFGcW5KMTRKM0s0Z2ZOUGpMd0Q5X0dWMkZLVjJnU2syQlNTS043Sm50YnJDMVlWLWt4aTJKYmc?oc=5",
-        "published_at": "2026-11-29T21:02+08:00",
-        "published_date": "2026-11-29",
+        "source": "About Nike",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHR2SUJQOFl2XzEtemhHcVM3bWNjRXRsZzl1Nk9wQzlGcTFPSmYwOXhCeGZtTW1BajJBLUdHTlhkRThjenBJUzU3TVhwdzgtU2l3WVQyRjZrTTVjQTBfZFZoVGs4aEhxY1BkQTVOeTBhLUhBSUUxMVhkc2h2YUR3bU5QdXZlVmdVLUtxQ3BNRzdtZlhtYTFXVW16dVNxZnJ4S2FvV3k1NHltMlhFNEwzUEg0LXdudUVYcENoenRuYlh4VDZqYTBoRg?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHR2SUJQOFl2XzEtemhHcVM3bWNjRXRsZzl1Nk9wQzlGcTFPSmYwOXhCeGZtTW1BajJBLUdHTlhkRThjenBJUzU3TVhwdzgtU2l3WVQyRjZrTTVjQTBfZFZoVGs4aEhxY1BkQTVOeTBhLUhBSUUxMVhkc2h2YUR3bU5QdXZlVmdVLUtxQ3BNRzdtZlhtYTFXVW16dVNxZnJ4S2FvV3k1NHltMlhFNEwzUEg0LXdudUVYcENoenRuYlh4VDZqYTBoRg?oc=5",
+        "published_at": "2026-11-23T20:30+08:00",
+        "published_date": "2026-11-23",
         "status": "new",
-        "verification": "single_source",
-        "is_official": false,
+        "verification": "official_source",
+        "is_official": true,
         "source_count": 1,
         "direct_source_count": 0,
         "mention_count": 1,
-        "editorial_score": 44,
-        "selection_score": 51,
+        "editorial_score": 55,
+        "selection_score": 71,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_eae2dff83d01fd"
+          "evt_21690b735274cb"
         ],
         "evidence": [
           {
-            "item_id": "src_a398b0d6c6fc66",
-            "title": "耐克打响反击战，新乐路新开门店专攻跑步，原址曾为上海NikeLab",
-            "source": "上观新闻",
-            "source_tier": "tier_3",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjT25kWm8zbkNXeUYwS0RzZTJsczFsREJLUTdnWkVEeVFGcW5KMTRKM0s0Z2ZOUGpMd0Q5X0dWMkZLVjJnU2syQlNTS043Sm50YnJDMVlWLWt4aTJKYmc?oc=5",
-            "published_at": "2026-11-29T21:02+08:00",
+            "item_id": "src_3f1657a2500510",
+            "title": "Nike 签约两届世界冠军戴安娜·弗洛雷斯，进一步壮大腰旗橄榄球运动员阵容— NIKE, Inc.",
+            "source": "About Nike",
+            "source_tier": "official",
+            "is_official": true,
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHR2SUJQOFl2XzEtemhHcVM3bWNjRXRsZzl1Nk9wQzlGcTFPSmYwOXhCeGZtTW1BajJBLUdHTlhkRThjenBJUzU3TVhwdzgtU2l3WVQyRjZrTTVjQTBfZFZoVGs4aEhxY1BkQTVOeTBhLUhBSUUxMVhkc2h2YUR3bU5QdXZlVmdVLUtxQ3BNRzdtZlhtYTFXVW16dVNxZnJ4S2FvV3k1NHltMlhFNEwzUEg0LXdudUVYcENoenRuYlh4VDZqYTBoRg?oc=5",
+            "published_at": "2026-11-23T20:30+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "Nike上海新开跑步专营门店，显示品牌以跑步品类强化线下体验。"
+        "editorial_reason": "Nike签约腰旗橄榄球世界冠军，加码新兴运动项目，可能影响儿童运动培训与装备需求方向。"
       },
       {
-        "event_id": "evt_36bf164fed57b6",
-        "title": "迪卡侬广州两新店预计12月底开业 持续深耕广东运动消费市场",
+        "event_id": "evt_ed27a3489b9d39",
+        "title": "Nike Gyakusou 重磅回归，挑战性能跑步的未来形态— NIKE, Inc.",
         "category": "行业动态",
-        "event_family": "store_channel",
+        "event_family": "industry_event",
         "reporting_period": "",
         "brands": [
-          "迪卡侬"
+          "Nike"
         ],
-        "source": "广州日报新花城",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVkU2gwNXJMU3dELWhGRVBndG5IbGxHb2hJaEhiTVljR0NGNFpKc2tqRm9hZk44bWlvWmR0Y1pTSy03Qmg5eTdBWWFMMjIyUEJHTno5UHZNN3VTOTczbkJ6MWlkYkFscFZPdVVUTFFLX185R2ZOUU8zQWtnX1BBYjlUV0FjUDYxSEE?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVkU2gwNXJMU3dELWhGRVBndG5IbGxHb2hJaEhiTVljR0NGNFpKc2tqRm9hZk44bWlvWmR0Y1pTSy03Qmg5eTdBWWFMMjIyUEJHTno5UHZNN3VTOTczbkJ6MWlkYkFscFZPdVVUTFFLX185R2ZOUU8zQWtnX1BBYjlUV0FjUDYxSEE?oc=5",
-        "published_at": "2026-11-29T12:53+08:00",
-        "published_date": "2026-11-29",
+        "source": "About Nike",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+        "published_at": "2026-11-26T13:47+08:00",
+        "published_date": "2026-11-26",
         "status": "new",
-        "verification": "multi_source",
-        "is_official": false,
-        "source_count": 2,
+        "verification": "official_source",
+        "is_official": true,
+        "source_count": 1,
         "direct_source_count": 0,
-        "mention_count": 2,
-        "editorial_score": 48,
-        "selection_score": 61,
+        "mention_count": 1,
+        "editorial_score": 54,
+        "selection_score": 70,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_36bf164fed57b6"
+          "evt_ed27a3489b9d39"
         ],
         "evidence": [
           {
-            "item_id": "src_5599ae699d0ebc",
-            "title": "迪卡侬深圳华强北店开业，持续深耕广东运动消费市场",
-            "source": "腾讯新闻",
-            "source_tier": "tier_3",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WVWhEYjR5NjZIelkxLUZVV0k0QmY4QS1hV1c4YkJuVEh2RlgzY1A2UGE3ZlI3VFVXQjRodTBHOWFxSkVZSWZzRVZ4ZFB4M2NlZjFhS013?oc=5",
-            "published_at": "2026-11-29T15:30+08:00",
-            "summary": ""
-          },
-          {
-            "item_id": "src_79b2c5eca0b0ab",
-            "title": "迪卡侬广州两新店预计12月底开业 持续深耕广东运动消费市场",
-            "source": "广州日报新花城",
-            "source_tier": "tier_3",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVTVkU2gwNXJMU3dELWhGRVBndG5IbGxHb2hJaEhiTVljR0NGNFpKc2tqRm9hZk44bWlvWmR0Y1pTSy03Qmg5eTdBWWFMMjIyUEJHTno5UHZNN3VTOTczbkJ6MWlkYkFscFZPdVVUTFFLX185R2ZOUU8zQWtnX1BBYjlUV0FjUDYxSEE?oc=5",
-            "published_at": "2026-11-29T12:53+08:00",
+            "item_id": "src_a0fd7369e646f3",
+            "title": "Nike Gyakusou 重磅回归，挑战性能跑步的未来形态— NIKE, Inc.",
+            "source": "About Nike",
+            "source_tier": "official",
+            "is_official": true,
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+            "published_at": "2026-11-26T13:47+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "迪卡侬广州两新店预计12月底开业，持续深耕广东运动消费市场。"
+        "editorial_reason": "Nike Gyakusou回归，性能跑步产品线更新，体现跑步品类创新节奏，对儿童跑鞋设计有间接参考。"
       }
     ],
     "follow_up_selected": [],
@@ -825,6 +803,46 @@
     },
     {
       "type": "event",
+      "id": "evt_21690b735274cb",
+      "title": "Nike 签约两届世界冠军戴安娜·弗洛雷斯，进一步壮大腰旗橄榄球运动员阵容— NIKE, Inc.",
+      "source": "About Nike",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHR2SUJQOFl2XzEtemhHcVM3bWNjRXRsZzl1Nk9wQzlGcTFPSmYwOXhCeGZtTW1BajJBLUdHTlhkRThjenBJUzU3TVhwdzgtU2l3WVQyRjZrTTVjQTBfZFZoVGs4aEhxY1BkQTVOeTBhLUhBSUUxMVhkc2h2YUR3bU5QdXZlVmdVLUtxQ3BNRzdtZlhtYTFXVW16dVNxZnJ4S2FvV3k1NHltMlhFNEwzUEg0LXdudUVYcENoenRuYlh4VDZqYTBoRg?oc=5",
+      "published_date": "2026-11-23"
+    },
+    {
+      "type": "event",
+      "id": "evt_ed27a3489b9d39",
+      "title": "Nike Gyakusou 重磅回归，挑战性能跑步的未来形态— NIKE, Inc.",
+      "source": "About Nike",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQmg1UkNfSWl2LXRab2xaTGRid0RjMGtfZVFUV0RtZHk3dVRhcGlFcUdLQlBJZlJGSWNwZjUwWWpEYnRLY2IyZnhFaF8tdnBWWFo5b1NwRDN5Q1A1OWlvbDZjV19OQnpmY0hnS3p4TQ?oc=5",
+      "published_date": "2026-11-26"
+    },
+    {
+      "type": "event",
+      "id": "evt_7be16a102640a3",
+      "title": "中国市场营收增速掉到4%，lululemon三年拿出910万做公益",
+      "source": "腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NX014dmhOTVdVQUN1LU1SaFJqelByUmZiZGdwWVdjZVlsXzNpX3F6d0Q1dWktVU5sa0Y5RkxFem5XU0xpUDRHTmlQLW5tako4TnQzdzl3?oc=5",
+      "published_date": "2026-11-27"
+    },
+    {
+      "type": "event",
+      "id": "evt_ab44663c4936c3",
+      "title": "被安踏收购3年，MAIA ACTIVE告别「少女时代」",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzMkVqbTJIOWNWUThNdV9sOFB6M1dQWW1XZWo2c0lFRm5QM3N6TVpWMVVFcUdyMTZETEZCQURSSHpfZnhuT1FaeS1sdi1ySm8?oc=5",
+      "published_date": "2026-11-27"
+    },
+    {
+      "type": "event",
+      "id": "evt_a1fd27f3cc5529",
+      "title": "【省统计局】前10个月青海升级类消费势头强劲体育娱乐用品类零售额增长86.6%-政务公开",
+      "source": "青海省人民政府",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WNVBWYmN1YVRIQUJ3SlJEdEJWSjdSaHhrMWY3NHBKSjYyVlgySHA1LXJMN0RqWl9EaDViMmJUVHNkVEhOeU5Gam9FRVR6T1lmR1U5LTZOS29oTmpiTmtremh0NW90UEpkZWZOOHhPWko1Zw?oc=5",
+      "published_date": "2026-11-23"
+    },
+    {
+      "type": "event",
       "id": "evt_eae2dff83d01fd",
       "title": "耐克打响反击战，新乐路新开门店专攻跑步，原址曾为上海NikeLab",
       "source": "上观新闻",
@@ -846,46 +864,6 @@
       "source": "腾讯新闻",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WVWhEYjR5NjZIelkxLUZVV0k0QmY4QS1hV1c4YkJuVEh2RlgzY1A2UGE3ZlI3VFVXQjRodTBHOWFxSkVZSWZzRVZ4ZFB4M2NlZjFhS013?oc=5",
       "published_date": "2026-11-29"
-    },
-    {
-      "type": "event",
-      "id": "evt_7be16a102640a3",
-      "title": "中国市场营收增速掉到4%，lululemon三年拿出910万做公益",
-      "source": "腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NX014dmhOTVdVQUN1LU1SaFJqelByUmZiZGdwWVdjZVlsXzNpX3F6d0Q1dWktVU5sa0Y5RkxFem5XU0xpUDRHTmlQLW5tako4TnQzdzl3?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "type": "event",
-      "id": "evt_ab44663c4936c3",
-      "title": "被安踏收购3年，MAIA ACTIVE告别「少女时代」",
-      "source": "36氪",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzMkVqbTJIOWNWUThNdV9sOFB6M1dQWW1XZWo2c0lFRm5QM3N6TVpWMVVFcUdyMTZETEZCQURSSHpfZnhuT1FaeS1sdi1ySm8?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "type": "event",
-      "id": "evt_6cb8d4938ca41a",
-      "title": "抖音电商发布2026双11十大经营案例：线上经营如何带动线下多重增量- 业界",
-      "source": "亿邦动力",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JYmtXN2FkSkEzNzl1bUsxbExsQXBRcGhNRHZtdlo0bFMyU1R4WVVrNHcxeDlSZUhZbTl1b1ZpY044emwtbjl3QXFNSV81dzNIVUhFRzJB?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "type": "event",
-      "id": "evt_a1fd27f3cc5529",
-      "title": "【省统计局】前10个月青海升级类消费势头强劲体育娱乐用品类零售额增长86.6%-政务公开",
-      "source": "青海省人民政府",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WNVBWYmN1YVRIQUJ3SlJEdEJWSjdSaHhrMWY3NHBKSjYyVlgySHA1LXJMN0RqWl9EaDViMmJUVHNkVEhOeU5Gam9FRVR6T1lmR1U5LTZOS29oTmpiTmtremh0NW90UEpkZWZOOHhPWko1Zw?oc=5",
-      "published_date": "2026-11-23"
-    },
-    {
-      "type": "event",
-      "id": "evt_15d1c04fd5d51b",
-      "title": "把体育“一阵火”变消费“长久热”（人民时评）",
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oS2k0ekdxaV84Ty0wNmc0dXRlQWx5Tm1INUJpT1NON1JGSl9lcS1yN19QS0g5dlVhN3I1N2JQSDJYRmRHUDZuVFNEd1doLVhpdlE2Y3ZQMU9kREJOVU5xbTB5a21QWndhWjZxdmM0LTd1REZpeE02WGEwNElVUlE?oc=5",
-      "published_date": "2026-11-27"
     },
     {
       "type": "product",
