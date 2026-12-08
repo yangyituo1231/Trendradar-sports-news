@@ -1,20 +1,20 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-12-07T16:47+08:00",
+  "generated_at": "2026-12-08T16:50+08:00",
   "report_window": {
     "start_date": "2026-11-30",
     "end_date": "2026-12-06",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "户外与跑步场景持续升温，儿童运动鞋出现新品信号，渠道与价格体系调整值得关注。",
-    "week_in_one_paragraph": "本周运动消费信息集中在户外与跑步场景：四川发布户外运动项目、上海体博会展示产业增量，得物户外品牌营收数据提供平台侧观察。品牌端，耐克调整线上奥莱渠道、续约上马，安踏官宣代言人并推进可持续合作。儿童运动鞋仅有耐克SB首个儿童鞋款一条明确新品信号。",
+    "weekly_thesis": "户外与跑步场景持续升温，平台与品牌加码专业渠道；儿童运动鞋出现新品信号，但证据有限需谨慎观察。",
+    "week_in_one_paragraph": "本周体育消费场景继续扩展：四川发布户外运动项目、上海体博会展示运动消费趋势，得物户外品牌营收数据受到关注；品牌端耐克调整线上奥莱渠道、续约上马，安踏官宣代言人并推进可持续合作；产品端萨洛蒙全球首发概念跑鞋，Nike SB推出首个儿童鞋款，为儿童品类提供新参照。",
     "next_week_focus": [
-      "户外运动项目发布后儿童户外鞋服是否有配套动作",
-      "耐克渠道调整是否引发运动品牌折扣渠道跟进",
-      "儿童运动鞋新品信号是否增多",
-      "跑步赛事营销对儿童跑步品类的传导",
-      "体博会运动消费趋势的后续解读"
+      "跟踪儿童运动鞋新品后续渠道与定价信息",
+      "观察户外运动项目落地对儿童户外品类的带动",
+      "关注耐克渠道调整后的价格体系变化",
+      "留意上海体博会运动消费趋势的后续解读",
+      "跟踪安踏代言人与可持续合作的后续传播"
     ]
   },
   "key_developments": [
@@ -54,83 +54,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "地方发布大规模户外运动项目，直接拓展体育消费场景，与儿童户外运动鞋服场景相关。"
-    },
-    {
-      "event_id": "evt_f8cb3f0fa60362",
-      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-      "category": "宏观与消费",
-      "event_family": "industry_event",
-      "reporting_period": "",
-      "brands": [],
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-      "published_at": "2026-12-04T10:14+08:00",
-      "published_date": "2026-12-04",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 50,
-      "selection_score": 64,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_f8cb3f0fa60362"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_1e5a574af27c66",
-          "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-          "source": "人民网",
-          "source_tier": "tier_1",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-          "published_at": "2026-12-04T10:14+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "上海体博会开幕并披露体育产业增加值，提供区域体育消费规模的宏观参照。"
-    },
-    {
-      "event_id": "evt_93a104d5d2e77a",
-      "title": "上海体博会呈现运动消费新趋势",
-      "category": "行业动态",
-      "event_family": "industry_event",
-      "reporting_period": "",
-      "brands": [],
-      "source": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-      "published_at": "2026-12-06T09:51+08:00",
-      "published_date": "2026-12-06",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 48,
-      "selection_score": 55,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_93a104d5d2e77a"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_535ce88b913e5b",
-          "title": "上海体博会呈现运动消费新趋势",
-          "source": "新华网",
-          "source_tier": "tier_1",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-          "published_at": "2026-12-06T09:51+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "体博会呈现运动消费新趋势，可作为观察品类需求变化的行业窗口。"
+      "editorial_reason": "地方发布大量户外运动项目，直接拓展体育消费场景，对儿童户外品类有场景参照意义。"
     },
     {
       "event_id": "evt_9317d71b221c28",
@@ -168,7 +92,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "得物户外品牌营收复合增长数据，反映平台户外品类供给与销售结构变化。"
+      "editorial_reason": "平台披露户外品牌营收复合增长与销售额翻倍信息，反映户外赛道在电商渠道的活跃度。"
     },
     {
       "event_id": "evt_e2c52d933ea626",
@@ -208,7 +132,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克关闭线上奥莱店，涉及渠道收权与价格体系重塑，对运动品牌渠道策略有参照意义。"
+      "editorial_reason": "耐克关闭线上奥莱店，涉及渠道收权与价格体系重塑，是品牌渠道策略调整的重要信号。"
     },
     {
       "event_id": "evt_847527de2d7f41",
@@ -248,7 +172,47 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克续约上海马拉松，跑步赛道品牌竞争加剧，关联跑步品类营销与产品布局。"
+      "editorial_reason": "耐克续约上海马拉松，跑步赛道竞争加剧，头部品牌持续绑定城市路跑赛事资源。"
+    },
+    {
+      "event_id": "evt_462211bbf44944",
+      "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
+      "category": "行业动态",
+      "event_family": "endorsement_partnership",
+      "reporting_period": "",
+      "brands": [
+        "安踏"
+      ],
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+      "published_at": "2026-12-06T19:48+08:00",
+      "published_date": "2026-12-06",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 44,
+      "selection_score": 51,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_462211bbf44944"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_c4fbc3b71a4818",
+          "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
+          "source": "36Kr",
+          "source_tier": "tier_3",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+          "published_at": "2026-12-06T19:48+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "安踏官宣游泳世界冠军为代言人，运动品牌继续以专业运动员强化品牌专业形象。"
     },
     {
       "event_id": "evt_5d16bc133721d7",
@@ -288,17 +252,97 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "安踏与恒隆地产达成集团级可持续发展合作，显示品牌与商业地产在渠道和ESG层面的联动。"
+      "editorial_reason": "安踏与恒隆地产达成集团级可持续发展战略合作，显示品牌在商业地产渠道推进可持续议题。"
+    },
+    {
+      "event_id": "evt_0f3ab4a114c4a1",
+      "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+      "category": "产品与科技",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [
+        "HOKA",
+        "迪桑特",
+        "凯乐石"
+      ],
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+      "published_at": "2026-12-02T20:02+08:00",
+      "published_date": "2026-12-02",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 47,
+      "selection_score": 59,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_0f3ab4a114c4a1"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_bd8bf2caa3fc16",
+          "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+          "source": "华丽志",
+          "source_tier": "tier_2",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+          "published_at": "2026-12-02T20:02+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "HOKA、迪桑特、凯乐石集中发布旗舰鞋款与跑山空间，户外跑步产品与场景竞争升温。"
+    },
+    {
+      "event_id": "evt_f8cb3f0fa60362",
+      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+      "category": "宏观与消费",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [],
+      "source": "人民网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+      "published_at": "2026-12-04T10:14+08:00",
+      "published_date": "2026-12-04",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 50,
+      "selection_score": 64,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_f8cb3f0fa60362"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_1e5a574af27c66",
+          "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+          "source": "人民网",
+          "source_tier": "tier_1",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+          "published_at": "2026-12-04T10:14+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "上海体博会开幕并披露体育产业增加值数据，提供区域体育消费规模的宏观参照。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "户外运动场景扩容与平台品类信号",
-      "analysis": "四川发布669个户外运动项目，上海体博会呈现运动消费新趋势，得物户外品牌营收复合年增长82%。三件事分别从地方项目供给、行业展会窗口和平台销售结构三个层面指向户外运动场景扩容。对儿童运动品牌而言，户外场景的持续丰富意味着儿童户外鞋服的使用场景和消费触点可能增加，但现有证据未提供儿童户外品类的具体销售数据，需谨慎判断。",
+      "headline": "户外运动场景与平台渠道同步扩张",
+      "analysis": "四川发布669个户外运动项目，得物披露户外品牌营收复合增长82%、近三成品牌今年销售额翻倍，HOKA、迪桑特、凯乐石集中发布旗舰鞋款与跑山空间。三件事分别从场景供给、平台渠道和品牌产品端指向同一变化：户外运动消费的基础设施与专业供给正在同步加密，儿童户外场景也可能随之获得更多线下入口。",
       "event_ids": [
         "evt_599bf1d466b13c",
         "evt_9317d71b221c28",
-        "evt_93a104d5d2e77a"
+        "evt_0f3ab4a114c4a1"
       ],
       "evidence": [
         {
@@ -316,17 +360,17 @@
           "published_date": "2026-12-04"
         },
         {
-          "event_id": "evt_93a104d5d2e77a",
-          "title": "上海体博会呈现运动消费新趋势",
-          "source": "新华网",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-          "published_date": "2026-12-06"
+          "event_id": "evt_0f3ab4a114c4a1",
+          "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+          "source": "华丽志",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+          "published_date": "2026-12-02"
         }
       ]
     },
     {
-      "headline": "头部品牌渠道与专业资源调整",
-      "analysis": "耐克关闭线上奥莱店，意在收权渠道、重塑价格体系；同时续约上海马拉松，继续绑定跑步赛事资源。安踏则官宣游泳世界冠军为代言人，加码专业运动背书。头部品牌在渠道管控和专业资源上的动作，反映运动品牌竞争从铺货转向价格秩序与专业心智。对儿童运动品牌，成人专业资源可向下延展，但需关注渠道价格体系对童装童鞋的传导。",
+      "headline": "头部品牌渠道与赛事资源再配置",
+      "analysis": "耐克关闭线上奥莱店，意在收拢渠道、重塑价格体系；同时续约上海马拉松，继续绑定城市路跑赛事。安踏则官宣游泳世界冠军为代言人，以专业运动员强化品牌形象。头部品牌在渠道控制、赛事资源和专业背书三个维度同时加码，说明运动品牌竞争正从单一产品转向渠道与专业资源的系统化配置。",
       "event_ids": [
         "evt_e2c52d933ea626",
         "evt_847527de2d7f41",
@@ -352,6 +396,30 @@
           "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
           "source": "36Kr",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+          "published_date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "headline": "体育消费的宏观场景与产业数据",
+      "analysis": "上海体博会开幕，披露上海体育产业增加值突破1100亿元，并呈现运动消费新趋势。两篇报道共同显示，体博会既是产业规模的展示窗口，也是运动消费趋势的观察场。对儿童运动品类而言，这意味着体育消费的政策与场景支持仍在延续，但具体品类机会需结合后续终端数据判断。",
+      "event_ids": [
+        "evt_f8cb3f0fa60362",
+        "evt_93a104d5d2e77a"
+      ],
+      "evidence": [
+        {
+          "event_id": "evt_f8cb3f0fa60362",
+          "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+          "source": "人民网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+          "published_date": "2026-12-04"
+        },
+        {
+          "event_id": "evt_93a104d5d2e77a",
+          "title": "上海体博会呈现运动消费新趋势",
+          "source": "新华网",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
           "published_date": "2026-12-06"
         }
       ]
@@ -415,7 +483,7 @@
           "published_date": "2026-12-06"
         }
       ],
-      "editorial_reason": "耐克SB推出首个儿童鞋款Day One，是本周唯一明确的儿童运动鞋新品信号，值得关注其品类延伸逻辑。"
+      "editorial_reason": "Nike SB推出首个儿童鞋款Day One，是本周少有的直接面向儿童运动鞋的产品信号，值得关注其设计取向。"
     }
   ],
   "competitor_channel": [
@@ -460,29 +528,30 @@
   "kids_consumer": [],
   "watchlist": [
     {
-      "title": "儿童户外运动场景供给",
-      "event_ids": [
-        "evt_599bf1d466b13c",
-        "evt_36ffe55b314b61"
-      ],
-      "product_ids": [],
-      "reason": "观察地方户外项目落地后，儿童户外运动鞋服是否出现配套活动或渠道动作。"
-    },
-    {
-      "title": "运动品牌渠道价格秩序",
-      "event_ids": [
-        "evt_e2c52d933ea626"
-      ],
-      "product_ids": [],
-      "reason": "关注耐克关闭线上奥莱后，其他运动品牌是否跟进调整折扣渠道与价格体系。"
-    },
-    {
       "title": "儿童运动鞋新品动向",
       "event_ids": [],
       "product_ids": [
         "prd_b6c34678f19484"
       ],
-      "reason": "跟踪耐克SB儿童鞋款后续上市信息，以及是否引发其他品牌儿童品类跟进。"
+      "reason": "观察Nike SB儿童鞋款后续是否有更多配色、渠道或定价信息，评估其对儿童运动鞋市场的参照意义。"
+    },
+    {
+      "title": "户外场景对儿童品类的带动",
+      "event_ids": [
+        "evt_599bf1d466b13c",
+        "evt_9317d71b221c28"
+      ],
+      "product_ids": [],
+      "reason": "跟踪四川户外项目落地与得物户外品牌增长是否延伸至儿童户外鞋服，关注平台端儿童户外供给变化。"
+    },
+    {
+      "title": "品牌渠道调整与赛事绑定",
+      "event_ids": [
+        "evt_e2c52d933ea626",
+        "evt_847527de2d7f41"
+      ],
+      "product_ids": [],
+      "reason": "观察耐克渠道收权与上马续约后，跑步品类在赛事营销和价格体系上的后续动作。"
     }
   ],
   "tracking": {
@@ -523,83 +592,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "地方发布大规模户外运动项目，直接拓展体育消费场景，与儿童户外运动鞋服场景相关。"
-      },
-      {
-        "event_id": "evt_f8cb3f0fa60362",
-        "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-        "category": "宏观与消费",
-        "event_family": "industry_event",
-        "reporting_period": "",
-        "brands": [],
-        "source": "人民网",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-        "published_at": "2026-12-04T10:14+08:00",
-        "published_date": "2026-12-04",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 50,
-        "selection_score": 64,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_f8cb3f0fa60362"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_1e5a574af27c66",
-            "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-            "source": "人民网",
-            "source_tier": "tier_1",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-            "published_at": "2026-12-04T10:14+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "上海体博会开幕并披露体育产业增加值，提供区域体育消费规模的宏观参照。"
-      },
-      {
-        "event_id": "evt_93a104d5d2e77a",
-        "title": "上海体博会呈现运动消费新趋势",
-        "category": "行业动态",
-        "event_family": "industry_event",
-        "reporting_period": "",
-        "brands": [],
-        "source": "新华网",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-        "published_at": "2026-12-06T09:51+08:00",
-        "published_date": "2026-12-06",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 48,
-        "selection_score": 55,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_93a104d5d2e77a"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_535ce88b913e5b",
-            "title": "上海体博会呈现运动消费新趋势",
-            "source": "新华网",
-            "source_tier": "tier_1",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-            "published_at": "2026-12-06T09:51+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "体博会呈现运动消费新趋势，可作为观察品类需求变化的行业窗口。"
+        "editorial_reason": "地方发布大量户外运动项目，直接拓展体育消费场景，对儿童户外品类有场景参照意义。"
       },
       {
         "event_id": "evt_9317d71b221c28",
@@ -637,7 +630,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "得物户外品牌营收复合增长数据，反映平台户外品类供给与销售结构变化。"
+        "editorial_reason": "平台披露户外品牌营收复合增长与销售额翻倍信息，反映户外赛道在电商渠道的活跃度。"
       },
       {
         "event_id": "evt_e2c52d933ea626",
@@ -677,7 +670,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克关闭线上奥莱店，涉及渠道收权与价格体系重塑，对运动品牌渠道策略有参照意义。"
+        "editorial_reason": "耐克关闭线上奥莱店，涉及渠道收权与价格体系重塑，是品牌渠道策略调整的重要信号。"
       },
       {
         "event_id": "evt_847527de2d7f41",
@@ -717,7 +710,47 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克续约上海马拉松，跑步赛道品牌竞争加剧，关联跑步品类营销与产品布局。"
+        "editorial_reason": "耐克续约上海马拉松，跑步赛道竞争加剧，头部品牌持续绑定城市路跑赛事资源。"
+      },
+      {
+        "event_id": "evt_462211bbf44944",
+        "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
+        "category": "行业动态",
+        "event_family": "endorsement_partnership",
+        "reporting_period": "",
+        "brands": [
+          "安踏"
+        ],
+        "source": "36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+        "published_at": "2026-12-06T19:48+08:00",
+        "published_date": "2026-12-06",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 44,
+        "selection_score": 51,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_462211bbf44944"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_c4fbc3b71a4818",
+            "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
+            "source": "36Kr",
+            "source_tier": "tier_3",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+            "published_at": "2026-12-06T19:48+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "安踏官宣游泳世界冠军为代言人，运动品牌继续以专业运动员强化品牌专业形象。"
       },
       {
         "event_id": "evt_5d16bc133721d7",
@@ -757,7 +790,87 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "安踏与恒隆地产达成集团级可持续发展合作，显示品牌与商业地产在渠道和ESG层面的联动。"
+        "editorial_reason": "安踏与恒隆地产达成集团级可持续发展战略合作，显示品牌在商业地产渠道推进可持续议题。"
+      },
+      {
+        "event_id": "evt_0f3ab4a114c4a1",
+        "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+        "category": "产品与科技",
+        "event_family": "industry_event",
+        "reporting_period": "",
+        "brands": [
+          "HOKA",
+          "迪桑特",
+          "凯乐石"
+        ],
+        "source": "华丽志",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+        "published_at": "2026-12-02T20:02+08:00",
+        "published_date": "2026-12-02",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 47,
+        "selection_score": 59,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_0f3ab4a114c4a1"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_bd8bf2caa3fc16",
+            "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+            "source": "华丽志",
+            "source_tier": "tier_2",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+            "published_at": "2026-12-02T20:02+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "HOKA、迪桑特、凯乐石集中发布旗舰鞋款与跑山空间，户外跑步产品与场景竞争升温。"
+      },
+      {
+        "event_id": "evt_f8cb3f0fa60362",
+        "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+        "category": "宏观与消费",
+        "event_family": "industry_event",
+        "reporting_period": "",
+        "brands": [],
+        "source": "人民网",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+        "published_at": "2026-12-04T10:14+08:00",
+        "published_date": "2026-12-04",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 50,
+        "selection_score": 64,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_f8cb3f0fa60362"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_1e5a574af27c66",
+            "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+            "source": "人民网",
+            "source_tier": "tier_1",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+            "published_at": "2026-12-04T10:14+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "上海体博会开幕并披露体育产业增加值数据，提供区域体育消费规模的宏观参照。"
       }
     ],
     "follow_up_selected": [],
@@ -907,22 +1020,6 @@
     },
     {
       "type": "event",
-      "id": "evt_f8cb3f0fa60362",
-      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-      "published_date": "2026-12-04"
-    },
-    {
-      "type": "event",
-      "id": "evt_93a104d5d2e77a",
-      "title": "上海体博会呈现运动消费新趋势",
-      "source": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
-      "published_date": "2026-12-06"
-    },
-    {
-      "type": "event",
       "id": "evt_9317d71b221c28",
       "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
       "source": "亿邦动力",
@@ -947,11 +1044,35 @@
     },
     {
       "type": "event",
+      "id": "evt_462211bbf44944",
+      "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+      "published_date": "2026-12-06"
+    },
+    {
+      "type": "event",
       "id": "evt_5d16bc133721d7",
       "title": "安踏集团与恒隆地产达成集团级可持续发展战略合作",
       "source": "华丽志",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
       "published_date": "2026-12-02"
+    },
+    {
+      "type": "event",
+      "id": "evt_0f3ab4a114c4a1",
+      "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+      "published_date": "2026-12-02"
+    },
+    {
+      "type": "event",
+      "id": "evt_f8cb3f0fa60362",
+      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+      "source": "人民网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+      "published_date": "2026-12-04"
     },
     {
       "type": "event",
@@ -963,10 +1084,10 @@
     },
     {
       "type": "event",
-      "id": "evt_462211bbf44944",
-      "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+      "id": "evt_93a104d5d2e77a",
+      "title": "上海体博会呈现运动消费新趋势",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
       "published_date": "2026-12-06"
     },
     {
@@ -986,13 +1107,13 @@
     "raw_event_count": 19,
     "coalesced_event_count": 19,
     "eligible_event_count": 19,
-    "selected_event_count": 7,
+    "selected_event_count": 8,
     "raw_product_count": 15,
     "product_lead_count": 15,
     "eligible_product_count": 3,
     "selected_product_count": 1,
     "conflict_count": 0,
-    "source_link_count": 10,
+    "source_link_count": 11,
     "selected_event_direct_link_count": 0,
     "selected_product_direct_link_count": 0,
     "event_rejections": {},
@@ -1010,7 +1131,7 @@
       "户外与场景": 3
     },
     "selected_status": {
-      "new": 7
+      "new": 8
     },
     "quality_notes": [
       "AI只能返回已有event_id/product_id，原始标题、日期、来源和链接由程序回填。",
