@@ -1,97 +1,60 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-12-10T19:48+08:00",
+  "generated_at": "2026-12-11T20:32+08:00",
   "report_window": {
     "start_date": "2026-11-30",
     "end_date": "2026-12-06",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "户外与跑步场景持续升温，平台与品牌加码专业渠道；儿童运动鞋出现新品信号，但证据有限需谨慎观察。",
-    "week_in_one_paragraph": "本周体育消费场景继续扩展：四川发布户外运动项目、上海体博会展示运动消费趋势；得物户外品牌营收数据反映平台户外赛道活跃；耐克关闭线上奥莱店、续约上马，显示渠道与跑步资源竞争；安踏签约游泳代言人、与恒隆合作可持续战略；儿童运动鞋仅Nike SB推出首个儿童鞋款，信息价值突出但证据单一。",
+    "weekly_thesis": "户外运动场景与儿童运动鞋供给同步升温，平台户外品牌增长与品牌渠道调整值得关注。",
+    "week_in_one_paragraph": "本周波司登中期营收突破90亿元并继续双聚焦，耐克关闭线上奥莱店收拢渠道，得物户外品牌营收复合增长82%；四川发布669个户外运动项目、上海体博会展示运动消费新趋势，儿童运动鞋出现Nike SB首个儿童鞋款，户外与儿童运动场景供给持续丰富。",
     "next_week_focus": [
-      "跟踪儿童运动鞋新品后续信息",
-      "观察户外运动项目落地对儿童场景的带动",
-      "关注运动品牌渠道调整是否扩散",
-      "留意跑步赛事资源竞争对儿童跑步产品的影响"
+      "跟踪四川户外运动项目落地对儿童户外鞋服的场景带动",
+      "观察耐克渠道收权后运动品牌折扣渠道是否跟进调整",
+      "关注得物户外品牌增长数据后续是否有更多平台披露",
+      "留意儿童运动鞋新品及儿童户外鞋供给变化",
+      "跟踪上海体博会运动消费趋势的后续报道"
     ]
   },
   "key_developments": [
     {
-      "event_id": "evt_599bf1d466b13c",
-      "title": "拓展体育消费新场景 四川发布669个户外运动项目",
-      "category": "产品与科技",
-      "event_family": "macro_data",
-      "reporting_period": "",
-      "brands": [],
-      "source": "央视网",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
-      "published_at": "2026-12-04T11:42+08:00",
-      "published_date": "2026-12-04",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 57,
-      "selection_score": 69,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_599bf1d466b13c"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_e0d633c0c67bd0",
-          "title": "拓展体育消费新场景 四川发布669个户外运动项目",
-          "source": "央视网",
-          "source_tier": "tier_1",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
-          "published_at": "2026-12-04T11:42+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "四川发布669个户外运动项目，直接拓展体育消费新场景，对儿童户外产品场景有间接参考价值。"
-    },
-    {
-      "event_id": "evt_9317d71b221c28",
-      "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
-      "category": "电商与平台",
+      "event_id": "evt_f8c7e9a9179a71",
+      "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+      "category": "品牌与公司",
       "event_family": "financial_results",
-      "reporting_period": "",
+      "reporting_period": "2026_h1",
       "brands": [],
-      "source": "亿邦动力",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
-      "published_at": "2026-12-04T10:39+08:00",
-      "published_date": "2026-12-04",
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+      "published_at": "2026-12-03T20:39+08:00",
+      "published_date": "2026-12-03",
       "status": "new",
       "verification": "single_source",
       "is_official": false,
       "source_count": 1,
       "direct_source_count": 0,
       "mention_count": 1,
-      "editorial_score": 50,
-      "selection_score": 66,
+      "editorial_score": 63,
+      "selection_score": 79,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_9317d71b221c28"
+        "evt_f8c7e9a9179a71"
       ],
       "evidence": [
         {
-          "item_id": "src_7ba1483bbcbf89",
-          "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
-          "source": "亿邦动力",
+          "item_id": "src_c894a09e546bbe",
+          "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+          "source": "华丽志",
           "source_tier": "tier_2",
           "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
-          "published_at": "2026-12-04T10:39+08:00",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+          "published_at": "2026-12-03T20:39+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "得物户外品牌营收复合增长数据，反映平台户外赛道活跃度，为渠道观察提供参考。"
+      "editorial_reason": "波司登上半财年营收首次突破90亿元，继续锚定双聚焦战略，反映头部品牌在户外与羽绒赛道的规模韧性。"
     },
     {
       "event_id": "evt_e2c52d933ea626",
@@ -131,61 +94,133 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克关闭线上奥莱店，渠道收权重塑价格体系，对运动品牌渠道策略有警示意义。"
+      "editorial_reason": "耐克关闭线上奥莱店，渠道收权重塑价格体系，对运动品牌折扣渠道管理具有参照意义。"
     },
     {
-      "event_id": "evt_847527de2d7f41",
-      "title": "耐克续约上马，跑步赛道竞争火药味十足",
-      "category": "行业动态",
-      "event_family": "industry_event",
+      "event_id": "evt_9317d71b221c28",
+      "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
+      "category": "电商与平台",
+      "event_family": "financial_results",
       "reporting_period": "",
-      "brands": [
-        "Nike"
-      ],
-      "source": "界面新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-      "published_at": "2026-12-05T22:33+08:00",
-      "published_date": "2026-12-05",
+      "brands": [],
+      "source": "亿邦动力",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
+      "published_at": "2026-12-04T10:39+08:00",
+      "published_date": "2026-12-04",
       "status": "new",
       "verification": "single_source",
       "is_official": false,
       "source_count": 1,
       "direct_source_count": 0,
       "mention_count": 1,
-      "editorial_score": 43,
-      "selection_score": 50,
+      "editorial_score": 50,
+      "selection_score": 66,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_847527de2d7f41"
+        "evt_9317d71b221c28"
       ],
       "evidence": [
         {
-          "item_id": "src_c1c3811d42d17c",
-          "title": "耐克续约上马，跑步赛道竞争火药味十足",
-          "source": "界面新闻",
+          "item_id": "src_7ba1483bbcbf89",
+          "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
+          "source": "亿邦动力",
           "source_tier": "tier_2",
           "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-          "published_at": "2026-12-05T22:33+08:00",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
+          "published_at": "2026-12-04T10:39+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克续约上马，跑步赛道竞争加剧，显示头部品牌对路跑资源的持续投入。"
+      "editorial_reason": "得物户外品牌营收复合年增长82%，近三成品牌今年销售额翻倍，显示户外品类在潮流电商平台的增长动能。"
     },
     {
-      "event_id": "evt_462211bbf44944",
-      "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-      "category": "行业动态",
-      "event_family": "endorsement_partnership",
+      "event_id": "evt_599bf1d466b13c",
+      "title": "拓展体育消费新场景 四川发布669个户外运动项目",
+      "category": "产品与科技",
+      "event_family": "macro_data",
       "reporting_period": "",
-      "brands": [
-        "安踏"
+      "brands": [],
+      "source": "央视网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
+      "published_at": "2026-12-04T11:42+08:00",
+      "published_date": "2026-12-04",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 57,
+      "selection_score": 69,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_599bf1d466b13c"
       ],
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-      "published_at": "2026-12-06T19:48+08:00",
+      "evidence": [
+        {
+          "item_id": "src_e0d633c0c67bd0",
+          "title": "拓展体育消费新场景 四川发布669个户外运动项目",
+          "source": "央视网",
+          "source_tier": "tier_1",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
+          "published_at": "2026-12-04T11:42+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "四川发布669个户外运动项目，拓展体育消费新场景，为户外鞋服与儿童户外活动提供场景增量。"
+    },
+    {
+      "event_id": "evt_f8cb3f0fa60362",
+      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+      "category": "宏观与消费",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [],
+      "source": "人民网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+      "published_at": "2026-12-04T10:14+08:00",
+      "published_date": "2026-12-04",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 50,
+      "selection_score": 64,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_f8cb3f0fa60362"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_1e5a574af27c66",
+          "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+          "source": "人民网",
+          "source_tier": "tier_1",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+          "published_at": "2026-12-04T10:14+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "上海体博会开幕，上海体育产业增加值突破1100亿元，体现区域体育消费规模与产业活跃度。"
+    },
+    {
+      "event_id": "evt_93a104d5d2e77a",
+      "title": "上海体博会呈现运动消费新趋势",
+      "category": "行业动态",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [],
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+      "published_at": "2026-12-06T09:51+08:00",
       "published_date": "2026-12-06",
       "status": "new",
       "verification": "single_source",
@@ -193,25 +228,25 @@
       "source_count": 1,
       "direct_source_count": 0,
       "mention_count": 1,
-      "editorial_score": 44,
-      "selection_score": 51,
+      "editorial_score": 48,
+      "selection_score": 55,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_462211bbf44944"
+        "evt_93a104d5d2e77a"
       ],
       "evidence": [
         {
-          "item_id": "src_c4fbc3b71a4818",
-          "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-          "source": "36Kr",
-          "source_tier": "tier_3",
+          "item_id": "src_535ce88b913e5b",
+          "title": "上海体博会呈现运动消费新趋势",
+          "source": "新华网",
+          "source_tier": "tier_1",
           "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-          "published_at": "2026-12-06T19:48+08:00",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+          "published_at": "2026-12-06T09:51+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "安踏签约游泳世界冠军，品牌代言策略向游泳品类延伸，反映细分运动资源争夺。"
+      "editorial_reason": "上海体博会呈现运动消费新趋势，与产业增加值数据形成呼应，有助于观察消费端变化方向。"
     },
     {
       "event_id": "evt_5d16bc133721d7",
@@ -251,54 +286,17 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "安踏与恒隆达成集团级可持续发展合作，头部品牌在商业地产渠道推进ESG合作。"
-    },
-    {
-      "event_id": "evt_f8cb3f0fa60362",
-      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-      "category": "宏观与消费",
-      "event_family": "industry_event",
-      "reporting_period": "",
-      "brands": [],
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-      "published_at": "2026-12-04T10:14+08:00",
-      "published_date": "2026-12-04",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 50,
-      "selection_score": 64,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_f8cb3f0fa60362"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_1e5a574af27c66",
-          "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-          "source": "人民网",
-          "source_tier": "tier_1",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-          "published_at": "2026-12-04T10:14+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "上海体博会开幕，体育产业增加值数据提供宏观消费背景，与运动消费趋势相关。"
+      "editorial_reason": "安踏与恒隆地产达成集团级可持续发展战略合作，显示头部品牌在商业渠道与可持续议题上的联动。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "户外运动场景与平台渠道同步升温",
-      "analysis": "四川发布669个户外运动项目，从供给端拓展体育消费场景；得物户外品牌营收复合年增长82%，近三成品牌今年销售额翻倍，显示平台户外赛道活跃。两者共同指向户外运动消费场景与线上渠道的同步扩展，对儿童户外产品线有场景参照意义，但需注意得物数据为平台口径，不代表整体市场热度。",
+      "headline": "户外运动场景与消费平台同步升温",
+      "analysis": "四川发布669个户外运动项目，上海体博会开幕且体育产业增加值突破1100亿元，得物户外品牌营收复合年增长82%。三件事分别从项目供给、区域产业和平台销售侧指向户外运动消费场景扩张，说明户外不再只是品牌营销话题，而是与地方项目、展会平台和电商渠道形成联动，儿童户外鞋服可关注场景落地带来的需求外溢。",
       "event_ids": [
         "evt_599bf1d466b13c",
-        "evt_9317d71b221c28"
+        "evt_9317d71b221c28",
+        "evt_f8cb3f0fa60362"
       ],
       "evidence": [
         {
@@ -314,47 +312,38 @@
           "source": "亿邦动力",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
           "published_date": "2026-12-04"
+        },
+        {
+          "event_id": "evt_f8cb3f0fa60362",
+          "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+          "source": "人民网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+          "published_date": "2026-12-04"
         }
       ]
     },
     {
-      "headline": "头部品牌渠道与跑步资源竞争加剧",
-      "analysis": "耐克关闭线上奥莱店，意在收拢渠道、重塑价格体系；同时续约上海马拉松，加码跑步赛道资源。两件事共同反映头部品牌在渠道管控与赛事资源上的双重投入，跑步赛道竞争火药味十足，对儿童运动品牌的渠道策略与赛事营销有参照价值。",
+      "headline": "头部运动品牌渠道与战略调整并行",
+      "analysis": "波司登上半财年营收首次突破90亿元并继续双聚焦，耐克关闭线上奥莱店以收拢渠道、重塑价格体系，安踏与恒隆地产达成集团级可持续发展战略合作。三者分别体现规模增长、渠道治理和商业地产协同，反映头部品牌在增长同时更重视渠道秩序与可持续合作，对儿童运动品牌的渠道管理有参考价值。",
       "event_ids": [
+        "evt_f8c7e9a9179a71",
         "evt_e2c52d933ea626",
-        "evt_847527de2d7f41"
+        "evt_5d16bc133721d7"
       ],
       "evidence": [
+        {
+          "event_id": "evt_f8c7e9a9179a71",
+          "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+          "source": "华丽志",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+          "published_date": "2026-12-03"
+        },
         {
           "event_id": "evt_e2c52d933ea626",
           "title": "耐克关闭线上奥莱店，渠道收权重塑品牌价格体系",
           "source": "澎湃新闻",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxV3lDY2QyLUVNaGMxcDJDNVF0VVlKWF9jckwxNmtRY0ZqZ0ZGX3dHdjdqU2ZlLVFOaVdGZzg4TjlvV2pWa1Iwb1ZkZGo5NzZJclVsM3l3NFZicjZDemJScA?oc=5",
           "published_date": "2026-12-03"
-        },
-        {
-          "event_id": "evt_847527de2d7f41",
-          "title": "耐克续约上马，跑步赛道竞争火药味十足",
-          "source": "界面新闻",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-          "published_date": "2026-12-05"
-        }
-      ]
-    },
-    {
-      "headline": "安踏多线布局：代言与可持续渠道合作",
-      "analysis": "安踏签约游泳世界冠军张展硕，将代言资源延伸至游泳品类；同时与恒隆地产达成集团级可持续发展战略合作，在商业地产渠道推进ESG合作。两件事显示安踏在细分运动资源与渠道可持续合作上同步发力，反映头部品牌多线布局的竞争态势。",
-      "event_ids": [
-        "evt_462211bbf44944",
-        "evt_5d16bc133721d7"
-      ],
-      "evidence": [
-        {
-          "event_id": "evt_462211bbf44944",
-          "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-          "source": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-          "published_date": "2026-12-06"
         },
         {
           "event_id": "evt_5d16bc133721d7",
@@ -424,7 +413,7 @@
           "published_date": "2026-12-06"
         }
       ],
-      "editorial_reason": "Nike SB推出首个儿童鞋款Day One，是本周唯一直接面向儿童运动鞋的新品信号，对儿童品类有参照价值，但证据单一需谨慎。"
+      "editorial_reason": "Nike SB推出首个儿童鞋款Day One，是本周少有的儿童运动鞋新品信号，值得关注儿童滑板鞋细分供给。"
     }
   ],
   "competitor_channel": [
@@ -469,107 +458,70 @@
   "kids_consumer": [],
   "watchlist": [
     {
-      "title": "儿童运动鞋新品动向",
-      "event_ids": [],
-      "product_ids": [
-        "prd_b6c34678f19484"
-      ],
-      "reason": "观察Nike SB儿童鞋款后续是否有更多品牌跟进及市场反馈。"
-    },
-    {
-      "title": "户外运动项目落地进展",
+      "title": "儿童户外运动场景落地",
       "event_ids": [
-        "evt_599bf1d466b13c"
+        "evt_599bf1d466b13c",
+        "evt_36ffe55b314b61"
       ],
       "product_ids": [],
-      "reason": "跟踪四川669个户外运动项目的具体落地场景与儿童参与可能性。"
+      "reason": "观察四川669个户外运动项目及武汉户外运动报道后续是否带动儿童户外鞋服场景需求。"
     },
     {
-      "title": "运动品牌渠道调整",
+      "title": "运动品牌渠道价格治理",
       "event_ids": [
         "evt_e2c52d933ea626"
       ],
       "product_ids": [],
-      "reason": "观察耐克关闭线上奥莱店后其他品牌是否跟进渠道收权动作。"
+      "reason": "观察耐克关闭线上奥莱店后，其他运动品牌是否跟进调整折扣渠道与价格体系。"
+    },
+    {
+      "title": "儿童运动鞋新品供给",
+      "event_ids": [],
+      "product_ids": [
+        "prd_b6c34678f19484"
+      ],
+      "reason": "观察Nike SB首个儿童鞋款Day One后续上市信息及同类品牌儿童鞋款跟进情况。"
     }
   ],
   "tracking": {
     "new_selected": [
       {
-        "event_id": "evt_599bf1d466b13c",
-        "title": "拓展体育消费新场景 四川发布669个户外运动项目",
-        "category": "产品与科技",
-        "event_family": "macro_data",
-        "reporting_period": "",
-        "brands": [],
-        "source": "央视网",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
-        "published_at": "2026-12-04T11:42+08:00",
-        "published_date": "2026-12-04",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 57,
-        "selection_score": 69,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_599bf1d466b13c"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_e0d633c0c67bd0",
-            "title": "拓展体育消费新场景 四川发布669个户外运动项目",
-            "source": "央视网",
-            "source_tier": "tier_1",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
-            "published_at": "2026-12-04T11:42+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "四川发布669个户外运动项目，直接拓展体育消费新场景，对儿童户外产品场景有间接参考价值。"
-      },
-      {
-        "event_id": "evt_9317d71b221c28",
-        "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
-        "category": "电商与平台",
+        "event_id": "evt_f8c7e9a9179a71",
+        "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+        "category": "品牌与公司",
         "event_family": "financial_results",
-        "reporting_period": "",
+        "reporting_period": "2026_h1",
         "brands": [],
-        "source": "亿邦动力",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
-        "published_at": "2026-12-04T10:39+08:00",
-        "published_date": "2026-12-04",
+        "source": "华丽志",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+        "published_at": "2026-12-03T20:39+08:00",
+        "published_date": "2026-12-03",
         "status": "new",
         "verification": "single_source",
         "is_official": false,
         "source_count": 1,
         "direct_source_count": 0,
         "mention_count": 1,
-        "editorial_score": 50,
-        "selection_score": 66,
+        "editorial_score": 63,
+        "selection_score": 79,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_9317d71b221c28"
+          "evt_f8c7e9a9179a71"
         ],
         "evidence": [
           {
-            "item_id": "src_7ba1483bbcbf89",
-            "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
-            "source": "亿邦动力",
+            "item_id": "src_c894a09e546bbe",
+            "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+            "source": "华丽志",
             "source_tier": "tier_2",
             "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
-            "published_at": "2026-12-04T10:39+08:00",
+            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+            "published_at": "2026-12-03T20:39+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "得物户外品牌营收复合增长数据，反映平台户外赛道活跃度，为渠道观察提供参考。"
+        "editorial_reason": "波司登上半财年营收首次突破90亿元，继续锚定双聚焦战略，反映头部品牌在户外与羽绒赛道的规模韧性。"
       },
       {
         "event_id": "evt_e2c52d933ea626",
@@ -609,61 +561,133 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克关闭线上奥莱店，渠道收权重塑价格体系，对运动品牌渠道策略有警示意义。"
+        "editorial_reason": "耐克关闭线上奥莱店，渠道收权重塑价格体系，对运动品牌折扣渠道管理具有参照意义。"
       },
       {
-        "event_id": "evt_847527de2d7f41",
-        "title": "耐克续约上马，跑步赛道竞争火药味十足",
-        "category": "行业动态",
-        "event_family": "industry_event",
+        "event_id": "evt_9317d71b221c28",
+        "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
+        "category": "电商与平台",
+        "event_family": "financial_results",
         "reporting_period": "",
-        "brands": [
-          "Nike"
-        ],
-        "source": "界面新闻",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-        "published_at": "2026-12-05T22:33+08:00",
-        "published_date": "2026-12-05",
+        "brands": [],
+        "source": "亿邦动力",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
+        "published_at": "2026-12-04T10:39+08:00",
+        "published_date": "2026-12-04",
         "status": "new",
         "verification": "single_source",
         "is_official": false,
         "source_count": 1,
         "direct_source_count": 0,
         "mention_count": 1,
-        "editorial_score": 43,
-        "selection_score": 50,
+        "editorial_score": 50,
+        "selection_score": 66,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_847527de2d7f41"
+          "evt_9317d71b221c28"
         ],
         "evidence": [
           {
-            "item_id": "src_c1c3811d42d17c",
-            "title": "耐克续约上马，跑步赛道竞争火药味十足",
-            "source": "界面新闻",
+            "item_id": "src_7ba1483bbcbf89",
+            "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
+            "source": "亿邦动力",
             "source_tier": "tier_2",
             "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-            "published_at": "2026-12-05T22:33+08:00",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
+            "published_at": "2026-12-04T10:39+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克续约上马，跑步赛道竞争加剧，显示头部品牌对路跑资源的持续投入。"
+        "editorial_reason": "得物户外品牌营收复合年增长82%，近三成品牌今年销售额翻倍，显示户外品类在潮流电商平台的增长动能。"
       },
       {
-        "event_id": "evt_462211bbf44944",
-        "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-        "category": "行业动态",
-        "event_family": "endorsement_partnership",
+        "event_id": "evt_599bf1d466b13c",
+        "title": "拓展体育消费新场景 四川发布669个户外运动项目",
+        "category": "产品与科技",
+        "event_family": "macro_data",
         "reporting_period": "",
-        "brands": [
-          "安踏"
+        "brands": [],
+        "source": "央视网",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
+        "published_at": "2026-12-04T11:42+08:00",
+        "published_date": "2026-12-04",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 57,
+        "selection_score": 69,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_599bf1d466b13c"
         ],
-        "source": "36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-        "published_at": "2026-12-06T19:48+08:00",
+        "evidence": [
+          {
+            "item_id": "src_e0d633c0c67bd0",
+            "title": "拓展体育消费新场景 四川发布669个户外运动项目",
+            "source": "央视网",
+            "source_tier": "tier_1",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
+            "published_at": "2026-12-04T11:42+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "四川发布669个户外运动项目，拓展体育消费新场景，为户外鞋服与儿童户外活动提供场景增量。"
+      },
+      {
+        "event_id": "evt_f8cb3f0fa60362",
+        "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+        "category": "宏观与消费",
+        "event_family": "industry_event",
+        "reporting_period": "",
+        "brands": [],
+        "source": "人民网",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+        "published_at": "2026-12-04T10:14+08:00",
+        "published_date": "2026-12-04",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 50,
+        "selection_score": 64,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_f8cb3f0fa60362"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_1e5a574af27c66",
+            "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+            "source": "人民网",
+            "source_tier": "tier_1",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+            "published_at": "2026-12-04T10:14+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "上海体博会开幕，上海体育产业增加值突破1100亿元，体现区域体育消费规模与产业活跃度。"
+      },
+      {
+        "event_id": "evt_93a104d5d2e77a",
+        "title": "上海体博会呈现运动消费新趋势",
+        "category": "行业动态",
+        "event_family": "industry_event",
+        "reporting_period": "",
+        "brands": [],
+        "source": "新华网",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+        "published_at": "2026-12-06T09:51+08:00",
         "published_date": "2026-12-06",
         "status": "new",
         "verification": "single_source",
@@ -671,25 +695,25 @@
         "source_count": 1,
         "direct_source_count": 0,
         "mention_count": 1,
-        "editorial_score": 44,
-        "selection_score": 51,
+        "editorial_score": 48,
+        "selection_score": 55,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_462211bbf44944"
+          "evt_93a104d5d2e77a"
         ],
         "evidence": [
           {
-            "item_id": "src_c4fbc3b71a4818",
-            "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-            "source": "36Kr",
-            "source_tier": "tier_3",
+            "item_id": "src_535ce88b913e5b",
+            "title": "上海体博会呈现运动消费新趋势",
+            "source": "新华网",
+            "source_tier": "tier_1",
             "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-            "published_at": "2026-12-06T19:48+08:00",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+            "published_at": "2026-12-06T09:51+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "安踏签约游泳世界冠军，品牌代言策略向游泳品类延伸，反映细分运动资源争夺。"
+        "editorial_reason": "上海体博会呈现运动消费新趋势，与产业增加值数据形成呼应，有助于观察消费端变化方向。"
       },
       {
         "event_id": "evt_5d16bc133721d7",
@@ -729,45 +753,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "安踏与恒隆达成集团级可持续发展合作，头部品牌在商业地产渠道推进ESG合作。"
-      },
-      {
-        "event_id": "evt_f8cb3f0fa60362",
-        "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-        "category": "宏观与消费",
-        "event_family": "industry_event",
-        "reporting_period": "",
-        "brands": [],
-        "source": "人民网",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-        "published_at": "2026-12-04T10:14+08:00",
-        "published_date": "2026-12-04",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 50,
-        "selection_score": 64,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_f8cb3f0fa60362"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_1e5a574af27c66",
-            "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-            "source": "人民网",
-            "source_tier": "tier_1",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-            "published_at": "2026-12-04T10:14+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "上海体博会开幕，体育产业增加值数据提供宏观消费背景，与运动消费趋势相关。"
+        "editorial_reason": "安踏与恒隆地产达成集团级可持续发展战略合作，显示头部品牌在商业渠道与可持续议题上的联动。"
       }
     ],
     "follow_up_selected": [],
@@ -909,19 +895,11 @@
   "source_registry": [
     {
       "type": "event",
-      "id": "evt_599bf1d466b13c",
-      "title": "拓展体育消费新场景 四川发布669个户外运动项目",
-      "source": "央视网",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
-      "published_date": "2026-12-04"
-    },
-    {
-      "type": "event",
-      "id": "evt_9317d71b221c28",
-      "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
-      "source": "亿邦动力",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
-      "published_date": "2026-12-04"
+      "id": "evt_f8c7e9a9179a71",
+      "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
+      "published_date": "2026-12-03"
     },
     {
       "type": "event",
@@ -933,18 +911,34 @@
     },
     {
       "type": "event",
-      "id": "evt_847527de2d7f41",
-      "title": "耐克续约上马，跑步赛道竞争火药味十足",
-      "source": "界面新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-      "published_date": "2026-12-05"
+      "id": "evt_9317d71b221c28",
+      "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
+      "source": "亿邦动力",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
+      "published_date": "2026-12-04"
     },
     {
       "type": "event",
-      "id": "evt_462211bbf44944",
-      "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
+      "id": "evt_599bf1d466b13c",
+      "title": "拓展体育消费新场景 四川发布669个户外运动项目",
+      "source": "央视网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52bWVXOW5QU29DVko1bXJWZWtYOE1QUUNJWTJwcnZxcFpCNzBmM3lGZXpRTkNZeXg4bzJXVVIyaXhXTDFvdkNkM3RpRmZMTkJJTkVVVGZkSVRJUjZaS3JDaEc2Nnp1M1NfNDZSUHlDM3FFZklpUHVoV0JR?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "type": "event",
+      "id": "evt_f8cb3f0fa60362",
+      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
+      "source": "人民网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
+      "published_date": "2026-12-04"
+    },
+    {
+      "type": "event",
+      "id": "evt_93a104d5d2e77a",
+      "title": "上海体博会呈现运动消费新趋势",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
       "published_date": "2026-12-06"
     },
     {
@@ -954,14 +948,6 @@
       "source": "华丽志",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
       "published_date": "2026-12-02"
-    },
-    {
-      "type": "event",
-      "id": "evt_f8cb3f0fa60362",
-      "title": "上海体博会开幕 上海体育产业增加值突破1100亿元",
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IZ3RjQThxZ2JPT1J0OGpObHNxelk0bzk4RXUtQzA5d0VhSzFkNU42X3FjWDQ2eUdOend5Q3M3c2stbVhUT2tZQjM4dDhnNjdTcGFzQnI1QXRUSGZscWFoRXY0ODVHeFVkSWc?oc=5",
-      "published_date": "2026-12-04"
     },
     {
       "type": "event",
