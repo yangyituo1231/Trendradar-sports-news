@@ -1,20 +1,19 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-12-12T20:42+08:00",
+  "generated_at": "2026-12-13T18:31+08:00",
   "report_window": {
     "start_date": "2026-11-30",
     "end_date": "2026-12-06",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "户外与跑步场景持续升温，平台与品牌加码专业渠道；儿童运动鞋出现国际品牌新品信号，但证据仍偏少。",
-    "week_in_one_paragraph": "本周体育消费场景继续扩展：四川发布户外运动项目、上海体博会展示运动消费趋势，得物户外品牌营收数据受到关注。品牌侧，耐克调整线上奥莱渠道并续约上马，安踏官宣新代言人，波司登发布中期业绩。儿童运动鞋领域，Nike SB推出首个儿童鞋款，为童鞋市场提供新的产品信号。",
+    "weekly_thesis": "户外运动场景与平台渠道同步升温，耐克渠道收权与儿童产品动向值得关注。",
+    "week_in_one_paragraph": "本周四川发布669个户外运动项目、上海体博会展示运动消费新趋势，户外场景供给持续扩容；得物户外品牌营收数据反映平台渠道对户外品类的承载增强。耐克关闭线上奥莱店，渠道收权与价格体系重塑成为品牌零售调整信号。儿童运动鞋领域，Nike SB推出首个儿童鞋款，为儿童品类提供新参照。",
     "next_week_focus": [
-      "跟踪Nike SB儿童鞋款Day One的后续发售信息。",
-      "观察户外运动项目落地对儿童户外消费的带动。",
-      "关注运动品牌线上奥莱渠道调整是否扩散。",
-      "留意跑步赛事赞助与品牌竞争动态。",
-      "持续跟踪儿童运动鞋品类的新品与价格信号。"
+      "跟踪户外运动项目落地对儿童运动场景的实际带动",
+      "观察耐克渠道调整是否引发运动品牌折扣渠道跟进",
+      "关注儿童运动鞋新品与专业户外跑鞋的儿童化延伸",
+      "留意平台渠道户外品类数据对儿童运动品类的参照"
     ]
   },
   "key_developments": [
@@ -54,7 +53,45 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "地方发布大量户外运动项目，直接拓展体育消费场景，对儿童户外品类有场景关联。"
+      "editorial_reason": "四川集中发布户外运动项目，反映地方体育消费场景供给扩容，与儿童户外运动场景相关。"
+    },
+    {
+      "event_id": "evt_93a104d5d2e77a",
+      "title": "上海体博会呈现运动消费新趋势",
+      "category": "行业动态",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [],
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+      "published_at": "2026-12-06T09:51+08:00",
+      "published_date": "2026-12-06",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 48,
+      "selection_score": 55,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_93a104d5d2e77a"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_535ce88b913e5b",
+          "title": "上海体博会呈现运动消费新趋势",
+          "source": "新华网",
+          "source_tier": "tier_1",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+          "published_at": "2026-12-06T09:51+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "上海体博会呈现运动消费新趋势，是观察运动消费需求变化的行业窗口。"
     },
     {
       "event_id": "evt_9317d71b221c28",
@@ -92,7 +129,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "平台户外品牌营收增长数据，反映户外品类在电商渠道的供给与消费变化。"
+      "editorial_reason": "得物户外品牌营收数据反映平台渠道对户外品类的承载增强，值得关注渠道结构变化。"
     },
     {
       "event_id": "evt_e2c52d933ea626",
@@ -132,62 +169,64 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克关闭线上奥莱店，涉及渠道收权与价格体系，是运动品牌零售策略的重要调整。"
+      "editorial_reason": "耐克关闭线上奥莱店，渠道收权与价格体系重塑是品牌零售调整的重要信号。"
     },
     {
-      "event_id": "evt_847527de2d7f41",
-      "title": "耐克续约上马，跑步赛道竞争火药味十足",
-      "category": "行业动态",
+      "event_id": "evt_0f3ab4a114c4a1",
+      "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+      "category": "产品与科技",
       "event_family": "industry_event",
       "reporting_period": "",
       "brands": [
-        "Nike"
+        "HOKA",
+        "迪桑特",
+        "凯乐石"
       ],
-      "source": "界面新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-      "published_at": "2026-12-05T22:33+08:00",
-      "published_date": "2026-12-05",
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+      "published_at": "2026-12-02T20:02+08:00",
+      "published_date": "2026-12-02",
       "status": "new",
       "verification": "single_source",
       "is_official": false,
       "source_count": 1,
       "direct_source_count": 0,
       "mention_count": 1,
-      "editorial_score": 43,
-      "selection_score": 50,
+      "editorial_score": 47,
+      "selection_score": 59,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_847527de2d7f41"
+        "evt_0f3ab4a114c4a1"
       ],
       "evidence": [
         {
-          "item_id": "src_c1c3811d42d17c",
-          "title": "耐克续约上马，跑步赛道竞争火药味十足",
-          "source": "界面新闻",
+          "item_id": "src_bd8bf2caa3fc16",
+          "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+          "source": "华丽志",
           "source_tier": "tier_2",
           "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-          "published_at": "2026-12-05T22:33+08:00",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+          "published_at": "2026-12-02T20:02+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克续约上海马拉松，显示跑步赛道品牌竞争与赛事资源绑定持续。"
+      "editorial_reason": "HOKA、迪桑特、凯乐石集中发布旗舰鞋款与跑山空间，户外跑鞋竞争活跃。"
     },
     {
-      "event_id": "evt_462211bbf44944",
-      "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-      "category": "行业动态",
-      "event_family": "endorsement_partnership",
+      "event_id": "evt_5d16bc133721d7",
+      "title": "安踏集团与恒隆地产达成集团级可持续发展战略合作",
+      "category": "品牌与公司",
+      "event_family": "industry_event",
       "reporting_period": "",
       "brands": [
         "安踏"
       ],
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-      "published_at": "2026-12-06T19:48+08:00",
-      "published_date": "2026-12-06",
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
+      "published_at": "2026-12-02T18:13+08:00",
+      "published_date": "2026-12-02",
       "status": "new",
       "verification": "single_source",
       "is_official": false,
@@ -195,71 +234,33 @@
       "direct_source_count": 0,
       "mention_count": 1,
       "editorial_score": 44,
-      "selection_score": 51,
+      "selection_score": 56,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_462211bbf44944"
+        "evt_5d16bc133721d7"
       ],
       "evidence": [
         {
-          "item_id": "src_c4fbc3b71a4818",
-          "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-          "source": "36Kr",
-          "source_tier": "tier_3",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-          "published_at": "2026-12-06T19:48+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "安踏官宣游泳世界冠军为代言人，体现品牌在专业运动员资源上的布局。"
-    },
-    {
-      "event_id": "evt_f8c7e9a9179a71",
-      "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
-      "category": "品牌与公司",
-      "event_family": "financial_results",
-      "reporting_period": "2026_h1",
-      "brands": [],
-      "source": "华丽志",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-      "published_at": "2026-12-03T20:39+08:00",
-      "published_date": "2026-12-03",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 63,
-      "selection_score": 79,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_f8c7e9a9179a71"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_c894a09e546bbe",
-          "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+          "item_id": "src_78aeac170f9c20",
+          "title": "安踏集团与恒隆地产达成集团级可持续发展战略合作",
           "source": "华丽志",
           "source_tier": "tier_2",
           "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-          "published_at": "2026-12-03T20:39+08:00",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
+          "published_at": "2026-12-02T18:13+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "波司登中期营收突破90亿元，是本周品牌财务层面的重要信息。"
+      "editorial_reason": "安踏与恒隆地产达成集团级可持续发展合作，体现品牌与商业地产渠道联动。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "户外运动场景与平台供给同步扩张",
-      "analysis": "四川发布669个户外运动项目，得物户外品牌营收复合年增长82%、近三成品牌今年销售额翻倍。两件事分别从地方项目供给和平台品牌表现，说明户外运动消费场景在持续扩展，平台侧户外品牌供给与销售也在变化。对儿童户外品类而言，场景扩容意味着家庭户外活动增加，但本周证据未直接涉及儿童户外消费数据。",
+      "headline": "户外运动场景供给扩容",
+      "analysis": "四川发布669个户外运动项目，上海体博会呈现运动消费新趋势，两则信息共同指向户外运动场景供给与消费展示同步扩容。对儿童运动品牌而言，户外场景的公共供给增加意味着家庭运动参与入口增多，但具体转化仍取决于产品适配与渠道触达，不能将项目数量等同于市场需求。",
       "event_ids": [
         "evt_599bf1d466b13c",
-        "evt_9317d71b221c28"
+        "evt_93a104d5d2e77a"
       ],
       "evidence": [
         {
@@ -270,59 +271,51 @@
           "published_date": "2026-12-04"
         },
         {
+          "event_id": "evt_93a104d5d2e77a",
+          "title": "上海体博会呈现运动消费新趋势",
+          "source": "新华网",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+          "published_date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "headline": "平台渠道与品牌零售调整",
+      "analysis": "得物户外品牌营收复合增长数据反映平台渠道对户外品类的承载增强；耐克关闭线上奥莱店则体现品牌对折扣渠道的收权与价格体系重塑。两者共同说明运动品牌正在重新权衡平台流量与价格管控，渠道策略分化将影响儿童运动产品的线上分销与促销节奏。",
+      "event_ids": [
+        "evt_9317d71b221c28",
+        "evt_e2c52d933ea626"
+      ],
+      "evidence": [
+        {
           "event_id": "evt_9317d71b221c28",
           "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
           "source": "亿邦动力",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pXzBoX0lMX3Nvc0N0R1hEUkZPZGVla0lUSXotSDd4S0RTcjJ0dDlKWkhaZzZNRWgyaXJsSENNUUVZQldiWWJrLUM3SGVscHZEMmpuX3JR?oc=5",
           "published_date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "headline": "运动品牌渠道与赛事资源调整",
-      "analysis": "耐克关闭线上奥莱店，意在收权渠道、重塑价格体系；同时续约上海马拉松，继续绑定跑步赛事资源。两件事共同显示头部运动品牌在零售渠道控制和跑步赛道投入上的策略调整，渠道与赛事成为品牌竞争的重要抓手。",
-      "event_ids": [
-        "evt_e2c52d933ea626",
-        "evt_847527de2d7f41"
-      ],
-      "evidence": [
+        },
         {
           "event_id": "evt_e2c52d933ea626",
           "title": "耐克关闭线上奥莱店，渠道收权重塑品牌价格体系",
           "source": "澎湃新闻",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxV3lDY2QyLUVNaGMxcDJDNVF0VVlKWF9jckwxNmtRY0ZqZ0ZGX3dHdjdqU2ZlLVFOaVdGZzg4TjlvV2pWa1Iwb1ZkZGo5NzZJclVsM3l3NFZicjZDemJScA?oc=5",
           "published_date": "2026-12-03"
-        },
-        {
-          "event_id": "evt_847527de2d7f41",
-          "title": "耐克续约上马，跑步赛道竞争火药味十足",
-          "source": "界面新闻",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-          "published_date": "2026-12-05"
         }
       ]
     },
     {
-      "headline": "品牌财务与代言人动态",
-      "analysis": "波司登上半财年营收首次突破90亿元，继续锚定双聚焦战略；安踏官宣游泳世界冠军张展硕为品牌代言人。前者反映品牌财务规模变化，后者体现专业运动员资源布局，两者分别从业绩和品牌建设角度提供行业参考。",
+      "headline": "户外跑鞋与儿童产品动向",
+      "analysis": "HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛及FUGA西南首家跑山空间，显示户外跑鞋品牌正通过产品发布与场景活动强化专业形象。对儿童事业部而言，成人户外跑鞋的专业化叙事可能向儿童户外鞋服延伸，但本周证据未涉及儿童具体产品，需持续观察。",
       "event_ids": [
-        "evt_f8c7e9a9179a71",
-        "evt_462211bbf44944"
+        "evt_0f3ab4a114c4a1"
       ],
       "evidence": [
         {
-          "event_id": "evt_f8c7e9a9179a71",
-          "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+          "event_id": "evt_0f3ab4a114c4a1",
+          "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
           "source": "华丽志",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-          "published_date": "2026-12-03"
-        },
-        {
-          "event_id": "evt_462211bbf44944",
-          "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-          "source": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-          "published_date": "2026-12-06"
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+          "published_date": "2026-12-02"
         }
       ]
     }
@@ -385,7 +378,7 @@
           "published_date": "2026-12-06"
         }
       ],
-      "editorial_reason": "Nike SB推出首个儿童鞋款Day One，是本周儿童运动鞋领域少有的具体新品信号，值得关注其后续市场反馈。"
+      "editorial_reason": "Nike SB推出首个儿童鞋款Day One，是本周唯一直接涉及儿童运动鞋的产品信息，为儿童品类提供参照。"
     }
   ],
   "competitor_channel": [
@@ -425,73 +418,34 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "event_id": "evt_5d16bc133721d7",
-      "title": "安踏集团与恒隆地产达成集团级可持续发展战略合作",
-      "category": "品牌与公司",
-      "event_family": "industry_event",
-      "reporting_period": "",
-      "brands": [
-        "安踏"
-      ],
-      "source": "华丽志",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
-      "published_at": "2026-12-02T18:13+08:00",
-      "published_date": "2026-12-02",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 44,
-      "selection_score": 56,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_5d16bc133721d7"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_78aeac170f9c20",
-          "title": "安踏集团与恒隆地产达成集团级可持续发展战略合作",
-          "source": "华丽志",
-          "source_tier": "tier_2",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
-          "published_at": "2026-12-02T18:13+08:00",
-          "summary": ""
-        }
-      ]
     }
   ],
   "kids_consumer": [],
   "watchlist": [
     {
-      "title": "儿童运动鞋新品动态",
-      "event_ids": [],
-      "product_ids": [
-        "prd_b6c34678f19484"
-      ],
-      "reason": "观察Nike SB儿童鞋款Day One的后续发售与市场反馈，以及是否引发其他品牌跟进。"
-    },
-    {
-      "title": "户外消费场景扩展",
+      "title": "儿童户外运动场景落地",
       "event_ids": [
         "evt_599bf1d466b13c",
-        "evt_9317d71b221c28"
+        "evt_93a104d5d2e77a"
       ],
       "product_ids": [],
-      "reason": "跟踪户外运动项目落地与平台户外品牌销售表现，评估对儿童户外品类的间接影响。"
+      "reason": "观察户外运动项目与体博会趋势是否转化为儿童户外运动参与和产品需求。"
     },
     {
-      "title": "运动品牌渠道调整",
+      "title": "耐克渠道收权后续",
       "event_ids": [
         "evt_e2c52d933ea626"
       ],
       "product_ids": [],
-      "reason": "关注耐克关闭线上奥莱店后，其他运动品牌是否跟进渠道收权或价格体系调整。"
+      "reason": "观察耐克关闭线上奥莱店后是否引发其他品牌跟进调整折扣渠道。"
+    },
+    {
+      "title": "儿童运动鞋产品动向",
+      "event_ids": [],
+      "product_ids": [
+        "prd_b6c34678f19484"
+      ],
+      "reason": "跟踪Nike SB儿童鞋款Day One的后续市场反馈及同类品牌儿童产品动作。"
     }
   ],
   "tracking": {
@@ -532,7 +486,45 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "地方发布大量户外运动项目，直接拓展体育消费场景，对儿童户外品类有场景关联。"
+        "editorial_reason": "四川集中发布户外运动项目，反映地方体育消费场景供给扩容，与儿童户外运动场景相关。"
+      },
+      {
+        "event_id": "evt_93a104d5d2e77a",
+        "title": "上海体博会呈现运动消费新趋势",
+        "category": "行业动态",
+        "event_family": "industry_event",
+        "reporting_period": "",
+        "brands": [],
+        "source": "新华网",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+        "published_at": "2026-12-06T09:51+08:00",
+        "published_date": "2026-12-06",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 48,
+        "selection_score": 55,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_93a104d5d2e77a"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_535ce88b913e5b",
+            "title": "上海体博会呈现运动消费新趋势",
+            "source": "新华网",
+            "source_tier": "tier_1",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+            "published_at": "2026-12-06T09:51+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "上海体博会呈现运动消费新趋势，是观察运动消费需求变化的行业窗口。"
       },
       {
         "event_id": "evt_9317d71b221c28",
@@ -570,7 +562,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "平台户外品牌营收增长数据，反映户外品类在电商渠道的供给与消费变化。"
+        "editorial_reason": "得物户外品牌营收数据反映平台渠道对户外品类的承载增强，值得关注渠道结构变化。"
       },
       {
         "event_id": "evt_e2c52d933ea626",
@@ -610,62 +602,64 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克关闭线上奥莱店，涉及渠道收权与价格体系，是运动品牌零售策略的重要调整。"
+        "editorial_reason": "耐克关闭线上奥莱店，渠道收权与价格体系重塑是品牌零售调整的重要信号。"
       },
       {
-        "event_id": "evt_847527de2d7f41",
-        "title": "耐克续约上马，跑步赛道竞争火药味十足",
-        "category": "行业动态",
+        "event_id": "evt_0f3ab4a114c4a1",
+        "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+        "category": "产品与科技",
         "event_family": "industry_event",
         "reporting_period": "",
         "brands": [
-          "Nike"
+          "HOKA",
+          "迪桑特",
+          "凯乐石"
         ],
-        "source": "界面新闻",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-        "published_at": "2026-12-05T22:33+08:00",
-        "published_date": "2026-12-05",
+        "source": "华丽志",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+        "published_at": "2026-12-02T20:02+08:00",
+        "published_date": "2026-12-02",
         "status": "new",
         "verification": "single_source",
         "is_official": false,
         "source_count": 1,
         "direct_source_count": 0,
         "mention_count": 1,
-        "editorial_score": 43,
-        "selection_score": 50,
+        "editorial_score": 47,
+        "selection_score": 59,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_847527de2d7f41"
+          "evt_0f3ab4a114c4a1"
         ],
         "evidence": [
           {
-            "item_id": "src_c1c3811d42d17c",
-            "title": "耐克续约上马，跑步赛道竞争火药味十足",
-            "source": "界面新闻",
+            "item_id": "src_bd8bf2caa3fc16",
+            "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
+            "source": "华丽志",
             "source_tier": "tier_2",
             "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-            "published_at": "2026-12-05T22:33+08:00",
+            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+            "published_at": "2026-12-02T20:02+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克续约上海马拉松，显示跑步赛道品牌竞争与赛事资源绑定持续。"
+        "editorial_reason": "HOKA、迪桑特、凯乐石集中发布旗舰鞋款与跑山空间，户外跑鞋竞争活跃。"
       },
       {
-        "event_id": "evt_462211bbf44944",
-        "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-        "category": "行业动态",
-        "event_family": "endorsement_partnership",
+        "event_id": "evt_5d16bc133721d7",
+        "title": "安踏集团与恒隆地产达成集团级可持续发展战略合作",
+        "category": "品牌与公司",
+        "event_family": "industry_event",
         "reporting_period": "",
         "brands": [
           "安踏"
         ],
-        "source": "36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-        "published_at": "2026-12-06T19:48+08:00",
-        "published_date": "2026-12-06",
+        "source": "华丽志",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
+        "published_at": "2026-12-02T18:13+08:00",
+        "published_date": "2026-12-02",
         "status": "new",
         "verification": "single_source",
         "is_official": false,
@@ -673,62 +667,24 @@
         "direct_source_count": 0,
         "mention_count": 1,
         "editorial_score": 44,
-        "selection_score": 51,
+        "selection_score": 56,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_462211bbf44944"
+          "evt_5d16bc133721d7"
         ],
         "evidence": [
           {
-            "item_id": "src_c4fbc3b71a4818",
-            "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-            "source": "36Kr",
-            "source_tier": "tier_3",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-            "published_at": "2026-12-06T19:48+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "安踏官宣游泳世界冠军为代言人，体现品牌在专业运动员资源上的布局。"
-      },
-      {
-        "event_id": "evt_f8c7e9a9179a71",
-        "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
-        "category": "品牌与公司",
-        "event_family": "financial_results",
-        "reporting_period": "2026_h1",
-        "brands": [],
-        "source": "华丽志",
-        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-        "published_at": "2026-12-03T20:39+08:00",
-        "published_date": "2026-12-03",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 63,
-        "selection_score": 79,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_f8c7e9a9179a71"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_c894a09e546bbe",
-            "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+            "item_id": "src_78aeac170f9c20",
+            "title": "安踏集团与恒隆地产达成集团级可持续发展战略合作",
             "source": "华丽志",
             "source_tier": "tier_2",
             "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-            "published_at": "2026-12-03T20:39+08:00",
+            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
+            "published_at": "2026-12-02T18:13+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "波司登中期营收突破90亿元，是本周品牌财务层面的重要信息。"
+        "editorial_reason": "安踏与恒隆地产达成集团级可持续发展合作，体现品牌与商业地产渠道联动。"
       }
     ],
     "follow_up_selected": [],
@@ -878,6 +834,14 @@
     },
     {
       "type": "event",
+      "id": "evt_93a104d5d2e77a",
+      "title": "上海体博会呈现运动消费新趋势",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZE16TVBSNF9lNW5oZlVHZTVzS2daWmh5d1BPbmtPa0steVBodkRSUnlnTzAwX19KNmtiaFRUbXFjYmZPQU1sZ1JKc0VBd3dBQ3VrMnlmRnpOZGN0RVM0c1NETGt3M01nS2FBRVoxVXpuX29x?oc=5",
+      "published_date": "2026-12-06"
+    },
+    {
+      "type": "event",
       "id": "evt_9317d71b221c28",
       "title": "得物户外品牌营收复合年增长82% 近三成品牌今年销售额翻倍- 零售",
       "source": "亿邦动力",
@@ -894,35 +858,11 @@
     },
     {
       "type": "event",
-      "id": "evt_847527de2d7f41",
-      "title": "耐克续约上马，跑步赛道竞争火药味十足",
-      "source": "界面新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sbTAteS1GTWxFUk9FaGEyWjhxWldDOHNWR3Z1MDlQcThsazdlYTgxSzJCVklqOXB1RnZCM0c1TXdhRDlIZHZFbDN0aFVBX3NQeE0taEhuTkU?oc=5",
-      "published_date": "2026-12-05"
-    },
-    {
-      "type": "event",
-      "id": "evt_462211bbf44944",
-      "title": "安踏官宣游泳世界冠军张展硕成为品牌代言人",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NdkdMa1llYmxTTkFwOFNRUUhsU2U1eUpTdXVhSGoxTE1najlKd3FzaFJJUVBtSGd0S0xRbGRodTZzaGN1X0dMWGktckJXUThU?oc=5",
-      "published_date": "2026-12-06"
-    },
-    {
-      "type": "event",
-      "id": "evt_f8c7e9a9179a71",
-      "title": "波司登发布中期业绩：上半财年营收首次突破90亿元，继续锚定“双聚焦”战略方向",
+      "id": "evt_0f3ab4a114c4a1",
+      "title": "华丽现场｜HOKA全新旗舰鞋款发布、迪桑特松花湖大秀、凯乐石9a Challenge总决赛、FUGA西南首家跑山空间",
       "source": "华丽志",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40ZTZTaTlxdFVvWExTblZnZnJuRWs1OVh1THdXWU9CSnFmdDNOOW11RW1ab2ptMzkweGZLT2pmSEM?oc=5",
-      "published_date": "2026-12-03"
-    },
-    {
-      "type": "event",
-      "id": "evt_c12ba116f41600",
-      "title": "人事动向｜SKIMS任命首位CMO；Rhone新总裁来自奢侈品界…",
-      "source": "华丽志",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB5SlVMX0trV2FjNkh0X3Z0cU9SX1RrNXo0ZGZsSlQ5dGMtRXJiYUloajU1cU9VMkJKMkRvOHVQX0k?oc=5",
-      "published_date": "2026-12-06"
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1NMGEweTlreWV0RXpaMlRnLWVtU0N4aFpJcWNfa19haFhiYk5EbVQ1U1lOSDZsNHJrN2ZwYWN2SnA?oc=5",
+      "published_date": "2026-12-02"
     },
     {
       "type": "event",
@@ -931,6 +871,14 @@
       "source": "华丽志",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5NTmZIcFVMTV84Q2RuTW1aSU5qTnIxam0zSnlMNDJ2b25xQ2k0TnZkcGM4ellMZUQ4MnBPdWRWMVU?oc=5",
       "published_date": "2026-12-02"
+    },
+    {
+      "type": "event",
+      "id": "evt_c12ba116f41600",
+      "title": "人事动向｜SKIMS任命首位CMO；Rhone新总裁来自奢侈品界…",
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB5SlVMX0trV2FjNkh0X3Z0cU9SX1RrNXo0ZGZsSlQ5dGMtRXJiYUloajU1cU9VMkJKMkRvOHVQX0k?oc=5",
+      "published_date": "2026-12-06"
     },
     {
       "type": "product",
@@ -955,7 +903,7 @@
     "eligible_product_count": 3,
     "selected_product_count": 1,
     "conflict_count": 0,
-    "source_link_count": 9,
+    "source_link_count": 8,
     "selected_event_direct_link_count": 0,
     "selected_product_direct_link_count": 0,
     "event_rejections": {},
