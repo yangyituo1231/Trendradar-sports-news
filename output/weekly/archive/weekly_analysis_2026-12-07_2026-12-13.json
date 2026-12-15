@@ -1,20 +1,19 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-12-14T22:43+08:00",
+  "generated_at": "2026-12-16T01:18+08:00",
   "report_window": {
     "start_date": "2026-12-07",
     "end_date": "2026-12-13",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "lululemon收缩鞋类并裁员，运动品牌聚焦核心品类；昂跑、李宁借顶级代言切入足球与篮球。",
-    "week_in_one_paragraph": "本周lululemon三季度营收下滑并宣布退出鞋类业务、裁员，新CEO反思产品创新失速；昂跑签约姆巴佩进军足球，李宁签约库里推动品牌全球化，安踏体育营销动作持续。渠道端武汉光谷万象天地开业、上海跨年消费季启动，显示线下商业与促销活动仍在推进。",
+    "weekly_thesis": "lululemon收缩鞋类并裁员，运动品牌聚焦核心品类；On、李宁借顶级代言争夺专业运动话语权。",
+    "week_in_one_paragraph": "本周lululemon三季报显示营收下滑并宣布退出鞋类业务、裁员，反映多品类扩张遇阻后回归核心；On签约姆巴佩进军足球，李宁签约库里推动品牌全球化，安踏继续强化代言矩阵。渠道端武汉光谷万象天地开业、上海跨年消费季启动，显示线下商业与促销活动仍在推进。",
     "next_week_focus": [
-      "跟踪lululemon退出鞋类后的产品线与组织调整。",
-      "关注昂跑足球业务的产品与营销落地节奏。",
-      "观察李宁库里品牌全球化的后续动作。",
-      "留意年末消费券与国补对运动零售的影响。",
-      "关注线下商业体开业对区域渠道格局的影响。"
+      "跟踪lululemon退出鞋类后的组织与品类调整进展。",
+      "观察On、李宁代言签约后是否跟进产品与渠道动作。",
+      "关注年末消费券与商场大促对线下运动品类客流的影响。",
+      "留意安踏等头部品牌代言矩阵的后续营销落地。"
     ]
   },
   "key_developments": [
@@ -76,7 +75,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "lululemon三季度营收下降并退出鞋类、裁员，是本周最核心的品牌战略调整。"
+      "editorial_reason": "lululemon三季报营收下滑并宣布退出鞋类、裁员，是本周最明确的品牌战略收缩信号。"
     },
     {
       "event_id": "evt_6af5eefe6e11e7",
@@ -116,7 +115,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "昂跑签约姆巴佩并任命亨利，标志其正式进军足球领域，品类扩张值得关注。"
+      "editorial_reason": "On签约姆巴佩并任命亨利，显示新兴运动品牌借足球顶级资源扩张专业品类。"
     },
     {
       "event_id": "evt_47c2e1c022c7d9",
@@ -166,7 +165,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "李宁签约库里并推动库里品牌全球化，是国产运动品牌国际化的重要动作。"
+      "editorial_reason": "李宁签约库里并推动品牌全球化，是国产运动品牌借顶级篮球资源出海的信号。"
     },
     {
       "event_id": "evt_67f6cbec3fee36",
@@ -206,7 +205,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "武汉光谷万象天地开业、西安SKP奥莱开工，线下商业渠道仍在扩张。"
+      "editorial_reason": "武汉光谷万象天地开业、西安SKP奥莱开工，提供线下商业渠道扩张的观察样本。"
     },
     {
       "event_id": "evt_a76f1bceb810d7",
@@ -244,16 +243,17 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "上海跨年消费季叠加消费券与国补，反映年末零售促销环境。"
+      "editorial_reason": "上海跨年消费季叠加消费券与国补，反映年末线下促销与政策刺激的渠道环境。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "lululemon收缩鞋类：聚焦核心品类的战略回调",
-      "analysis": "lululemon三季度营收下降，新CEO上任后宣布退出鞋类业务并裁员，报道称其反思产品创新失速、消费者流向别处。这显示运动品牌在增长放缓时倾向收缩非核心品类、回归优势产品线，对儿童运动品牌而言，品类聚焦与产品创新节奏值得对照。",
+      "headline": "lululemon战略收缩：退出鞋类与裁员背后的品类聚焦",
+      "analysis": "lululemon三季报显示营收下滑，并宣布退出鞋类业务、裁员。多家报道将其与新品创新失速、消费者分流联系起来。对行业而言，这提示运动品牌在多品类扩张中需权衡资源投入与核心品类优势，鞋类等重资产、高竞争品类尤其考验品牌力与研发积累。",
       "event_ids": [
         "evt_24ad42baba3ffd",
-        "evt_7d27ef4bf0e791"
+        "evt_7d27ef4bf0e791",
+        "evt_e8fe5817bc522d"
       ],
       "evidence": [
         {
@@ -269,16 +269,23 @@
           "source": "凤凰网",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iUHRFVDlHb0lSenBoMDRNOHA4NVRfcTk5UVFuVUVGYTlxUmlCdWQ5Q1dxOVlQbGJmX0FmLVRScUhiZFoybWJrbkpRQXc0Y1Nf?oc=5",
           "published_date": "2026-12-09"
+        },
+        {
+          "event_id": "evt_e8fe5817bc522d",
+          "title": "“中产神裤”宣布裁员：利润跌三成，放弃“造鞋梦”",
+          "source": "界面新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMWw3TlRaYTBQVVZlaXVfUm1KSlp1bTVyMnRaX09uUzFqd2hxcTJrQjJoel85bUJBU1J2dXVnakF3anMxbllCcTdLVllCalJ4WElCQjdHM2E?oc=5",
+          "published_date": "2026-12-09"
         }
       ]
     },
     {
-      "headline": "顶级代言争夺：昂跑与李宁的品类扩张",
-      "analysis": "昂跑签约姆巴佩并任命亨利进军足球，李宁签约库里推动品牌全球化，姆巴佩结束与耐克近20年合作。头部品牌借顶级运动员切入新品类与海外市场，代言资源向新兴品牌流动，反映运动品牌竞争从产品延伸到运动员资产。",
+      "headline": "顶级运动员代言争夺：On与李宁的专业运动扩张",
+      "analysis": "On签约姆巴佩并任命亨利负责足球业务，李宁签约库里推动品牌全球化，均以顶级运动员资源切入专业运动品类。此类动作反映新兴与国产运动品牌正通过代言人争夺专业运动话语权，但代言效果仍需产品与渠道承接，短期不宜等同于市场表现。",
       "event_ids": [
         "evt_6af5eefe6e11e7",
-        "evt_47c2e1c022c7d9",
-        "evt_754bdb665da207"
+        "evt_754bdb665da207",
+        "evt_47c2e1c022c7d9"
       ],
       "evidence": [
         {
@@ -289,24 +296,24 @@
           "published_date": "2026-12-11"
         },
         {
-          "event_id": "evt_47c2e1c022c7d9",
-          "title": "库里签约李宁 推动库里品牌全球化_篮球新闻",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kYk1SSmhaS0o4M0FoVXdHNFd3cW5BMzdLbXR3QXZyMi1GS3RzRE82ZTJJd2NzcFBZNTlvTFc5c0xKMG42b0NpZjAta3Z5dw?oc=5",
-          "published_date": "2026-12-13"
-        },
-        {
           "event_id": "evt_754bdb665da207",
           "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
           "source": "微博",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
           "published_date": "2026-12-11"
+        },
+        {
+          "event_id": "evt_47c2e1c022c7d9",
+          "title": "库里签约李宁 推动库里品牌全球化_篮球新闻",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kYk1SSmhaS0o4M0FoVXdHNFd3cW5BMzdLbXR3QXZyMi1GS3RzRE82ZTJJd2NzcFBZNTlvTFc5c0xKMG42b0NpZjAta3Z5dw?oc=5",
+          "published_date": "2026-12-13"
         }
       ]
     },
     {
-      "headline": "线下渠道与年末促销并行",
-      "analysis": "武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，同时上海启动跨年迎新消费季，消费券、国补与商场大促叠加。线下商业体仍在扩张，年末促销力度加大，渠道与促销节奏是观察消费端变化的重要窗口。",
+      "headline": "线下商业与年末促销：渠道端的扩张与刺激",
+      "analysis": "武汉光谷万象天地开业、西安SKP奥莱开工，显示线下商业体仍在扩张；上海跨年消费季叠加消费券、国补与商场大促，反映年末渠道端以政策与促销拉动消费。对儿童运动品牌而言，线下商业体与促销节点仍是触达家庭客群的重要场景。",
       "event_ids": [
         "evt_67f6cbec3fee36",
         "evt_a76f1bceb810d7"
@@ -374,30 +381,31 @@
   "kids_consumer": [],
   "watchlist": [
     {
-      "title": "lululemon战略调整后续",
+      "title": "lululemon退出鞋类后的品类调整",
       "event_ids": [
         "evt_24ad42baba3ffd",
         "evt_dc83fd8aceab44"
       ],
       "product_ids": [],
-      "reason": "观察退出鞋类与裁员后是否进一步调整产品线及中国市场策略。"
+      "reason": "观察其后续是否进一步收缩品类、调整组织，以及对运动服饰竞争格局的影响。"
     },
     {
-      "title": "昂跑足球业务落地",
+      "title": "On与李宁代言资源的落地效果",
       "event_ids": [
         "evt_6af5eefe6e11e7",
-        "evt_754bdb665da207"
+        "evt_47c2e1c022c7d9"
       ],
       "product_ids": [],
-      "reason": "观察昂跑足球品类产品与营销动作是否跟进。"
+      "reason": "观察代言签约后是否伴随产品线、渠道或营销动作跟进。"
     },
     {
-      "title": "年末消费促销效果",
+      "title": "年末线下促销与消费刺激",
       "event_ids": [
-        "evt_a76f1bceb810d7"
+        "evt_a76f1bceb810d7",
+        "evt_67f6cbec3fee36"
       ],
       "product_ids": [],
-      "reason": "观察消费券与国补叠加对运动服饰零售的实际带动。"
+      "reason": "观察消费券、国补与商场大促对运动服饰及儿童品类线下客流的影响。"
     }
   ],
   "tracking": {
@@ -460,7 +468,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "lululemon三季度营收下降并退出鞋类、裁员，是本周最核心的品牌战略调整。"
+        "editorial_reason": "lululemon三季报营收下滑并宣布退出鞋类、裁员，是本周最明确的品牌战略收缩信号。"
       },
       {
         "event_id": "evt_6af5eefe6e11e7",
@@ -500,7 +508,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "昂跑签约姆巴佩并任命亨利，标志其正式进军足球领域，品类扩张值得关注。"
+        "editorial_reason": "On签约姆巴佩并任命亨利，显示新兴运动品牌借足球顶级资源扩张专业品类。"
       },
       {
         "event_id": "evt_47c2e1c022c7d9",
@@ -550,7 +558,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "李宁签约库里并推动库里品牌全球化，是国产运动品牌国际化的重要动作。"
+        "editorial_reason": "李宁签约库里并推动品牌全球化，是国产运动品牌借顶级篮球资源出海的信号。"
       },
       {
         "event_id": "evt_67f6cbec3fee36",
@@ -590,7 +598,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "武汉光谷万象天地开业、西安SKP奥莱开工，线下商业渠道仍在扩张。"
+        "editorial_reason": "武汉光谷万象天地开业、西安SKP奥莱开工，提供线下商业渠道扩张的观察样本。"
       },
       {
         "event_id": "evt_a76f1bceb810d7",
@@ -628,7 +636,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "上海跨年消费季叠加消费券与国补，反映年末零售促销环境。"
+        "editorial_reason": "上海跨年消费季叠加消费券与国补，反映年末线下促销与政策刺激的渠道环境。"
       }
     ],
     "follow_up_selected": [],
@@ -850,6 +858,14 @@
     },
     {
       "type": "event",
+      "id": "evt_e8fe5817bc522d",
+      "title": "“中产神裤”宣布裁员：利润跌三成，放弃“造鞋梦”",
+      "source": "界面新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMWw3TlRaYTBQVVZlaXVfUm1KSlp1bTVyMnRaX09uUzFqd2hxcTJrQjJoel85bUJBU1J2dXVnakF3anMxbllCcTdLVllCalJ4WElCQjdHM2E?oc=5",
+      "published_date": "2026-12-09"
+    },
+    {
+      "type": "event",
       "id": "evt_754bdb665da207",
       "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
       "source": "微博",
@@ -871,7 +887,7 @@
     "eligible_product_count": 0,
     "selected_product_count": 0,
     "conflict_count": 0,
-    "source_link_count": 10,
+    "source_link_count": 11,
     "selected_event_direct_link_count": 0,
     "selected_product_direct_link_count": 0,
     "event_rejections": {},
