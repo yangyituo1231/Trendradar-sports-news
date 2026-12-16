@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 16:58:11",
+  "generated_at": "2026-12-16 10:26:48",
   "source": "Open-Meteo",
   "regions": {
     "north": {
@@ -10,13 +10,13 @@
           "date": "2026-12-16",
           "weather": "阴",
           "temp_max": -1.2,
-          "temp_min": -9.1,
+          "temp_min": -9.2,
           "alert": ""
         },
         {
           "date": "2026-12-17",
           "weather": "阴",
-          "temp_max": 2.2,
+          "temp_max": 2.1,
           "temp_min": -8.7,
           "alert": ""
         },
@@ -24,7 +24,7 @@
           "date": "2026-12-18",
           "weather": "阴",
           "temp_max": -0.2,
-          "temp_min": -7.5,
+          "temp_min": -7.6,
           "alert": ""
         }
       ]
@@ -63,22 +63,22 @@
         {
           "date": "2026-12-16",
           "weather": "阵雨",
-          "temp_max": 14.1,
-          "temp_min": 11.9,
+          "temp_max": 14.3,
+          "temp_min": 12.0,
           "alert": "阵雨"
         },
         {
           "date": "2026-12-17",
           "weather": "阵雨",
-          "temp_max": 15.0,
-          "temp_min": 10.6,
+          "temp_max": 15.2,
+          "temp_min": 10.7,
           "alert": "阵雨"
         },
         {
           "date": "2026-12-18",
           "weather": "中雨",
-          "temp_max": 17.8,
-          "temp_min": 13.2,
+          "temp_max": 18.0,
+          "temp_min": 13.4,
           "alert": ""
         }
       ]
@@ -118,21 +118,21 @@
           "date": "2026-12-16",
           "weather": "阴",
           "temp_max": 3.5,
-          "temp_min": -3.2,
+          "temp_min": -3.1,
           "alert": ""
         },
         {
           "date": "2026-12-17",
           "weather": "雾",
           "temp_max": 3.8,
-          "temp_min": -3.8,
+          "temp_min": -3.7,
           "alert": ""
         },
         {
           "date": "2026-12-18",
           "weather": "中雪",
-          "temp_max": 0.7,
-          "temp_min": -1.5,
+          "temp_max": 0.8,
+          "temp_min": -1.4,
           "alert": ""
         }
       ]
