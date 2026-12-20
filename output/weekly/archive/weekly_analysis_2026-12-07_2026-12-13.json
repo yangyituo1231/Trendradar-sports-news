@@ -1,20 +1,20 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-12-19T10:53+08:00",
+  "generated_at": "2026-12-20T10:37+08:00",
   "report_window": {
     "start_date": "2026-12-07",
     "end_date": "2026-12-13",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "lululemon收缩鞋类并裁员，运动品牌聚焦核心品类；渠道与消费端出现新变化。",
-    "week_in_one_paragraph": "本周lululemon发布三季度财报并宣布退出鞋类业务、裁员，成为品牌与公司方向最受关注的事件；同时武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，显示渠道仍在调整；上海跨年迎新消费季启动，消费券与商场大促叠加；体育营销方面，姆巴佩签约On、库里签约李宁等代言变动值得关注。",
+    "weekly_thesis": "lululemon收缩鞋类并裁员，运动品牌聚焦核心品类；代言与渠道动作并行，儿童运动鞋技术叙事升温。",
+    "week_in_one_paragraph": "本周lululemon三季度营收下降并宣布退出鞋类业务、裁员，新CEO反思产品创新失速，成为品牌战略收缩的集中信号。On昂跑签约姆巴佩进军足球，李宁签约库里推动品牌全球化，安踏代言人矩阵落地门店。渠道端武汉光谷万象天地开业、上海跨年消费季启动；",
     "next_week_focus": [
-      "跟踪lululemon退出鞋类业务后的组织调整与品类聚焦动作。",
-      "关注年末消费券与商场大促对线下运动消费的实际带动。",
-      "观察On签约姆巴佩后足球业务的产品与渠道推进。",
-      "留意李宁与库里品牌全球化的后续落地信息。",
-      "关注新开商业项目与奥莱渠道对运动品牌招商的影响。"
+      "跟踪lululemon退出鞋类后的组织与品类调整细节。",
+      "关注On昂跑足球业务的产品与营销落地节奏。",
+      "观察李宁库里品牌全球化的后续渠道动作。",
+      "留意年末消费券与商场大促对线下运动零售的影响。",
+      "关注高价运动服饰质量与售后口碑事件的后续处理。"
     ]
   },
   "key_developments": [
@@ -76,99 +76,21 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "lululemon三季度财报同时披露退出鞋类与裁员，是本周品牌战略调整的核心事件。"
+      "editorial_reason": "lululemon三季度营收下降并退出鞋类、裁员，中国大陆净营收增长，是本周最完整的品牌战略调整信号。"
     },
     {
-      "event_id": "evt_67f6cbec3fee36",
-      "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
-      "category": "渠道与零售",
-      "event_family": "store_channel",
-      "reporting_period": "",
-      "brands": [
-        "lululemon"
-      ],
-      "source": "36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
-      "published_at": "2026-12-13T18:21+08:00",
-      "published_date": "2026-12-13",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 52,
-      "selection_score": 63,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_67f6cbec3fee36"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_e78eecfd607ea2",
-          "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
-          "source": "36氪",
-          "source_tier": "tier_2",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
-          "published_at": "2026-12-13T18:21+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，反映线下商业渠道仍在扩张调整。"
-    },
-    {
-      "event_id": "evt_a76f1bceb810d7",
-      "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
-      "category": "渠道与零售",
-      "event_family": "industry_event",
-      "reporting_period": "",
-      "brands": [],
-      "source": "澎湃新闻",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
-      "published_at": "2026-12-13T21:28+08:00",
-      "published_date": "2026-12-13",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 42,
-      "selection_score": 53,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_a76f1bceb810d7"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_09263d5ae628eb",
-          "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
-          "source": "澎湃新闻",
-          "source_tier": "tier_2",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
-          "published_at": "2026-12-13T21:28+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促，影响年末消费节奏。"
-    },
-    {
-      "event_id": "evt_754bdb665da207",
-      "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
+      "event_id": "evt_6af5eefe6e11e7",
+      "title": "On昂跑进军足球领域 签约姆巴佩 任命亨利为足球业务总监",
       "category": "行业动态",
-      "event_family": "endorsement_partnership",
+      "event_family": "management",
       "reporting_period": "",
       "brands": [
-        "Nike"
+        "On昂跑"
       ],
       "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
-      "published_at": "2026-12-11T12:43+08:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
+      "published_at": "2026-12-11T23:17+08:00",
       "published_date": "2026-12-11",
       "status": "new",
       "verification": "single_source",
@@ -177,24 +99,24 @@
       "direct_source_count": 0,
       "mention_count": 1,
       "editorial_score": 45,
-      "selection_score": 62,
+      "selection_score": 52,
       "summary_snippet": "",
       "merged_event_ids": [
-        "evt_754bdb665da207"
+        "evt_6af5eefe6e11e7"
       ],
       "evidence": [
         {
-          "item_id": "src_3d6fc21722afbd",
-          "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
+          "item_id": "src_dbb58e52542af7",
+          "title": "On昂跑进军足球领域 签约姆巴佩 任命亨利为足球业务总监",
           "source": "微博",
           "source_tier": "tier_3",
           "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
-          "published_at": "2026-12-11T12:43+08:00",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
+          "published_at": "2026-12-11T23:17+08:00",
           "summary": ""
         }
       ],
-      "editorial_reason": "姆巴佩结束近20年耐克合作转签On，涉及头部运动品牌代言格局变化。"
+      "editorial_reason": "On昂跑签约姆巴佩并任命亨利为足球业务总监，显示新兴运动品牌向足球品类扩张。"
     },
     {
       "event_id": "evt_47c2e1c022c7d9",
@@ -244,17 +166,95 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "库里签约李宁并推动库里品牌全球化，是国产运动品牌国际化的重要信号。"
+      "editorial_reason": "库里签约李宁并推动库里品牌全球化，涉及头部篮球资源与国产品牌国际化路径。"
+    },
+    {
+      "event_id": "evt_67f6cbec3fee36",
+      "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
+      "category": "渠道与零售",
+      "event_family": "store_channel",
+      "reporting_period": "",
+      "brands": [
+        "lululemon"
+      ],
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
+      "published_at": "2026-12-13T18:21+08:00",
+      "published_date": "2026-12-13",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 52,
+      "selection_score": 63,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_67f6cbec3fee36"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_e78eecfd607ea2",
+          "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
+          "source": "36氪",
+          "source_tier": "tier_2",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
+          "published_at": "2026-12-13T18:21+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，提供线下商业渠道扩张的观察样本。"
+    },
+    {
+      "event_id": "evt_a76f1bceb810d7",
+      "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
+      "category": "渠道与零售",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [],
+      "source": "澎湃新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
+      "published_at": "2026-12-13T21:28+08:00",
+      "published_date": "2026-12-13",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 42,
+      "selection_score": 53,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_a76f1bceb810d7"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_09263d5ae628eb",
+          "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
+          "source": "澎湃新闻",
+          "source_tier": "tier_2",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
+          "published_at": "2026-12-13T21:28+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "上海跨年迎新消费季叠加消费券、国补、区补与商场大促，是年末消费刺激的渠道侧信号。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "lululemon收缩鞋类：品牌聚焦与组织调整",
-      "analysis": "lululemon三季度财报显示营收下降，并宣布退出鞋类业务、裁员。多家报道将这一动作与新任CEO对产品创新和品牌定位的反思联系起来。对行业而言，这提示运动品牌在扩张品类时需权衡核心品类与延伸品类的资源投入，鞋类等新业务可能面临更严格的盈利与聚焦要求。",
+      "headline": "lululemon战略收缩：退出鞋类与裁员的信号",
+      "analysis": "lululemon三季度营收下降并宣布退出鞋类业务、裁员，新CEO反思产品创新失速、消费者去了别处，同时中国大陆净营收同比增长。多篇报道指向同一财务周期，核心变化是品牌从品类扩张转向收缩与聚焦，说明运动品牌在增长放缓时更倾向回归核心品类，而非继续铺开新品类。",
       "event_ids": [
         "evt_24ad42baba3ffd",
         "evt_7d27ef4bf0e791",
-        "evt_e8fe5817bc522d"
+        "evt_dc83fd8aceab44"
       ],
       "evidence": [
         {
@@ -272,30 +272,23 @@
           "published_date": "2026-12-09"
         },
         {
-          "event_id": "evt_e8fe5817bc522d",
-          "title": "“中产神裤”宣布裁员：利润跌三成，放弃“造鞋梦”",
-          "source": "界面新闻",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMWw3TlRaYTBQVVZlaXVfUm1KSlp1bTVyMnRaX09uUzFqd2hxcTJrQjJoel85bUJBU1J2dXVnakF3anMxbllCcTdLVllCalJ4WElCQjdHM2E?oc=5",
-          "published_date": "2026-12-09"
+          "event_id": "evt_dc83fd8aceab44",
+          "title": "耐克老兵上任三个月，给lululemon开出“瘦身”处方",
+          "source": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEaG9xNmRXTFBPdWpRRHcyV3NlNkZlVXE2cFZ4dUVLQXZQNXJrNlFGMDFXZFl1bFRoQnB4QlF5R2ZlSWFERHhiRTgyRDdOcEN0MDNZdXo5ekJzQ0Z3ZUptTA?oc=5",
+          "published_date": "2026-12-12"
         }
       ]
     },
     {
-      "headline": "体育营销代言格局变动",
-      "analysis": "姆巴佩结束与耐克的长期合作，转签On并推动其足球业务；库里签约李宁并推动库里品牌全球化。头部运动员代言变动反映运动品牌在足球、篮球等核心项目上的资源争夺，也显示新兴品牌与国产品牌借助明星资源拓展专业品类和国际市场的意图。",
+      "headline": "代言资源再分配：足球与篮球头部资源流向新品牌与国产品牌",
+      "analysis": "On昂跑签约姆巴佩并任命亨利为足球业务总监，姆巴佩结束近20年耐克合作；库里签约李宁并推动库里品牌全球化。头部运动员资源从传统品牌流向新兴品牌与国产品牌，反映运动品牌在足球、篮球品类上以代言人争夺注意力和全球化入口，行业竞争从产品延伸到资源签约。",
       "event_ids": [
-        "evt_754bdb665da207",
         "evt_6af5eefe6e11e7",
-        "evt_47c2e1c022c7d9"
+        "evt_47c2e1c022c7d9",
+        "evt_754bdb665da207"
       ],
       "evidence": [
-        {
-          "event_id": "evt_754bdb665da207",
-          "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
-          "source": "微博",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
-          "published_date": "2026-12-11"
-        },
         {
           "event_id": "evt_6af5eefe6e11e7",
           "title": "On昂跑进军足球领域 签约姆巴佩 任命亨利为足球业务总监",
@@ -309,12 +302,19 @@
           "source": "懂球帝",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kYk1SSmhaS0o4M0FoVXdHNFd3cW5BMzdLbXR3QXZyMi1GS3RzRE82ZTJJd2NzcFBZNTlvTFc5c0xKMG42b0NpZjAta3Z5dw?oc=5",
           "published_date": "2026-12-13"
+        },
+        {
+          "event_id": "evt_754bdb665da207",
+          "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
+          "source": "微博",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
+          "published_date": "2026-12-11"
         }
       ]
     },
     {
-      "headline": "线下渠道与年末消费刺激",
-      "analysis": "武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，显示商业地产与奥莱渠道仍在调整布局；上海跨年迎新消费季则通过消费券、国补、区补与商场大促叠加刺激年末消费。渠道扩张与消费刺激并行，意味着品牌需关注线下客流与促销节奏的变化。",
+      "headline": "线下渠道与年末消费刺激并行",
+      "analysis": "武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，显示商业体仍在扩张；上海跨年迎新消费季叠加消费券、国补、区补与商场大促。渠道供给增加与消费刺激同步，意味着年末零售竞争更依赖商场活动与补贴叠加，品牌需关注线下客流与促销节奏的匹配。",
       "event_ids": [
         "evt_67f6cbec3fee36",
         "evt_a76f1bceb810d7"
@@ -379,35 +379,82 @@
       ]
     }
   ],
-  "kids_consumer": [],
+  "kids_consumer": [
+    {
+      "event_id": "evt_bae50f835529c5",
+      "title": "1300元迪桑特裤子穿一年后起包 消费者询问原因",
+      "category": "行业动态",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [
+        "迪桑特"
+      ],
+      "source": "微博",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KR2ZLX3Bnd0g0LUJxSlluY2NHaWNuM1pjdlh3cjFoTjBSM25qSURSTi1mbEdqSEcxajNLZVVxQzhkT2pLb3gzRWo1OU90LXpTUGxiSDF1enRDR3I0dVkxVWp3bkg0T1RsZ2pvU3N2aw?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KR2ZLX3Bnd0g0LUJxSlluY2NHaWNuM1pjdlh3cjFoTjBSM25qSURSTi1mbEdqSEcxajNLZVVxQzhkT2pLb3gzRWo1OU90LXpTUGxiSDF1enRDR3I0dVkxVWp3bkg0T1RsZ2pvU3N2aw?oc=5",
+      "published_at": "2026-12-13T14:53+08:00",
+      "published_date": "2026-12-13",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 45,
+      "selection_score": 56,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_bae50f835529c5"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_109db32d4192b2",
+          "title": "1300元迪桑特裤子穿一年后起包 消费者询问原因",
+          "source": "微博",
+          "source_tier": "tier_3",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KR2ZLX3Bnd0g0LUJxSlluY2NHaWNuM1pjdlh3cjFoTjBSM25qSURSTi1mbEdqSEcxajNLZVVxQzhkT2pLb3gzRWo1OU90LXpTUGxiSDF1enRDR3I0dVkxVWp3bkg0T1RsZ2pvU3N2aw?oc=5",
+          "published_at": "2026-12-13T14:53+08:00",
+          "summary": ""
+        }
+      ]
+    }
+  ],
   "watchlist": [
     {
-      "title": "lululemon退出鞋类后的组织与品类调整",
+      "title": "lululemon退出鞋类后的品类聚焦",
       "event_ids": [
         "evt_24ad42baba3ffd",
-        "evt_dc83fd8aceab44"
+        "evt_7d27ef4bf0e791"
       ],
       "product_ids": [],
-      "reason": "观察裁员范围、鞋类业务退出节奏及后续品类聚焦动作。"
+      "reason": "观察其后续是否进一步收缩品类、裁员范围及中国大陆增长能否延续。"
     },
     {
-      "title": "年末消费刺激对线下渠道的带动",
+      "title": "On昂跑足球业务落地",
+      "event_ids": [
+        "evt_6af5eefe6e11e7",
+        "evt_754bdb665da207"
+      ],
+      "product_ids": [],
+      "reason": "观察姆巴佩签约后足球产品线与营销动作是否跟进。"
+    },
+    {
+      "title": "李宁库里品牌全球化进展",
+      "event_ids": [
+        "evt_47c2e1c022c7d9"
+      ],
+      "product_ids": [],
+      "reason": "观察库里品牌后续产品发布与海外渠道动作。"
+    },
+    {
+      "title": "年末线下消费刺激效果",
       "event_ids": [
         "evt_a76f1bceb810d7",
         "evt_67f6cbec3fee36"
       ],
       "product_ids": [],
-      "reason": "观察消费券与商场大促叠加后线下客流和促销节奏变化。"
-    },
-    {
-      "title": "运动品牌代言资源再分配",
-      "event_ids": [
-        "evt_754bdb665da207",
-        "evt_47c2e1c022c7d9",
-        "evt_cf539e1c2acb7b"
-      ],
-      "product_ids": [],
-      "reason": "观察On、李宁、安踏在足球篮球及综合体育营销上的后续动作。"
+      "reason": "观察消费券与商场大促叠加对线下客流和运动品牌门店的影响。"
     }
   ],
   "tracking": {
@@ -470,99 +517,21 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "lululemon三季度财报同时披露退出鞋类与裁员，是本周品牌战略调整的核心事件。"
+        "editorial_reason": "lululemon三季度营收下降并退出鞋类、裁员，中国大陆净营收增长，是本周最完整的品牌战略调整信号。"
       },
       {
-        "event_id": "evt_67f6cbec3fee36",
-        "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
-        "category": "渠道与零售",
-        "event_family": "store_channel",
-        "reporting_period": "",
-        "brands": [
-          "lululemon"
-        ],
-        "source": "36氪",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
-        "published_at": "2026-12-13T18:21+08:00",
-        "published_date": "2026-12-13",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 52,
-        "selection_score": 63,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_67f6cbec3fee36"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_e78eecfd607ea2",
-            "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
-            "source": "36氪",
-            "source_tier": "tier_2",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
-            "published_at": "2026-12-13T18:21+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，反映线下商业渠道仍在扩张调整。"
-      },
-      {
-        "event_id": "evt_a76f1bceb810d7",
-        "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
-        "category": "渠道与零售",
-        "event_family": "industry_event",
-        "reporting_period": "",
-        "brands": [],
-        "source": "澎湃新闻",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
-        "published_at": "2026-12-13T21:28+08:00",
-        "published_date": "2026-12-13",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 42,
-        "selection_score": 53,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_a76f1bceb810d7"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_09263d5ae628eb",
-            "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
-            "source": "澎湃新闻",
-            "source_tier": "tier_2",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
-            "published_at": "2026-12-13T21:28+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促，影响年末消费节奏。"
-      },
-      {
-        "event_id": "evt_754bdb665da207",
-        "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
+        "event_id": "evt_6af5eefe6e11e7",
+        "title": "On昂跑进军足球领域 签约姆巴佩 任命亨利为足球业务总监",
         "category": "行业动态",
-        "event_family": "endorsement_partnership",
+        "event_family": "management",
         "reporting_period": "",
         "brands": [
-          "Nike"
+          "On昂跑"
         ],
         "source": "微博",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
-        "published_at": "2026-12-11T12:43+08:00",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
+        "published_at": "2026-12-11T23:17+08:00",
         "published_date": "2026-12-11",
         "status": "new",
         "verification": "single_source",
@@ -571,24 +540,24 @@
         "direct_source_count": 0,
         "mention_count": 1,
         "editorial_score": 45,
-        "selection_score": 62,
+        "selection_score": 52,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_754bdb665da207"
+          "evt_6af5eefe6e11e7"
         ],
         "evidence": [
           {
-            "item_id": "src_3d6fc21722afbd",
-            "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
+            "item_id": "src_dbb58e52542af7",
+            "title": "On昂跑进军足球领域 签约姆巴佩 任命亨利为足球业务总监",
             "source": "微博",
             "source_tier": "tier_3",
             "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
-            "published_at": "2026-12-11T12:43+08:00",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
+            "published_at": "2026-12-11T23:17+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "姆巴佩结束近20年耐克合作转签On，涉及头部运动品牌代言格局变化。"
+        "editorial_reason": "On昂跑签约姆巴佩并任命亨利为足球业务总监，显示新兴运动品牌向足球品类扩张。"
       },
       {
         "event_id": "evt_47c2e1c022c7d9",
@@ -638,7 +607,85 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "库里签约李宁并推动库里品牌全球化，是国产运动品牌国际化的重要信号。"
+        "editorial_reason": "库里签约李宁并推动库里品牌全球化，涉及头部篮球资源与国产品牌国际化路径。"
+      },
+      {
+        "event_id": "evt_67f6cbec3fee36",
+        "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
+        "category": "渠道与零售",
+        "event_family": "store_channel",
+        "reporting_period": "",
+        "brands": [
+          "lululemon"
+        ],
+        "source": "36氪",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
+        "published_at": "2026-12-13T18:21+08:00",
+        "published_date": "2026-12-13",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 52,
+        "selection_score": 63,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_67f6cbec3fee36"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_e78eecfd607ea2",
+            "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
+            "source": "36氪",
+            "source_tier": "tier_2",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
+            "published_at": "2026-12-13T18:21+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "武汉光谷万象天地开业、西安SKP兵马俑奥莱开工，提供线下商业渠道扩张的观察样本。"
+      },
+      {
+        "event_id": "evt_a76f1bceb810d7",
+        "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
+        "category": "渠道与零售",
+        "event_family": "industry_event",
+        "reporting_period": "",
+        "brands": [],
+        "source": "澎湃新闻",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
+        "published_at": "2026-12-13T21:28+08:00",
+        "published_date": "2026-12-13",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 42,
+        "selection_score": 53,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_a76f1bceb810d7"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_09263d5ae628eb",
+            "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
+            "source": "澎湃新闻",
+            "source_tier": "tier_2",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
+            "published_at": "2026-12-13T21:28+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "上海跨年迎新消费季叠加消费券、国补、区补与商场大促，是年末消费刺激的渠道侧信号。"
       }
     ],
     "follow_up_selected": [],
@@ -812,26 +859,10 @@
     },
     {
       "type": "event",
-      "id": "evt_67f6cbec3fee36",
-      "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
-      "source": "36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
-      "published_date": "2026-12-13"
-    },
-    {
-      "type": "event",
-      "id": "evt_a76f1bceb810d7",
-      "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
-      "source": "澎湃新闻",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
-      "published_date": "2026-12-13"
-    },
-    {
-      "type": "event",
-      "id": "evt_754bdb665da207",
-      "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
+      "id": "evt_6af5eefe6e11e7",
+      "title": "On昂跑进军足球领域 签约姆巴佩 任命亨利为足球业务总监",
       "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
       "published_date": "2026-12-11"
     },
     {
@@ -852,6 +883,22 @@
     },
     {
       "type": "event",
+      "id": "evt_67f6cbec3fee36",
+      "title": "武汉光谷万象天地开业；西安SKP兵马俑奥莱开工；lululemon拟退出鞋类业务并裁员…",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xeU05dzRrNlZ3YjhfY2Q1dGdBY01iR2N6RWl1eHhWTmlhcHVUWDJJMXk1dDZEaV9obXZBaUpRVXFZZ0hwZEpVeVRYN2FWUQ?oc=5",
+      "published_date": "2026-12-13"
+    },
+    {
+      "type": "event",
+      "id": "evt_a76f1bceb810d7",
+      "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
+      "source": "澎湃新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOaUdaaWh0QkpSenVzS3JiQ0xTd2Q1eDR2VC1BOURndmRGNnNpcG9qTFZENGN6VnBHZ3ZRS1V5bWRnd3hXUUF2NnBuVFlMb3JCWVZLVE5OaFRTdGhIRnVkeA?oc=5",
+      "published_date": "2026-12-13"
+    },
+    {
+      "type": "event",
       "id": "evt_7d27ef4bf0e791",
       "title": "营收下滑9%，Lululemon新CEO为何先砍掉鞋履业务？",
       "source": "凤凰网",
@@ -860,18 +907,26 @@
     },
     {
       "type": "event",
-      "id": "evt_e8fe5817bc522d",
-      "title": "“中产神裤”宣布裁员：利润跌三成，放弃“造鞋梦”",
-      "source": "界面新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tMWw3TlRaYTBQVVZlaXVfUm1KSlp1bTVyMnRaX09uUzFqd2hxcTJrQjJoel85bUJBU1J2dXVnakF3anMxbllCcTdLVllCalJ4WElCQjdHM2E?oc=5",
-      "published_date": "2026-12-09"
+      "id": "evt_bae50f835529c5",
+      "title": "1300元迪桑特裤子穿一年后起包 消费者询问原因",
+      "source": "微博",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KR2ZLX3Bnd0g0LUJxSlluY2NHaWNuM1pjdlh3cjFoTjBSM25qSURSTi1mbEdqSEcxajNLZVVxQzhkT2pLb3gzRWo1OU90LXpTUGxiSDF1enRDR3I0dVkxVWp3bkg0T1RsZ2pvU3N2aw?oc=5",
+      "published_date": "2026-12-13"
     },
     {
       "type": "event",
-      "id": "evt_6af5eefe6e11e7",
-      "title": "On昂跑进军足球领域 签约姆巴佩 任命亨利为足球业务总监",
+      "id": "evt_dc83fd8aceab44",
+      "title": "耐克老兵上任三个月，给lululemon开出“瘦身”处方",
+      "source": "澎湃新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEaG9xNmRXTFBPdWpRRHcyV3NlNkZlVXE2cFZ4dUVLQXZQNXJrNlFGMDFXZFl1bFRoQnB4QlF5R2ZlSWFERHhiRTgyRDdOcEN0MDNZdXo5ekJzQ0Z3ZUptTA?oc=5",
+      "published_date": "2026-12-12"
+    },
+    {
+      "type": "event",
+      "id": "evt_754bdb665da207",
+      "title": "姆巴佩结束近20年耐克合作 签约瑞士运动品牌On成足球业务代言人",
       "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SnJKZ1RsUUgzZGQtcmtlNGpfd1pJZWpNQ011Y0UybmhFTEpHV3EzMWxNOVlfTlNDcFNEdmJTMlY4NV93WVJVbmZpN3o4TW92YV9qUVk4TWp2b2FZTm94MGt2YkNVX1VYcWduWk5n?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZZ0ROamgwNTdodGRJVWFkRGJyVjhfeHJZVVhxRm9Qa29mcmY3VWpvNVpLLXdTWGsyN1dTS2JNUXI4NWs0Q0ZrbjJ0SE5seHJsT0Z0aWhkTTF5QjhhWUlqUFlnRUdpRUtQXzc2Ry13?oc=5",
       "published_date": "2026-12-11"
     }
   ],
@@ -889,7 +944,7 @@
     "eligible_product_count": 0,
     "selected_product_count": 0,
     "conflict_count": 0,
-    "source_link_count": 11,
+    "source_link_count": 12,
     "selected_event_direct_link_count": 0,
     "selected_product_direct_link_count": 0,
     "event_rejections": {},
