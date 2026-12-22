@@ -1,20 +1,20 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-12-21T14:02+08:00",
+  "generated_at": "2026-12-22T12:45+08:00",
   "report_window": {
     "start_date": "2026-12-14",
     "end_date": "2026-12-20",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "耐克大中华区承压并调整线上渠道，国产品牌以供应链与联名强化本土竞争。",
-    "week_in_one_paragraph": "本周耐克财报显示大中华区营收下滑并计划深度调整线上渠道，同时羊年新品出现破发、清退线上经销商进入倒计时，渠道与价格秩序成为焦点。安踏发布服配供应链2030战略，李宁、FILA以联名和新年系列争夺节庆消费；亚瑟士步履系列开出中国首家独立门店。宏观端社零与北京消费数据提供背景。",
+    "weekly_thesis": "耐克大中华区营收下滑并调整线上渠道，国货品牌以供应链、联名和儿童专业产品应对。",
+    "week_in_one_paragraph": "本周耐克财报显示大中华区营收下滑，并计划深度调整线上渠道，同时有报道称其羊年新品多店破发、清退线上经销商进入倒计时。安踏发布服配供应链2030战略，李宁、FILA以新年联名和代言人强化节日营销。",
     "next_week_focus": [
-      "跟踪耐克线上经销商清退的具体节奏与渠道反馈。",
-      "观察安踏服配供应链2030战略的后续落地信息。",
-      "关注李宁、FILA节庆系列上新与联名传播进展。",
-      "留意亚瑟士步履系列独立门店的后续开店信息。",
-      "跟踪Nike SB儿童鞋款Day One的更多产品信息。"
+      "跟踪耐克线上经销商清退与渠道调整的后续动作。",
+      "关注耐克SB儿童鞋款Day One的上市渠道与定价信息。",
+      "观察安踏服配供应链2030战略的落地细节。",
+      "留意李宁、FILA新年主题系列的终端营销节奏。",
+      "关注儿童运动鞋专业功能产品的竞争动态。"
     ]
   },
   "key_developments": [
@@ -106,7 +106,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克大中华区营收10.14亿美元并调整线上渠道，直接影响国内运动品牌渠道竞争。"
+      "editorial_reason": "耐克大中华区营收下滑并调整线上渠道，直接影响国内运动品牌渠道竞争。"
     },
     {
       "event_id": "evt_26601266e4020f",
@@ -156,7 +156,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "羊年新品多店破发与清退线上经销商，反映新品定价与渠道秩序压力。"
+      "editorial_reason": "耐克羊年新品多店破发、清退线上经销商，反映其渠道调整进入执行阶段。"
     },
     {
       "event_id": "evt_999a1a61b1fdfb",
@@ -196,7 +196,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "安踏发布服配供应链2030战略，显示头部国产品牌向供应链平台化布局。"
+      "editorial_reason": "安踏发布服配供应链2030战略，显示国货龙头以供应链平台化布局长期竞争。"
     },
     {
       "event_id": "evt_bbd9abd55c3ab4",
@@ -236,7 +236,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "李宁故宫联名以新中式穿搭切入节庆消费，体现国潮联名竞争延续。"
+      "editorial_reason": "李宁故宫联名系列以新中式穿搭切入新年营销，体现国货文化联名方向。"
     },
     {
       "event_id": "evt_dcaf19896b4965",
@@ -274,13 +274,13 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "1—11月社零增长1.0%，为运动消费提供宏观背景参照。"
+      "editorial_reason": "1—11月社零总额增长1.0%，为消费环境提供官方宏观参照。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "耐克中国承压：财报与渠道调整并行",
-      "analysis": "耐克最新财报显示大中华区营收10.14亿美元，并计划深度调整线上渠道；同期报道其羊年新品多店破发、清退线上经销商进入倒计时。两件事共同指向外资头部品牌在华面临收入压力与渠道秩序重构，线上经销体系收缩可能改变国内运动品牌的渠道竞争格局，也提示新品定价与库存管理的重要性。",
+      "headline": "耐克大中华区承压与线上渠道调整",
+      "analysis": "耐克财报显示大中华区营收10.14亿美元，并计划深度调整线上渠道；同期报道称其羊年新品多店破发、清退线上经销商进入倒计时。两件事共同指向耐克在中国市场从规模扩张转向渠道与价格秩序调整，对国内运动品牌的线上竞争和经销商体系具有参照意义。",
       "event_ids": [
         "evt_fedc416e083c36",
         "evt_26601266e4020f"
@@ -303,8 +303,8 @@
       ]
     },
     {
-      "headline": "国产品牌节庆营销与供应链布局",
-      "analysis": "安踏发布服配供应链2030战略，强调创新驱动型平台；李宁以故宫联名演绎新中式穿搭，FILA携子品牌推出新年主题系列。头部国产品牌一面在供应链端做长期布局，一面以文化联名和节庆系列争夺消费注意力，显示竞争从单点产品转向供应链能力与节庆营销的组合。",
+      "headline": "国货品牌供应链与新年营销并行",
+      "analysis": "安踏发布服配供应链2030战略，强调创新驱动型平台；李宁以故宫联名演绎新中式穿搭，FILA携子品牌推出新年主题系列。国货品牌一面布局长期供应链能力，一面以文化联名和节日主题争夺新年消费场景，显示竞争从单品转向体系与营销节奏。",
       "event_ids": [
         "evt_999a1a61b1fdfb",
         "evt_bbd9abd55c3ab4",
@@ -335,20 +335,12 @@
       ]
     },
     {
-      "headline": "外资细分系列线下加码与消费背景",
-      "analysis": "亚瑟士步履系列开设中国市场首家独立门店，显示外资品牌以细分系列独立门店强化线下体验；同期1—11月社零增长1.0%，消费整体温和。两者并置说明在消费增速有限的背景下，品牌更依赖细分定位和线下场景争夺增量，门店形态与系列化运营值得持续观察。",
+      "headline": "消费环境与儿童专业产品信号",
+      "analysis": "国家统计局数据显示1—11月社会消费品零售总额增长1.0%，消费环境整体温和。结合本周儿童运动鞋产品信息，儿童专业运动产品仍是品牌差异化方向，但宏观数据仅作环境参照，不代表品类热度。",
       "event_ids": [
-        "evt_872fa851abab07",
         "evt_dcaf19896b4965"
       ],
       "evidence": [
-        {
-          "event_id": "evt_872fa851abab07",
-          "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
-          "source": "华丽志",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
-          "published_date": "2026-12-18"
-        },
         {
           "event_id": "evt_dcaf19896b4965",
           "title": "2026年1—11月份社会消费品零售总额增长1.0%",
@@ -417,7 +409,7 @@
           "published_date": "2026-12-19"
         }
       ],
-      "editorial_reason": "Nike SB首个儿童鞋款Day One，直接关联儿童运动鞋细分，对儿童品类布局有参照价值。"
+      "editorial_reason": "耐克SB首个儿童鞋款Day One，直接关联儿童运动鞋细分，值得关注其儿童产品线延伸。"
     },
     {
       "product_id": "prd_6df53fe6044cc3",
@@ -476,7 +468,7 @@
           "published_date": "2026-12-17"
         }
       ],
-      "editorial_reason": "Vaporfly 4与Streakfly 2体现耐克跑鞋创新节奏，可观察竞品跑鞋产品线更新。"
+      "editorial_reason": "Vaporfly 4与Streakfly 2体现耐克跑鞋创新，可对照国货跑鞋竞争方向。"
     },
     {
       "product_id": "prd_79272f0d1c65e6",
@@ -533,7 +525,7 @@
           "published_date": "2026-12-20"
         }
       ],
-      "editorial_reason": "Giannis Freak 8为耐克篮球鞋新品，可跟踪签名鞋系列迭代与篮球品类动向。"
+      "editorial_reason": "Giannis Freak 8为耐克篮球鞋新品，可观察其签名鞋产品节奏。"
     }
   ],
   "competitor_channel": [
@@ -815,30 +807,31 @@
   ],
   "watchlist": [
     {
-      "title": "耐克线上经销商清退进展",
+      "title": "耐克线上渠道调整落地",
       "event_ids": [
         "evt_fedc416e083c36",
         "evt_26601266e4020f"
       ],
       "product_ids": [],
-      "reason": "观察清退线上经销商是否落地，以及新品破发是否延续。"
+      "reason": "观察耐克清退线上经销商及新品价格秩序调整的后续执行。"
     },
     {
-      "title": "国产品牌节庆联名与新年系列",
-      "event_ids": [
-        "evt_bbd9abd55c3ab4",
-        "evt_473b6d01fd15df"
-      ],
-      "product_ids": [],
-      "reason": "观察李宁、FILA节庆系列后续上新与渠道反馈。"
-    },
-    {
-      "title": "儿童运动鞋竞品动向",
+      "title": "儿童专业运动鞋竞争",
       "event_ids": [],
       "product_ids": [
         "prd_b6c34678f19484"
       ],
-      "reason": "跟踪Nike SB儿童鞋款Day One的后续信息与儿童品类竞争。"
+      "reason": "观察耐克SB儿童鞋款上市后的渠道与定价信息。"
+    },
+    {
+      "title": "国货新年营销与供应链",
+      "event_ids": [
+        "evt_999a1a61b1fdfb",
+        "evt_bbd9abd55c3ab4",
+        "evt_473b6d01fd15df"
+      ],
+      "product_ids": [],
+      "reason": "观察安踏供应链战略、李宁与FILA新年系列的市场反馈。"
     }
   ],
   "tracking": {
@@ -931,7 +924,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克大中华区营收10.14亿美元并调整线上渠道，直接影响国内运动品牌渠道竞争。"
+        "editorial_reason": "耐克大中华区营收下滑并调整线上渠道，直接影响国内运动品牌渠道竞争。"
       },
       {
         "event_id": "evt_26601266e4020f",
@@ -981,7 +974,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "羊年新品多店破发与清退线上经销商，反映新品定价与渠道秩序压力。"
+        "editorial_reason": "耐克羊年新品多店破发、清退线上经销商，反映其渠道调整进入执行阶段。"
       },
       {
         "event_id": "evt_999a1a61b1fdfb",
@@ -1021,7 +1014,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "安踏发布服配供应链2030战略，显示头部国产品牌向供应链平台化布局。"
+        "editorial_reason": "安踏发布服配供应链2030战略，显示国货龙头以供应链平台化布局长期竞争。"
       },
       {
         "event_id": "evt_bbd9abd55c3ab4",
@@ -1061,7 +1054,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "李宁故宫联名以新中式穿搭切入节庆消费，体现国潮联名竞争延续。"
+        "editorial_reason": "李宁故宫联名系列以新中式穿搭切入新年营销，体现国货文化联名方向。"
       }
     ],
     "follow_up_selected": [
@@ -1101,7 +1094,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "1—11月社零增长1.0%，为运动消费提供宏观背景参照。"
+        "editorial_reason": "1—11月社零总额增长1.0%，为消费环境提供官方宏观参照。"
       }
     ],
     "verification_queue": [],
@@ -1401,14 +1394,6 @@
       "published_date": "2026-12-18"
     },
     {
-      "type": "event",
-      "id": "evt_872fa851abab07",
-      "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
-      "source": "华丽志",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
-      "published_date": "2026-12-18"
-    },
-    {
       "type": "product",
       "id": "prd_b6c34678f19484",
       "title": "Nike 首个儿童鞋",
@@ -1447,7 +1432,7 @@
     "eligible_product_count": 3,
     "selected_product_count": 3,
     "conflict_count": 0,
-    "source_link_count": 23,
+    "source_link_count": 22,
     "selected_event_direct_link_count": 0,
     "selected_product_direct_link_count": 0,
     "event_rejections": {},
