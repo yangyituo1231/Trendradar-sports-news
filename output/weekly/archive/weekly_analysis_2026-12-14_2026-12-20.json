@@ -1,20 +1,18 @@
 {
   "schema_version": "3.1",
-  "generated_at": "2026-12-23T11:50+08:00",
+  "generated_at": "2026-12-24T11:53+08:00",
   "report_window": {
     "start_date": "2026-12-14",
     "end_date": "2026-12-20",
     "timezone": "Asia/Shanghai"
   },
   "editorial": {
-    "weekly_thesis": "耐克大中华区营收下滑并调整线上渠道，国产品牌以供应链战略和新年主题系列应对竞争。",
-    "week_in_one_paragraph": "本周耐克2027财年Q2财报显示大中华区营收10.14亿美元、线上渠道将深度调整，同时羊年新品出现多店破发；安踏发布2030服配供应链战略，FILA与李宁分别以新年主题系列和故宫联名争夺节庆消费；宏观端社零总额增长1.0%，体育产业年终观察显示五省目标已超5万亿。",
+    "weekly_thesis": "本周核心变化是耐克最新财报：大中华区营收10.14亿美元，将深度调整线上渠道；同时关注零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察-...",
+    "week_in_one_paragraph": "本周已核验的主要变化包括：耐克最新财报：大中华区营收10.14亿美元，将深度调整线上渠道；零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目；耐克羊年新品多店破发，清退线上经销商进入倒计时。另有3项具名产品通过来源核验进入产品雷达。证据不足或存在冲突的内容未进入核心结论。",
     "next_week_focus": [
-      "跟踪耐克线上渠道调整对经销体系的具体影响。",
-      "关注安踏2030服配供应链战略的落地细节。",
-      "观察FILA与李宁节庆主题产品的后续营销动作。",
-      "留意儿童运动鞋新品与跑鞋技术迭代信息。",
-      "关注社零与体育产业政策数据的后续解读。"
+      "该事件已连续出现，下一周关注是否有官方数据或进一步动作。",
+      "继续核对中国市场发售信息、官方价格和产品技术资料。",
+      "继续核验矛盾报道及单一来源事件的官方后续。"
     ]
   },
   "key_developments": [
@@ -106,7 +104,45 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克大中华区营收10.14亿美元并调整线上渠道，直接影响儿童运动品牌渠道竞争。"
+      "editorial_reason": "属于品牌与公司的重要本周新事件且有多来源交叉报道。"
+    },
+    {
+      "event_id": "evt_6e7f1b50a3d02b",
+      "title": "零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目",
+      "category": "品牌与公司",
+      "event_family": "financial_results",
+      "reporting_period": "",
+      "brands": [],
+      "source": "亿邦动力",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+      "published_at": "2026-12-18T17:06+08:00",
+      "published_date": "2026-12-18",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 56,
+      "selection_score": 77,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_6e7f1b50a3d02b"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_7e491662d3ee3c",
+          "title": "零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目",
+          "source": "亿邦动力",
+          "source_tier": "tier_2",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+          "published_at": "2026-12-18T17:06+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "属于品牌与公司的重要本周新事件。"
     },
     {
       "event_id": "evt_26601266e4020f",
@@ -156,87 +192,7 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "耐克羊年新品多店破发且清退线上经销商，反映节庆新品定价与渠道秩序压力。"
-    },
-    {
-      "event_id": "evt_999a1a61b1fdfb",
-      "title": "安踏集团服配供应链2030战略蓝图发布",
-      "category": "品牌与公司",
-      "event_family": "industry_event",
-      "reporting_period": "",
-      "brands": [
-        "安踏"
-      ],
-      "source": "DoNews",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-      "published_at": "2026-12-18T21:33+08:00",
-      "published_date": "2026-12-18",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 53,
-      "selection_score": 65,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_999a1a61b1fdfb"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_bb59c649bb638b",
-          "title": "安踏集团服配供应链2030战略蓝图发布",
-          "source": "DoNews",
-          "source_tier": "tier_3",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-          "published_at": "2026-12-18T21:33+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "安踏发布2030服配供应链战略，显示头部国产品牌供应链平台化布局。"
-    },
-    {
-      "event_id": "evt_473b6d01fd15df",
-      "title": "华丽快讯｜FILA 携手旗下子品牌推出「羊羊自在」新年主题系列",
-      "category": "产品与科技",
-      "event_family": "product_launch",
-      "reporting_period": "",
-      "brands": [
-        "FILA"
-      ],
-      "source": "华丽志",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-      "published_at": "2026-12-18T18:38+08:00",
-      "published_date": "2026-12-18",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 43,
-      "selection_score": 55,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_473b6d01fd15df"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_38df8e917a1954",
-          "title": "华丽快讯｜FILA 携手旗下子品牌推出「羊羊自在」新年主题系列",
-          "source": "华丽志",
-          "source_tier": "tier_2",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-          "published_at": "2026-12-18T18:38+08:00",
-          "summary": ""
-        }
-      ],
-      "editorial_reason": "FILA携手子品牌推新年主题系列，节庆主题产品成为品牌集中动作。"
+      "editorial_reason": "属于产品与科技的重要本周新事件且有多来源交叉报道。"
     },
     {
       "event_id": "evt_dcaf19896b4965",
@@ -274,7 +230,45 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "1—11月社零总额增长1.0%，为消费环境提供官方宏观参照。"
+      "editorial_reason": "属于行业动态的重要上周事件后续且有官方来源。"
+    },
+    {
+      "event_id": "evt_6cbd855832af4d",
+      "title": "2026年1-11月北京消费市场运行情况",
+      "category": "行业动态",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [],
+      "source": "北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHltRDMzamJBMXNDR29iZHBIUHBHNmFIcUZFRjBxWkJzWXh4QVprbVlHU0N1VDJoaTlpLURUVENPbHBtWndzenJ2WUNLUTR6WVc0dnBIOVltLTRCRjJmZ05ZeFBCZFNxRk8xQWRRNEk3VnVXYkhHZU9ZOEJSNmV5Vg?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHltRDMzamJBMXNDR29iZHBIUHBHNmFIcUZFRjBxWkJzWXh4QVprbVlHU0N1VDJoaTlpLURUVENPbHBtWndzenJ2WUNLUTR6WVc0dnBIOVltLTRCRjJmZ05ZeFBCZFNxRk8xQWRRNEk3VnVXYkhHZU9ZOEJSNmV5Vg?oc=5",
+      "published_at": "2026-12-16T10:39+08:00",
+      "published_date": "2026-12-16",
+      "status": "new",
+      "verification": "official_source",
+      "is_official": true,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 49,
+      "selection_score": 65,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_6cbd855832af4d"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_faf8babb724e1a",
+          "title": "2026年1-11月北京消费市场运行情况",
+          "source": "北京市人民政府门户网站",
+          "source_tier": "official",
+          "is_official": true,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHltRDMzamJBMXNDR29iZHBIUHBHNmFIcUZFRjBxWkJzWXh4QVprbVlHU0N1VDJoaTlpLURUVENPbHBtWndzenJ2WUNLUTR6WVc0dnBIOVltLTRCRjJmZ05ZeFBCZFNxRk8xQWRRNEk3VnVXYkhHZU9ZOEJSNmV5Vg?oc=5",
+          "published_at": "2026-12-16T10:39+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "属于行业动态的重要本周新事件且有官方来源。"
     },
     {
       "event_id": "evt_3e20a80146723b",
@@ -312,16 +306,56 @@
           "summary": ""
         }
       ],
-      "editorial_reason": "体育产业年终观察显示五省目标已超5万亿，提示体育消费政策空间。"
+      "editorial_reason": "属于宏观与消费的重要本周新事件。"
+    },
+    {
+      "event_id": "evt_872fa851abab07",
+      "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
+      "category": "产品与科技",
+      "event_family": "store_channel",
+      "reporting_period": "",
+      "brands": [
+        "ASICS"
+      ],
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
+      "published_at": "2026-12-18T13:40+08:00",
+      "published_date": "2026-12-18",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 48,
+      "selection_score": 60,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_872fa851abab07"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_4956a44d081881",
+          "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
+          "source": "华丽志",
+          "source_tier": "tier_2",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
+          "published_at": "2026-12-18T13:40+08:00",
+          "summary": ""
+        }
+      ],
+      "editorial_reason": "属于产品与科技的重要本周新事件。"
     }
   ],
   "deep_dives": [
     {
-      "headline": "耐克大中华区承压与线上渠道调整",
-      "analysis": "耐克2027财年Q2大中华区营收10.14亿美元，并计划深度调整线上渠道；同期羊年新品出现多店破发，清退线上经销商进入倒计时。两件事共同指向国际品牌在华渠道秩序与新品定价承压，对儿童运动品牌意味着线上经销与节庆新品管理需更谨慎。",
+      "headline": "品牌与公司：本周变化",
+      "analysis": "本周该方向的主要证据包括：耐克最新财报：大中华区营收10.14亿美元，将深度调整线上渠道；零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目。",
       "event_ids": [
         "evt_fedc416e083c36",
-        "evt_26601266e4020f"
+        "evt_6e7f1b50a3d02b"
       ],
       "evidence": [
         {
@@ -332,72 +366,97 @@
           "published_date": "2026-12-18"
         },
         {
+          "event_id": "evt_6e7f1b50a3d02b",
+          "title": "零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目",
+          "source": "亿邦动力",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+          "published_date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "headline": "产品与科技：本周变化",
+      "analysis": "本周该方向的主要证据包括：耐克羊年新品多店破发，清退线上经销商进入倒计时；华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店。",
+      "event_ids": [
+        "evt_26601266e4020f",
+        "evt_872fa851abab07"
+      ],
+      "evidence": [
+        {
           "event_id": "evt_26601266e4020f",
           "title": "耐克羊年新品多店破发，清退线上经销商进入倒计时",
           "source": "21财经",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVh2c0l1REw1XzlHeTYyckJKYi1uUjRSMTd0MER2SW9EenFQdFBjZlJ4ZDlKbXc3T1JIb0lNRS0taDhhN1E5bG95ZXRlXzhaRW9XMjdZeWk1Z2pMdUpQb2dvUTliSV94OWx5SjhMbmM1VjdSQmJOZ0ljdFFYWU1yeFFpSTZ1UnItNlk4eg?oc=5",
           "published_date": "2026-12-20"
-        }
-      ]
-    },
-    {
-      "headline": "国产品牌供应链与节庆产品双线布局",
-      "analysis": "安踏发布2030服配供应链战略，强调创新驱动型平台；FILA携手子品牌推新年主题系列，李宁以故宫联名演绎新中式穿搭。头部国产品牌一面强化供应链平台能力，一面用节庆主题和文化联名争夺消费注意力，显示竞争从产品延伸到供应链与内容。",
-      "event_ids": [
-        "evt_999a1a61b1fdfb",
-        "evt_473b6d01fd15df",
-        "evt_bbd9abd55c3ab4"
-      ],
-      "evidence": [
-        {
-          "event_id": "evt_999a1a61b1fdfb",
-          "title": "安踏集团服配供应链2030战略蓝图发布",
-          "source": "DoNews",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-          "published_date": "2026-12-18"
         },
         {
-          "event_id": "evt_473b6d01fd15df",
-          "title": "华丽快讯｜FILA 携手旗下子品牌推出「羊羊自在」新年主题系列",
+          "event_id": "evt_872fa851abab07",
+          "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
           "source": "华丽志",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-          "published_date": "2026-12-18"
-        },
-        {
-          "event_id": "evt_bbd9abd55c3ab4",
-          "title": "李宁故宫联名系列 肖战演绎新中式穿搭",
-          "source": "微博",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CekV4SHE2bXFYVlVqV0NkTmUzTUlPdDlSQ3dvVldpdklmdHNiMDFPZ3hlbmZNSktqYUIxQ0U1TVc5dl96NEFGbzhJeUhNZ2ZJc2dUcmtRb3RyajBteFdRZS1jdS1hX0N4cUlN?oc=5",
-          "published_date": "2026-12-20"
-        }
-      ]
-    },
-    {
-      "headline": "消费与体育产业宏观参照",
-      "analysis": "国家统计局数据显示1—11月社零总额增长1.0%，体育产业年终观察提到五省目标已超5万亿。宏观消费增速温和与体育产业目标扩张并存，为儿童运动品牌判断消费环境与政策空间提供参照，但不宜据此推断具体品类热度。",
-      "event_ids": [
-        "evt_dcaf19896b4965",
-        "evt_3e20a80146723b"
-      ],
-      "evidence": [
-        {
-          "event_id": "evt_dcaf19896b4965",
-          "title": "2026年1—11月份社会消费品零售总额增长1.0%",
-          "source": "国家统计局",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSXhtcmNMMTZ6UE5MQWlyM0dXNzVYdEZ1MkJpZHNvNUVFRmhjaFh6MVpZd0NYcG02c3RBbEN6SEJTWkNQSFEyeS13YjludUs5VTlYeU94ejBoYVJKalNXUHRVX1l3X3UxcUNLTTlCOA?oc=5",
-          "published_date": "2026-12-15"
-        },
-        {
-          "event_id": "evt_3e20a80146723b",
-          "title": "年终稿丨五省目标已超5万亿，实现“7万亿”不会久远——2026中国体育产业年终观察",
-          "source": "新华网",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pci1OX1RPYnQ1U2gtckdTVk4xWl9XZGRSXzJrQ2FNZm9MQlVUazEyNzFJTHgyOFlmd3oxWU5sMHVfN3JncmdhaXVsbDF4dXBRWTBYRnFvUjNDQ004a0JFVVFpNFdfUWRBZk14Z01WZDFnb3Y5REtj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
           "published_date": "2026-12-18"
         }
       ]
     }
   ],
   "product_radar": [
+    {
+      "product_id": "prd_79272f0d1c65e6",
+      "brand": "Nike",
+      "product_name": "Freak 8",
+      "model_code": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "source": "About Nike",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
+      "official_url": "",
+      "image_url": "",
+      "headline": "Nike 推出全新 Giannis Freak 8",
+      "published_at": "2026-12-20T20:48+08:00",
+      "published_date": "2026-12-20",
+      "verification": "official",
+      "verification_reason": "官方来源单篇报道确认；链接解析失败时保留Google News中转链接。",
+      "evidence_status": "media_confirmed",
+      "is_official": true,
+      "confidence_score": 58,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "status": "new",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-20",
+      "evidence": {
+        "product": "Nike 推出全新 Giannis Freak 8",
+        "technology": "",
+        "price_or_release": "Nike 推出全新 Giannis Freak 8"
+      },
+      "coverage": [
+        {
+          "headline": "Nike 推出全新 Giannis Freak 8",
+          "source": "About Nike",
+          "source_tier": "official",
+          "is_official": true,
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
+          "direct_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
+          "published_at": "2026-12-20T20:48+08:00",
+          "published_date": "2026-12-20"
+        }
+      ],
+      "editorial_reason": "官方来源单篇报道确认；链接解析失败时保留Google News中转链接。"
+    },
     {
       "product_id": "prd_b6c34678f19484",
       "brand": "Nike",
@@ -455,7 +514,7 @@
           "published_date": "2026-12-19"
         }
       ],
-      "editorial_reason": "Nike SB首个儿童鞋款Day One，直接关联儿童运动鞋品类，值得关注国际品牌儿童线延伸。"
+      "editorial_reason": "官方来源单篇报道确认；链接解析失败时保留Google News中转链接。"
     },
     {
       "product_id": "prd_6df53fe6044cc3",
@@ -514,64 +573,7 @@
           "published_date": "2026-12-17"
         }
       ],
-      "editorial_reason": "Nike Vaporfly 4跑鞋创新发布，可作为跑鞋技术迭代的参照。"
-    },
-    {
-      "product_id": "prd_79272f0d1c65e6",
-      "brand": "Nike",
-      "product_name": "Freak 8",
-      "model_code": "",
-      "category": "商品趋势",
-      "audience": "成人/通用",
-      "scenarios": [],
-      "release_date": "",
-      "release_date_basis": "not_disclosed",
-      "price": {
-        "value": null,
-        "currency": "",
-        "display": "",
-        "basis": "not_disclosed"
-      },
-      "technologies": [],
-      "materials": [],
-      "source": "About Nike",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
-      "official_url": "",
-      "image_url": "",
-      "headline": "Nike 推出全新 Giannis Freak 8",
-      "published_at": "2026-12-20T20:48+08:00",
-      "published_date": "2026-12-20",
-      "verification": "official",
-      "verification_reason": "官方来源单篇报道确认；链接解析失败时保留Google News中转链接。",
-      "evidence_status": "media_confirmed",
-      "is_official": true,
-      "confidence_score": 58,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "credible_source_count": 0,
-      "official_evidence_count": 0,
-      "status": "new",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20",
-      "evidence": {
-        "product": "Nike 推出全新 Giannis Freak 8",
-        "technology": "",
-        "price_or_release": "Nike 推出全新 Giannis Freak 8"
-      },
-      "coverage": [
-        {
-          "headline": "Nike 推出全新 Giannis Freak 8",
-          "source": "About Nike",
-          "source_tier": "official",
-          "is_official": true,
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
-          "direct_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
-          "published_at": "2026-12-20T20:48+08:00",
-          "published_date": "2026-12-20"
-        }
-      ],
-      "editorial_reason": "Nike Giannis Freak 8篮球鞋新品，反映篮球鞋产品更新节奏。"
+      "editorial_reason": "官方来源单篇报道确认；链接解析失败时保留Google News中转链接。"
     }
   ],
   "competitor_channel": [
@@ -649,6 +651,45 @@
           "is_official": false,
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zdG9DS2VacUFqc2o1QXdmU2phZFVJeGJHNzBUZE91MHMtRTU2Vk5sZEJ6enNlWFdJOUpNdjFEakFlMUpHQ2hVd0xUczNSQVBmbzVXV05pRmEyd3A2MVoxLQ?oc=5",
           "published_at": "2026-12-18T12:49+08:00",
+          "summary": ""
+        }
+      ]
+    },
+    {
+      "event_id": "evt_999a1a61b1fdfb",
+      "title": "安踏集团服配供应链2030战略蓝图发布",
+      "category": "品牌与公司",
+      "event_family": "industry_event",
+      "reporting_period": "",
+      "brands": [
+        "安踏"
+      ],
+      "source": "DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
+      "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
+      "published_at": "2026-12-18T21:33+08:00",
+      "published_date": "2026-12-18",
+      "status": "new",
+      "verification": "single_source",
+      "is_official": false,
+      "source_count": 1,
+      "direct_source_count": 0,
+      "mention_count": 1,
+      "editorial_score": 53,
+      "selection_score": 65,
+      "summary_snippet": "",
+      "merged_event_ids": [
+        "evt_999a1a61b1fdfb"
+      ],
+      "evidence": [
+        {
+          "item_id": "src_bb59c649bb638b",
+          "title": "安踏集团服配供应链2030战略蓝图发布",
+          "source": "DoNews",
+          "source_tier": "tier_3",
+          "is_official": false,
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
+          "published_at": "2026-12-18T21:33+08:00",
           "summary": ""
         }
       ]
@@ -769,114 +810,33 @@
           "summary": ""
         }
       ]
-    },
-    {
-      "event_id": "evt_a0a12bd14c364d",
-      "title": "大中华区营收下滑29%，耐克要在中国推两项调整",
-      "category": "品牌与公司",
-      "event_family": "financial_results",
-      "reporting_period": "",
-      "brands": [
-        "Nike"
-      ],
-      "source": "观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3WVdoLUJXbTFGUm1aY0hWUEQwYldtZ3pielRjNGwzWk5SaEdKNF9uNWNxaWdGWXU5WDEzcE5jVjdVeGxMaEtTS25mb1VBSFF2ajJfOEhOblhFUjJkVnQ5YWg1dEE?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3WVdoLUJXbTFGUm1aY0hWUEQwYldtZ3pielRjNGwzWk5SaEdKNF9uNWNxaWdGWXU5WDEzcE5jVjdVeGxMaEtTS25mb1VBSFF2ajJfOEhOblhFUjJkVnQ5YWg1dEE?oc=5",
-      "published_at": "2026-12-18T19:45+08:00",
-      "published_date": "2026-12-18",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 47,
-      "selection_score": 64,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_a0a12bd14c364d"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_b2ac2dd0360077",
-          "title": "大中华区营收下滑29%，耐克要在中国推两项调整",
-          "source": "观察者网",
-          "source_tier": "tier_3",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3WVdoLUJXbTFGUm1aY0hWUEQwYldtZ3pielRjNGwzWk5SaEdKNF9uNWNxaWdGWXU5WDEzcE5jVjdVeGxMaEtTS25mb1VBSFF2ajJfOEhOblhFUjJkVnQ5YWg1dEE?oc=5",
-          "published_at": "2026-12-18T19:45+08:00",
-          "summary": ""
-        }
-      ]
     }
   ],
-  "kids_consumer": [
-    {
-      "event_id": "evt_0e75924c1fdb5d",
-      "title": "FILA首次集结全系列多位代言人，以多元姿态共同演绎「羊羊自在」 新年时尚群像",
-      "category": "产品与科技",
-      "event_family": "endorsement_partnership",
-      "reporting_period": "",
-      "brands": [
-        "FILA"
-      ],
-      "source": "美通社",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xa1pwUEx3MktRT0hSdW1LWVhScW9sajRjNVF6RHY5WkFHQzZzTGhsdC1qdVNYdFh3SGZON0RlT0lkQU9qT013Z0swU2tjTjB0VW1KTlEycw?oc=5",
-      "direct_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xa1pwUEx3MktRT0hSdW1LWVhScW9sajRjNVF6RHY5WkFHQzZzTGhsdC1qdVNYdFh3SGZON0RlT0lkQU9qT013Z0swU2tjTjB0VW1KTlEycw?oc=5",
-      "published_at": "2026-12-17T11:40+08:00",
-      "published_date": "2026-12-17",
-      "status": "new",
-      "verification": "single_source",
-      "is_official": false,
-      "source_count": 1,
-      "direct_source_count": 0,
-      "mention_count": 1,
-      "editorial_score": 44,
-      "selection_score": 56,
-      "summary_snippet": "",
-      "merged_event_ids": [
-        "evt_0e75924c1fdb5d"
-      ],
-      "evidence": [
-        {
-          "item_id": "src_33c7efcc5b42bc",
-          "title": "FILA首次集结全系列多位代言人，以多元姿态共同演绎「羊羊自在」 新年时尚群像",
-          "source": "美通社",
-          "source_tier": "tier_2",
-          "is_official": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xa1pwUEx3MktRT0hSdW1LWVhScW9sajRjNVF6RHY5WkFHQzZzTGhsdC1qdVNYdFh3SGZON0RlT0lkQU9qT013Z0swU2tjTjB0VW1KTlEycw?oc=5",
-          "published_at": "2026-12-17T11:40+08:00",
-          "summary": ""
-        }
-      ]
-    }
-  ],
+  "kids_consumer": [],
   "watchlist": [
     {
-      "title": "耐克线上渠道调整落地",
+      "title": "2026年1—11月份社会消费品零售总额增长1.0%",
       "event_ids": [
-        "evt_fedc416e083c36",
-        "evt_26601266e4020f"
+        "evt_dcaf19896b4965"
       ],
       "product_ids": [],
-      "reason": "观察清退线上经销商与渠道调整是否影响儿童运动品牌线上经销秩序。"
+      "reason": "该事件已连续出现，下一周关注是否有官方数据或进一步动作。"
     },
     {
-      "title": "儿童运动鞋新品竞争",
+      "title": "跟踪NikeFreak 8",
+      "event_ids": [],
+      "product_ids": [
+        "prd_79272f0d1c65e6"
+      ],
+      "reason": "继续核对中国市场发售信息、官方价格和产品技术资料。"
+    },
+    {
+      "title": "跟踪Nike首个儿童鞋",
       "event_ids": [],
       "product_ids": [
         "prd_b6c34678f19484"
       ],
-      "reason": "观察Nike SB儿童鞋款Day One的后续市场反馈及国产品牌儿童线应对。"
-    },
-    {
-      "title": "节庆主题产品表现",
-      "event_ids": [
-        "evt_473b6d01fd15df",
-        "evt_bbd9abd55c3ab4"
-      ],
-      "product_ids": [],
-      "reason": "观察FILA新年系列与李宁故宫联名在节庆消费中的后续动作。"
+      "reason": "继续核对中国市场发售信息、官方价格和产品技术资料。"
     }
   ],
   "tracking": {
@@ -969,7 +929,45 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克大中华区营收10.14亿美元并调整线上渠道，直接影响儿童运动品牌渠道竞争。"
+        "editorial_reason": "属于品牌与公司的重要本周新事件且有多来源交叉报道。"
+      },
+      {
+        "event_id": "evt_6e7f1b50a3d02b",
+        "title": "零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目",
+        "category": "品牌与公司",
+        "event_family": "financial_results",
+        "reporting_period": "",
+        "brands": [],
+        "source": "亿邦动力",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+        "published_at": "2026-12-18T17:06+08:00",
+        "published_date": "2026-12-18",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 56,
+        "selection_score": 77,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_6e7f1b50a3d02b"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_7e491662d3ee3c",
+            "title": "零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目",
+            "source": "亿邦动力",
+            "source_tier": "tier_2",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+            "published_at": "2026-12-18T17:06+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "属于品牌与公司的重要本周新事件。"
       },
       {
         "event_id": "evt_26601266e4020f",
@@ -1019,87 +1017,45 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "耐克羊年新品多店破发且清退线上经销商，反映节庆新品定价与渠道秩序压力。"
+        "editorial_reason": "属于产品与科技的重要本周新事件且有多来源交叉报道。"
       },
       {
-        "event_id": "evt_999a1a61b1fdfb",
-        "title": "安踏集团服配供应链2030战略蓝图发布",
-        "category": "品牌与公司",
+        "event_id": "evt_6cbd855832af4d",
+        "title": "2026年1-11月北京消费市场运行情况",
+        "category": "行业动态",
         "event_family": "industry_event",
         "reporting_period": "",
-        "brands": [
-          "安踏"
-        ],
-        "source": "DoNews",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-        "published_at": "2026-12-18T21:33+08:00",
-        "published_date": "2026-12-18",
+        "brands": [],
+        "source": "北京市人民政府门户网站",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHltRDMzamJBMXNDR29iZHBIUHBHNmFIcUZFRjBxWkJzWXh4QVprbVlHU0N1VDJoaTlpLURUVENPbHBtWndzenJ2WUNLUTR6WVc0dnBIOVltLTRCRjJmZ05ZeFBCZFNxRk8xQWRRNEk3VnVXYkhHZU9ZOEJSNmV5Vg?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHltRDMzamJBMXNDR29iZHBIUHBHNmFIcUZFRjBxWkJzWXh4QVprbVlHU0N1VDJoaTlpLURUVENPbHBtWndzenJ2WUNLUTR6WVc0dnBIOVltLTRCRjJmZ05ZeFBCZFNxRk8xQWRRNEk3VnVXYkhHZU9ZOEJSNmV5Vg?oc=5",
+        "published_at": "2026-12-16T10:39+08:00",
+        "published_date": "2026-12-16",
         "status": "new",
-        "verification": "single_source",
-        "is_official": false,
+        "verification": "official_source",
+        "is_official": true,
         "source_count": 1,
         "direct_source_count": 0,
         "mention_count": 1,
-        "editorial_score": 53,
+        "editorial_score": 49,
         "selection_score": 65,
         "summary_snippet": "",
         "merged_event_ids": [
-          "evt_999a1a61b1fdfb"
+          "evt_6cbd855832af4d"
         ],
         "evidence": [
           {
-            "item_id": "src_bb59c649bb638b",
-            "title": "安踏集团服配供应链2030战略蓝图发布",
-            "source": "DoNews",
-            "source_tier": "tier_3",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-            "published_at": "2026-12-18T21:33+08:00",
+            "item_id": "src_faf8babb724e1a",
+            "title": "2026年1-11月北京消费市场运行情况",
+            "source": "北京市人民政府门户网站",
+            "source_tier": "official",
+            "is_official": true,
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHltRDMzamJBMXNDR29iZHBIUHBHNmFIcUZFRjBxWkJzWXh4QVprbVlHU0N1VDJoaTlpLURUVENPbHBtWndzenJ2WUNLUTR6WVc0dnBIOVltLTRCRjJmZ05ZeFBCZFNxRk8xQWRRNEk3VnVXYkhHZU9ZOEJSNmV5Vg?oc=5",
+            "published_at": "2026-12-16T10:39+08:00",
             "summary": ""
           }
         ],
-        "editorial_reason": "安踏发布2030服配供应链战略，显示头部国产品牌供应链平台化布局。"
-      },
-      {
-        "event_id": "evt_473b6d01fd15df",
-        "title": "华丽快讯｜FILA 携手旗下子品牌推出「羊羊自在」新年主题系列",
-        "category": "产品与科技",
-        "event_family": "product_launch",
-        "reporting_period": "",
-        "brands": [
-          "FILA"
-        ],
-        "source": "华丽志",
-        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-        "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-        "published_at": "2026-12-18T18:38+08:00",
-        "published_date": "2026-12-18",
-        "status": "new",
-        "verification": "single_source",
-        "is_official": false,
-        "source_count": 1,
-        "direct_source_count": 0,
-        "mention_count": 1,
-        "editorial_score": 43,
-        "selection_score": 55,
-        "summary_snippet": "",
-        "merged_event_ids": [
-          "evt_473b6d01fd15df"
-        ],
-        "evidence": [
-          {
-            "item_id": "src_38df8e917a1954",
-            "title": "华丽快讯｜FILA 携手旗下子品牌推出「羊羊自在」新年主题系列",
-            "source": "华丽志",
-            "source_tier": "tier_2",
-            "is_official": false,
-            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-            "published_at": "2026-12-18T18:38+08:00",
-            "summary": ""
-          }
-        ],
-        "editorial_reason": "FILA携手子品牌推新年主题系列，节庆主题产品成为品牌集中动作。"
+        "editorial_reason": "属于行业动态的重要本周新事件且有官方来源。"
       },
       {
         "event_id": "evt_3e20a80146723b",
@@ -1137,7 +1093,47 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "体育产业年终观察显示五省目标已超5万亿，提示体育消费政策空间。"
+        "editorial_reason": "属于宏观与消费的重要本周新事件。"
+      },
+      {
+        "event_id": "evt_872fa851abab07",
+        "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
+        "category": "产品与科技",
+        "event_family": "store_channel",
+        "reporting_period": "",
+        "brands": [
+          "ASICS"
+        ],
+        "source": "华丽志",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
+        "direct_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
+        "published_at": "2026-12-18T13:40+08:00",
+        "published_date": "2026-12-18",
+        "status": "new",
+        "verification": "single_source",
+        "is_official": false,
+        "source_count": 1,
+        "direct_source_count": 0,
+        "mention_count": 1,
+        "editorial_score": 48,
+        "selection_score": 60,
+        "summary_snippet": "",
+        "merged_event_ids": [
+          "evt_872fa851abab07"
+        ],
+        "evidence": [
+          {
+            "item_id": "src_4956a44d081881",
+            "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
+            "source": "华丽志",
+            "source_tier": "tier_2",
+            "is_official": false,
+            "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
+            "published_at": "2026-12-18T13:40+08:00",
+            "summary": ""
+          }
+        ],
+        "editorial_reason": "属于产品与科技的重要本周新事件。"
       }
     ],
     "follow_up_selected": [
@@ -1177,7 +1173,7 @@
             "summary": ""
           }
         ],
-        "editorial_reason": "1—11月社零总额增长1.0%，为消费环境提供官方宏观参照。"
+        "editorial_reason": "属于行业动态的重要上周事件后续且有官方来源。"
       }
     ],
     "verification_queue": [],
@@ -1374,6 +1370,14 @@
     },
     {
       "type": "event",
+      "id": "evt_6e7f1b50a3d02b",
+      "title": "零售日报：珂谧营收4.5亿线下复购率超50% 2027年强化情绪洞察- 栏目",
+      "source": "亿邦动力",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FM0ZDZXctZHVsQU5MMDFtNk5QSDBKZVVqbUI4QlZ3RVk3WnFQUGpoSTVicmozLTFVWGlaWjJkY3I0U0FvSzdvZzJOMDNVaWJXV0tWM0dn?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "type": "event",
       "id": "evt_26601266e4020f",
       "title": "耐克羊年新品多店破发，清退线上经销商进入倒计时",
       "source": "21财经",
@@ -1390,22 +1394,6 @@
     },
     {
       "type": "event",
-      "id": "evt_999a1a61b1fdfb",
-      "title": "安踏集团服配供应链2030战略蓝图发布",
-      "source": "DoNews",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
-      "published_date": "2026-12-18"
-    },
-    {
-      "type": "event",
-      "id": "evt_473b6d01fd15df",
-      "title": "华丽快讯｜FILA 携手旗下子品牌推出「羊羊自在」新年主题系列",
-      "source": "华丽志",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5uQVhULWVqNlhGMnpWU29vdEFXTmpkZW0zVmZXUUJyakNkNkYyVTRKWXdYUDQtcEVLUVVRVER5akI?oc=5",
-      "published_date": "2026-12-18"
-    },
-    {
-      "type": "event",
       "id": "evt_dcaf19896b4965",
       "title": "2026年1—11月份社会消费品零售总额增长1.0%",
       "source": "国家统计局",
@@ -1414,10 +1402,26 @@
     },
     {
       "type": "event",
+      "id": "evt_6cbd855832af4d",
+      "title": "2026年1-11月北京消费市场运行情况",
+      "source": "北京市人民政府门户网站",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHltRDMzamJBMXNDR29iZHBIUHBHNmFIcUZFRjBxWkJzWXh4QVprbVlHU0N1VDJoaTlpLURUVENPbHBtWndzenJ2WUNLUTR6WVc0dnBIOVltLTRCRjJmZ05ZeFBCZFNxRk8xQWRRNEk3VnVXYkhHZU9ZOEJSNmV5Vg?oc=5",
+      "published_date": "2026-12-16"
+    },
+    {
+      "type": "event",
       "id": "evt_3e20a80146723b",
       "title": "年终稿丨五省目标已超5万亿，实现“7万亿”不会久远——2026中国体育产业年终观察",
       "source": "新华网",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pci1OX1RPYnQ1U2gtckdTVk4xWl9XZGRSXzJrQ2FNZm9MQlVUazEyNzFJTHgyOFlmd3oxWU5sMHVfN3JncmdhaXVsbDF4dXBRWTBYRnFvUjNDQ004a0JFVVFpNFdfUWRBZk14Z01WZDFnb3Y5REtj?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "type": "event",
+      "id": "evt_872fa851abab07",
+      "title": "华丽快讯｜亚瑟士步履系列开设中国市场首家独立门店",
+      "source": "华丽志",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CbUg0N2k4RlE4dHdMWGY2aERhenVLVDJNOHhxRHhwYm1rWEhiS0hPdlpzOUwyWWphNFh0RkRTY0M?oc=5",
       "published_date": "2026-12-18"
     },
     {
@@ -1434,6 +1438,14 @@
       "title": "财报发布，耐克透露战略调整线索",
       "source": "澎湃新闻",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zdG9DS2VacUFqc2o1QXdmU2phZFVJeGJHNzBUZE91MHMtRTU2Vk5sZEJ6enNlWFdJOUpNdjFEakFlMUpHQ2hVd0xUczNSQVBmbzVXV05pRmEyd3A2MVoxLQ?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "type": "event",
+      "id": "evt_999a1a61b1fdfb",
+      "title": "安踏集团服配供应链2030战略蓝图发布",
+      "source": "DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MFZHcGx6SWFoTGhNcVlxUlZNMi02cjc2X1hvMkRINE5lTTM2ZHhpN2RpVlNVTEYtY3pPcWc4NXZKLWZWUTBzZzZnQ0hlSFUyOUVXUlNzZm43VzRQdmc?oc=5",
       "published_date": "2026-12-18"
     },
     {
@@ -1461,27 +1473,11 @@
       "published_date": "2026-12-18"
     },
     {
-      "type": "event",
-      "id": "evt_a0a12bd14c364d",
-      "title": "大中华区营收下滑29%，耐克要在中国推两项调整",
-      "source": "观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3WVdoLUJXbTFGUm1aY0hWUEQwYldtZ3pielRjNGwzWk5SaEdKNF9uNWNxaWdGWXU5WDEzcE5jVjdVeGxMaEtTS25mb1VBSFF2ajJfOEhOblhFUjJkVnQ5YWg1dEE?oc=5",
-      "published_date": "2026-12-18"
-    },
-    {
-      "type": "event",
-      "id": "evt_0e75924c1fdb5d",
-      "title": "FILA首次集结全系列多位代言人，以多元姿态共同演绎「羊羊自在」 新年时尚群像",
-      "source": "美通社",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xa1pwUEx3MktRT0hSdW1LWVhScW9sajRjNVF6RHY5WkFHQzZzTGhsdC1qdVNYdFh3SGZON0RlT0lkQU9qT013Z0swU2tjTjB0VW1KTlEycw?oc=5",
-      "published_date": "2026-12-17"
-    },
-    {
-      "type": "event",
-      "id": "evt_bbd9abd55c3ab4",
-      "title": "李宁故宫联名系列 肖战演绎新中式穿搭",
-      "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CekV4SHE2bXFYVlVqV0NkTmUzTUlPdDlSQ3dvVldpdklmdHNiMDFPZ3hlbmZNSktqYUIxQ0U1TVc5dl96NEFGbzhJeUhNZ2ZJc2dUcmtRb3RyajBteFdRZS1jdS1hX0N4cUlN?oc=5",
+      "type": "product",
+      "id": "prd_79272f0d1c65e6",
+      "title": "Nike Freak 8",
+      "source": "About Nike",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
       "published_date": "2026-12-20"
     },
     {
@@ -1499,31 +1495,23 @@
       "source": "About Nike",
       "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQVUJFSG9aUEE5alJ6RU5rUkE0eTdkbmJHdW1sdXN1WDQ5eVNjMjA3QjU5NmhFWWJRMW11aXI2R3pIWHBlclZkbUZ2QlhRMWRUVms0T0JxOC1HUTdSdE5QZFI0RkRtbjdITFpvV2lGUVJ3VTdIZkcwRnh2UnhNU0c3dkN2M2xMejctRmRVRzBkZEVVeXdUVkYwRjFnRHduclY3V1RPdlpMSkt3Um5wUU5nTFpZSWJ4UHl1VVdnRW9sd0JFOHotMkd2ZFdENVdWRHhoQnd0MUVpblpublVNVmJGMGZUc0w2OUUxWlJ3U2owYWF1UXZXTTFOM2M1ZEVlOVF5cUdwUGNIaURfSTY0SmpBSTJBc1R1S3VsdUpPbklrZ2tUak9hcGhqNVQ0cw?oc=5",
       "published_date": "2026-12-17"
-    },
-    {
-      "type": "product",
-      "id": "prd_79272f0d1c65e6",
-      "title": "Nike Freak 8",
-      "source": "About Nike",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT2NqOVJLUnlFenBXNUpNMVBtMUxkcEM4NU1aajR2TVZBZEN1LW9NcEktS2RoY2Q5b25MYjAxMlVHbW9qVGhaaVdwOUdKa2RuTkdGWUFOOFp6Y3BUdUNtMTdmV0o1dTg0eTRfUXF5dEplSFVoTUkyY3VSNzJfUDI5UC1LeE9kQmVDRVZlWURCUEdRYXZrOS1nUVBQVW54NEplUTJsVC1pckVaT2V6TkZUeUh0bkQwVUV0V3doaHRuSlNoMEtycnRmcHRwbW5paTdKV2JwUG55elBTbTJscFRRV2pGc3RnUVZYNzJRRkJ6cjBxYm1OSFl1bHNfWjU2X3FVUlFOc0hlcXVzc290bDVMLUVIMmRFQW9uLTJHa0JxeXN6SzdWc05UcHg5ckROeHNzWXI5ZWVseWF3R3o2MGc?oc=5",
-      "published_date": "2026-12-20"
     }
   ],
   "data_quality": {
-    "ai_used": true,
-    "ai_error": "",
+    "ai_used": false,
+    "ai_error": "attempt 2: HTTPError('401 Client Error: Unauthorized for url: https://api.deepseek.com/chat/completions')",
     "source_schema_version": "2.1",
     "product_schema_version": "2.1",
     "raw_event_count": 21,
     "coalesced_event_count": 21,
     "eligible_event_count": 21,
-    "selected_event_count": 6,
+    "selected_event_count": 7,
     "raw_product_count": 15,
     "product_lead_count": 15,
     "eligible_product_count": 3,
     "selected_product_count": 3,
     "conflict_count": 0,
-    "source_link_count": 23,
+    "source_link_count": 22,
     "selected_event_direct_link_count": 0,
     "selected_product_direct_link_count": 0,
     "event_rejections": {},
@@ -1538,7 +1526,7 @@
       "宏观与消费": 1
     },
     "selected_status": {
-      "new": 5,
+      "new": 6,
       "follow_up": 1
     },
     "quality_notes": [
