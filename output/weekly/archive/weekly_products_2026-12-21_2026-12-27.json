@@ -1,0 +1,5428 @@
+{
+  "schema_version": "2.1",
+  "generated_at": "2026-12-28T15:13+08:00",
+  "report_window": {
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-27",
+    "timezone": "Asia/Shanghai"
+  },
+  "methodology": {
+    "purpose": "发现并核验周内出现的具体运动鞋服产品，不生成销量排名",
+    "sources": "周度资讯池 + Google News RSS + 可访问网页元数据/正文",
+    "active_campaigns": [],
+    "quality_gate": "进入products必须具备品牌、具体型号/系列名、周期内日期和原文直链，并满足官方单源或至少两家独立可信来源",
+    "missing_value_policy": "价格、货号、发售日、技术或图片未披露时保持为空，不进行猜测",
+    "image_policy": "仅保留官方页或原文页有效Open Graph图片；Google图标、Logo、占位图及跨产品重复图全部清空",
+    "lead_policy": "未达到核验门槛的具名商品进入product_leads/media_signals，不进入已核验产品清单",
+    "score_note": "confidence_score只代表资料完整度与来源可靠性，不代表销量或市场热度"
+  },
+  "stats": {
+    "query_count": 48,
+    "fetch_error_count": 1,
+    "candidate_count": 87,
+    "verified_product_count": 0,
+    "official_product_count": 0,
+    "multi_source_product_count": 0,
+    "new_product_count": 0,
+    "follow_up_product_count": 0,
+    "product_lead_count": 14,
+    "media_signal_count": 80,
+    "product_with_price_count": 0,
+    "product_with_release_date_count": 0,
+    "product_with_image_count": 0,
+    "duplicate_image_suppressed_count": 0,
+    "direct_source_product_count": 0,
+    "verification": {},
+    "lead_reasons": {
+      "missing_direct_source": 14
+    },
+    "rejected": {
+      "bad_or_non_product_topic": 25,
+      "outside_window": 16,
+      "no_product_signal": 95,
+      "missing_or_short_title": 4
+    }
+  },
+  "queries": [
+    {
+      "group": "product",
+      "query": "儿童运动鞋 新品 发布"
+    },
+    {
+      "group": "product",
+      "query": "青少年跑鞋 新品"
+    },
+    {
+      "group": "product",
+      "query": "儿童篮球鞋 新品"
+    },
+    {
+      "group": "product",
+      "query": "校园运动鞋 上新"
+    },
+    {
+      "group": "product",
+      "query": "跑鞋 新品 科技 发布"
+    },
+    {
+      "group": "product",
+      "query": "篮球鞋 新品 发布"
+    },
+    {
+      "group": "product",
+      "query": "运动品牌 防晒衣 新品"
+    },
+    {
+      "group": "product",
+      "query": "户外鞋服 新品 发布"
+    },
+    {
+      "group": "product",
+      "query": "恢复拖鞋 运动品牌 新品"
+    },
+    {
+      "group": "product",
+      "query": "运动凉鞋 新品"
+    },
+    {
+      "group": "product",
+      "query": "运动服饰 功能面料 新品"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"361儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"安踏儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"安踏\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"李宁YOUNG\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"李宁\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"特步儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"特步\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"Adidas\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"Puma\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"New Balance\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"ASICS\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"On昂跑\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"Salomon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"lululemon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"Alo Yoga\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"始祖鸟\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"The North Face\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"迪桑特\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"凯乐石\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"迪卡侬\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "brand_product",
+      "query": "\"巴拉巴拉\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+    },
+    {
+      "group": "official_site",
+      "query": "site:about.nike.com 鞋 发布"
+    },
+    {
+      "group": "official_site",
+      "query": "site:news.adidas.com 鞋 发布"
+    },
+    {
+      "group": "official_site",
+      "query": "site:anta.com 新品 跑鞋"
+    },
+    {
+      "group": "official_site",
+      "query": "site:lining.com 新品 跑鞋"
+    },
+    {
+      "group": "official_site",
+      "query": "site:361sport.com 新品"
+    },
+    {
+      "group": "official_site",
+      "query": "site:on.com 新品 跑鞋"
+    },
+    {
+      "group": "official_site",
+      "query": "site:hoka.com 新品 跑鞋"
+    },
+    {
+      "group": "official_site",
+      "query": "site:salomon.com 新品"
+    },
+    {
+      "group": "official_site",
+      "query": "site:newbalance.com 新品 鞋"
+    },
+    {
+      "group": "official_site",
+      "query": "site:asics.com 新品 跑鞋"
+    },
+    {
+      "group": "official_site",
+      "query": "site:thenorthface.com 新品 鞋服"
+    },
+    {
+      "group": "official_site",
+      "query": "site:lululemon.com 新品"
+    },
+    {
+      "group": "official_site",
+      "query": "site:anta.com 儿童 新品"
+    },
+    {
+      "group": "official_site",
+      "query": "site:361sport.com 儿童 新品"
+    }
+  ],
+  "fetch_errors": [
+    {
+      "query": "site:newbalance.com 新品 鞋",
+      "error": "HTTPError('429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anewbalance.com%20%E6%96%B0%E5%93%81%20%E9%9E%8B%20after%3A2026-12-20%20before%3A2026-12-28&hl=zh-CN&gl=CN&ceid=CN:zh-Hans')"
+    }
+  ],
+  "products": [],
+  "product_leads": [
+    {
+      "headline": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+      "brand": "Adidas",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGtWZ1B1bTI3NmJ1TXZTLVBGYzB6MW0zWHdfbTlrRXZrWl91MHFYZ2MwNkRwUkw2bEczcXFmOW9uc0FpcFBfaXk0ekNLVndrVDc4VzIyRWVHN0pTZGFhQ3R3N212bXhDMmtzVXlKWktkV0VfUVo1SHJLekxkMTRiXzJWZkpwS1VvamtoVzBaTC0tUDJCTjA2MF9R?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T11:56+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Adidas\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "UltraBOOST",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [
+        "BOOST"
+      ],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+        "technology": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+        "price_or_release": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 40,
+      "product_id": "prd_1a9852208bc318",
+      "coverage": [
+        {
+          "headline": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+          "source": "Hypebeast CN",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-25T11:56+08:00",
+          "published_date": "2026-12-25",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_7bb57572d55d20",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+      "brand": "HOKA",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "香港01",
+      "source_homepage": "https://global.hk01.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQaDBjclhRQ0FYMGV1cEtKYmRKcTZWMFdiNnFrY0tTeF90QkVpaTFmUWVfMXl1VnVrN0owNlBPdTQybkUtcjcyVEl4SFRyODRROUp3X002Rlp1ejI4NndkZ3ItQnRPYTRrVndtZEZueWlDTjJLaURseExhRVlZSHFCY0F5SXEzVFY4MTdWb0dnR1Z3ZGVVaTkzZ2NnT0ItR0otb1Zyek1OR1E5Wmg5Z3B6Zy1UT1NnTzJLTVFiR1VaY2J6QUlta21JS2prMmVpZzJzdTg2LXRlaVpya2dIZXJWX0lsdVFWeE11RExIOG8tZUpuQ1liZlU0Y2hWbF91QWp3bmRDTlJSZXdnUTJZQnJYNWlnVGRqc0V6ekdoOUo1Xzhyb0V4blBuR0NYVkxndDlRdmtzWXg3c0dIakVtdGRjQWtCNDdyeUxMLWx3SDdlS1lKU1FLZGxudW15N3B5LU9SVWxEZ3hGV0k2WGJEQXNiaFFOZHBLeTlZeHhEd2RyRm1jS0dGcUx5MlBGaUpyZk1yMDdOZ3A3Zi1wdDhWUmdFSzhn?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T15:29+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "陈镇荣实测顶级碳板跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [
+        "碳板"
+      ],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+        "technology": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+        "price_or_release": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 40,
+      "product_id": "prd_6ce1d3016911db",
+      "coverage": [
+        {
+          "headline": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+          "source": "香港01",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-24T15:29+08:00",
+          "published_date": "2026-12-24",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_3e9fc464a4bdca",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+      "brand": "Nike",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "FLIGHTCLUB中文站",
+      "source_homepage": "https://www.flightclub.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XWXB5NFBFTUtpeVhhMzJIc25hdG9aaElYZm5pdE5tWW1GMkNmNFpVMDNva3dhdWRiek5yWDN4QVUwSWlxSU1KWHVwNTc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T11:51+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "经典编织跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [
+        "Flyknit"
+      ],
+      "materials": [
+        "Flyknit"
+      ],
+      "official_url": "",
+      "evidence": {
+        "product": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+        "technology": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+        "price_or_release": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 40,
+      "product_id": "prd_408d9ad68d55ee",
+      "coverage": [
+        {
+          "headline": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+          "source": "FLIGHTCLUB中文站",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-24T11:51+08:00",
+          "published_date": "2026-12-24",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_a149e7ce99a1fc",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相",
+      "brand": "361°",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://k.sina.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YdTRsb3lsdGlTWEhmSkppazlPZ0p4WUZKT0tiTllHMmlVRkhkZEpfM3BGR0R4eDh5eHNxZ2JDVjRncnQ4bC0wQ1NSYzRsbUkyRWlHdV9ULVNBLU5aYUk0ajZaakI3RlNKVDRGc3luWVYwQQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T15:02+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "篮球鞋 新品 发布"
+      ],
+      "product_name": "飞燃6",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相",
+        "technology": "",
+        "price_or_release": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_67ddb33d5f708b",
+      "coverage": [
+        {
+          "headline": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相",
+          "source": "新浪网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-27T15:02+08:00",
+          "published_date": "2026-12-27",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_39c888f25593b1",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍",
+      "brand": "安踏",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "凤凰网",
+      "source_homepage": "https://finance.ifeng.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40eGRncFBfVThObjlDSV9WOTdIdlltT3FJYm96eFZ3WmVoRVgwN1NhZlQtNUFvNG8zSjhnUmxKM2t2REFNM21vVlA2VnM2SDcz?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T13:51+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "financial_results",
+      "query_groups": [
+        "brand_business",
+        "research",
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动品牌 中国市场",
+        "运动鞋服 行业报告",
+        "鞋服行业 数据",
+        "\"安踏\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "product_name": "中国运动鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍",
+        "technology": "",
+        "price_or_release": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_a9eb748b3b5d12",
+      "coverage": [
+        {
+          "headline": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍",
+          "source": "凤凰网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-27T13:51+08:00",
+          "published_date": "2026-12-27",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_988430375d1065",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99",
+      "brand": "The North Face",
+      "category": "户外服饰",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "北美省钱快报",
+      "source_homepage": "https://www.dealmoon.ca",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kWTc2RHcwWjRXWVE2c2YxRUNQUWMydDZwdnM3dFVjQzBmd2FQYldhSHI0cTYtNWhMSk9VOHFxSmRGLUQwLWZ3azlyUEtyOFdxMjVsVnhLMGFhQmFHTlUteUdUbDdDb0dDeHJ0c09TSVNURUwxNENj?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T11:57+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"The North Face\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "1996羽绒服",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99",
+        "technology": "",
+        "price_or_release": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_66e38c50321908",
+      "coverage": [
+        {
+          "headline": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99",
+          "source": "北美省钱快报",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-27T11:57+08:00",
+          "published_date": "2026-12-27",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_5b792d3f775a26",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！",
+      "brand": "HOKA",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "北美省钱快报",
+      "source_homepage": "https://www.dealmoon.ca",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPek9KZTk3NGlJSU04NWRZX1htYlFtTjN6Qm9hakZ3OVpYOUZfU1ZuYXFrSGZTREdtQUhrTnRzdHZOb3Fjb1Y0UVFBakw5aktGOXN4Yk1aZDRGNjhzYkJPbTVBdUxYWm5oWl85T3ZiTkRaVjl3X1NpejBHcW1td1NfNlhaYzFhMWVyNUtMZTQxTGl2VVA3RXV4OGtSbGRWX3h6bWZHQV9YdXpIT0dRNDRRcUZ5WlBRcXZiTXBKWDlxazRWekF3eTdQZDh5TGtqM0tPcWgyeENEakFvMXFPN096cEFhbGZkSS1haUtFdUk1RTZJcUdSOWtScDRpVkhiN3dLQkdyN2E0SVBKT1ZvaWREVEh6S3FRUQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T11:10+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "Bondi 9",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！",
+        "technology": "",
+        "price_or_release": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_fafc68b1aded19",
+      "coverage": [
+        {
+          "headline": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！",
+          "source": "北美省钱快报",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-26T11:10+08:00",
+          "published_date": "2026-12-26",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_6f357ff706a9b2",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)",
+      "brand": "The North Face",
+      "category": "户外服饰",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "北美省钱快报",
+      "source_homepage": "https://www.dealmoon.ca",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcE5SV3JZbFBQOFpFYmF0UGxKNnlmdzN2QlkwOW5uRkJtakN3bVR0Ump6dXVMQVUwRzdaRWZaWWo2bm5JZGg1TjQtV3lHWlN5ZVRIYjVPd1h6azFLNmZfal9Da0pwbjVOUHE2NWdWelhBbzU3V3REVGZnTmhYRGItVXJpWFZ6Z1lVWkJOWk81T1piMFhtQmVucUtxa2dkRFhfSno5anE4SDdvby1YT1ljUGlyUlpSeUt1VGJkdEhSaW52eVdPdG1ja2dhWW53ekFYOXd5M0JjVWg?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T09:43+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Salomon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"The North Face\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "550蓬羽绒服",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [
+        "针织"
+      ],
+      "official_url": "",
+      "evidence": {
+        "product": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)",
+        "technology": "",
+        "price_or_release": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_1110bce9abe4ca",
+      "coverage": [
+        {
+          "headline": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)",
+          "source": "北美省钱快报",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-26T09:43+08:00",
+          "published_date": "2026-12-26",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_c8f6c7411356ef",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻",
+      "brand": "特步",
+      "category": "儿童运动鞋",
+      "audience": "儿童/青少年",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://www.sina.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ZmJGMm50eTJ2eXZPQUcxYy1EOVh2RTdQQVYyYk9pMGlaQS1EVkZ5alB6TUc3VFZ5WmpmMHlzY1pmX1RwcEJmU2FIQUtmcjlWMWtjeTNnY1FiUEhuUFZJQzBHRQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T00:35+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"特步\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "这双童鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻",
+        "technology": "",
+        "price_or_release": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_87c6e0e05aa6a6",
+      "coverage": [
+        {
+          "headline": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻",
+          "source": "新浪网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-26T00:35+08:00",
+          "published_date": "2026-12-26",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_d55cfaa2c1c480",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义",
+      "brand": "安踏",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "风闻",
+      "source_homepage": "https://user.guancha.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwdTlvM0RJMERYcEQyNzQwUzdNQ3NyMzNuSGRieGNMWVYwb3ZKMWJCU25kLUVVaXJoQk1HQ213dXFaMGFzWWg0OFdVZS04RVVzUHJGaVl5NEFnSktEOWxhWktUYlNXTzRyeVE?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T21:03+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"安踏\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "是在跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义",
+        "technology": "",
+        "price_or_release": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_a3673889ac1f84",
+      "coverage": [
+        {
+          "headline": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义",
+          "source": "风闻",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-25T21:03+08:00",
+          "published_date": "2026-12-25",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_7081c336ce79e4",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
+      "brand": "Nike",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM21KMHVtRGNCVERjVU1SejhGNHhMN0Rwb3VyVDlpQkhZSHNpb2hFZmZHUE91UEtBQVhCZXVCWG45SnR0WUhDSGE3dko1NzJ2T3c5WDVoUDFsbWcyX1hVNjlsemJBMm5nLXIyX21fRktCR2VUOW1uVnZYbjlta2MwYkJuQTRycGxGQVdKQXRZNjhIME42WllKZ2FKc2o5eWc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T13:39+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "Wemby 1",
+      "product_name_basis": "model_code_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
+        "technology": "",
+        "price_or_release": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_c164792adf0d02",
+      "coverage": [
+        {
+          "headline": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
+          "source": "Hypebeast CN",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-25T13:39+08:00",
+          "published_date": "2026-12-25",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_ab5e0b54c7700f",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "买李宁正品跑鞋，鞋底竟被挖了个洞？",
+      "brand": "李宁",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "搜狐网",
+      "source_homepage": "https://timeline.sohu.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WUlFRSHZfOGlLMHBZLThJTFh3LWtDVGRRaFRkekp6RnF4U3BfQ3FlSzBfSVFMNk9ra1c3bEtuOHBnRU1tcUU2MFdQZk94Sm43N0Rr?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T09:00+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "low_quality_source",
+      "event_family": "industry_event",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"李宁\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"李宁\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "买正品跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "买李宁正品跑鞋，鞋底竟被挖了个洞？",
+        "technology": "",
+        "price_or_release": "买李宁正品跑鞋，鞋底竟被挖了个洞？"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_bcb81d3116b10c",
+      "coverage": [
+        {
+          "headline": "买李宁正品跑鞋，鞋底竟被挖了个洞？",
+          "source": "搜狐网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-23T09:00+08:00",
+          "published_date": "2026-12-23",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_db99c7df4e08ff",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華",
+      "brand": "HOKA",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WVVFOVjRaWXNhcWZxZUhJV0FPb3MzTWhsdnRCVFduZzI1dV9INW1rd0ljaW9uZG96OFE0M2RfWS02cEZUSUlSUDFiNVdmT1JlZlhvejJXaDRQbkd0SzZyZGhBTlJKVFBQeGd2WUhiOFo?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-22T16:11+08:00",
+      "published_date": "2026-12-22",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "Bondi 10",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華",
+        "technology": "",
+        "price_or_release": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_eb6fa3a0467a0d",
+      "coverage": [
+        {
+          "headline": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華",
+          "source": "Hypebeast CN",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-22T16:11+08:00",
+          "published_date": "2026-12-22",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_2901e8db979661",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭",
+      "brand": "安踏儿童",
+      "category": "跑鞋",
+      "audience": "儿童/青少年",
+      "scenarios": [
+        "跑步",
+        "校园运动",
+        "亲子出行"
+      ],
+      "source": "中华网",
+      "source_homepage": "https://tech.china.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByemZNRF8ySGQyMHFNWkNZM1J0RzRpcmcyY1lmOGg1TXJ1MHNTam1IcHByd0tfaGozNlE0VWxCZmg0Yk1ZT0xUaXNkZm0ybGNDN3UtSDV6QmpFenZBWWpWekNGTENCM1AtbWhTUUln?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-21T13:54+08:00",
+      "published_date": "2026-12-21",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"安踏儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "携最新足弓跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭",
+        "technology": "",
+        "price_or_release": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_a205c7ad854a4d",
+      "coverage": [
+        {
+          "headline": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭",
+          "source": "中华网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-21T13:54+08:00",
+          "published_date": "2026-12-21",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_61940341ab173e",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    }
+  ],
+  "category_signals": [
+    {
+      "category": "商品趋势",
+      "evidence_count": 59,
+      "brands": [
+        "未识别品牌",
+        "Nike",
+        "361°",
+        "FILA",
+        "安踏",
+        "迪卡侬"
+      ],
+      "evidence": [
+        {
+          "title": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相",
+          "source": "新浪网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YdTRsb3lsdGlTWEhmSkppazlPZ0p4WUZKT0tiTllHMmlVRkhkZEpfM3BGR0R4eDh5eHNxZ2JDVjRncnQ4bC0wQ1NSYzRsbUkyRWlHdV9ULVNBLU5aYUk0ajZaakI3RlNKVDRGc3luWVYwQQ?oc=5"
+        },
+        {
+          "title": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍",
+          "source": "凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40eGRncFBfVThObjlDSV9WOTdIdlltT3FJYm96eFZ3WmVoRVgwN1NhZlQtNUFvNG8zSjhnUmxKM2t2REFNM21vVlA2VnM2SDcz?oc=5"
+        },
+        {
+          "title": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
+          "source": "Hypebeast CN",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM21KMHVtRGNCVERjVU1SejhGNHhMN0Rwb3VyVDlpQkhZSHNpb2hFZmZHUE91UEtBQVhCZXVCWG45SnR0WUhDSGE3dko1NzJ2T3c5WDVoUDFsbWcyX1hVNjlsemJBMm5nLXIyX21fRktCR2VUOW1uVnZYbjlta2MwYkJuQTRycGxGQVdKQXRZNjhIME42WllKZ2FKc2o5eWc?oc=5"
+        },
+        {
+          "title": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+          "source": "Hypebeast CN",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGtWZ1B1bTI3NmJ1TXZTLVBGYzB6MW0zWHdfbTlrRXZrWl91MHFYZ2MwNkRwUkw2bEczcXFmOW9uc0FpcFBfaXk0ekNLVndrVDc4VzIyRWVHN0pTZGFhQ3R3N212bXhDMmtzVXlKWktkV0VfUVo1SHJLekxkMTRiXzJWZkpwS1VvamtoVzBaTC0tUDJCTjA2MF9R?oc=5"
+        },
+        {
+          "title": "Nike 携手谢伊·吉尔杰斯-亚历山大推出全新签名鞋Shai 002，将创意理念化为个性表达— NIKE, Inc.",
+          "source": "About Nike",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYS1kbFlFTDVpQVZIcVhTUncwd3ZtV1NKaUFEX3ZPdzljWmprNXM2Q1JEdU5mOVBrVnpGMTRvMlI2QUU0UmJtY1ctclpXTEpxSi1LQWVTNlNsMkVhby1CYm1UMm5TVnBLR25lcUhtREE3ZTVGRTNqbjl4azQ4NzFkbVJZT3V4bFNBeGJTMTVsZzZMOUxKV1R3VUxWSVpaSUExb1JHVFl0NTY3YmdxVzZzTlVMNXlSVmJWcm9nRHNuRkVjZzhXcWVxZ1ctajJnYTJOMi1kZkZjc1dLWEFUNTdJ?oc=5"
+        },
+        {
+          "title": "Nike 与孟买印度人队携手推出首款球衣，开启合作新篇章— NIKE, Inc.",
+          "source": "About Nike",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GNmIyNVNQRWZXRGRYbU1zNHBXdmdHYVQ4RUd2eDdLSnVGZllhc0U2VVZyZXhmWHFVTTNDcU5oOXdOc1FkVWRILTJIRklMYzZSZ0ctV3JQZ2xKTGttLWtwM1NzSklXd192?oc=5"
+        }
+      ],
+      "note": "证据数量只代表本周可见媒体/官方信息数量，不代表销量或搜索热度。"
+    },
+    {
+      "category": "跑鞋",
+      "evidence_count": 11,
+      "brands": [
+        "HOKA",
+        "未识别品牌",
+        "安踏",
+        "Nike",
+        "李宁",
+        "安踏儿童"
+      ],
+      "evidence": [
+        {
+          "title": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！",
+          "source": "北美省钱快报",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPek9KZTk3NGlJSU04NWRZX1htYlFtTjN6Qm9hakZ3OVpYOUZfU1ZuYXFrSGZTREdtQUhrTnRzdHZOb3Fjb1Y0UVFBakw5aktGOXN4Yk1aZDRGNjhzYkJPbTVBdUxYWm5oWl85T3ZiTkRaVjl3X1NpejBHcW1td1NfNlhaYzFhMWVyNUtMZTQxTGl2VVA3RXV4OGtSbGRWX3h6bWZHQV9YdXpIT0dRNDRRcUZ5WlBRcXZiTXBKWDlxazRWekF3eTdQZDh5TGtqM0tPcWgyeENEakFvMXFPN096cEFhbGZkSS1haUtFdUk1RTZJcUdSOWtScDRpVkhiN3dLQkdyN2E0SVBKT1ZvaWREVEh6S3FRUQ?oc=5"
+        },
+        {
+          "title": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义",
+          "source": "风闻",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwdTlvM0RJMERYcEQyNzQwUzdNQ3NyMzNuSGRieGNMWVYwb3ZKMWJCU25kLUVVaXJoQk1HQ213dXFaMGFzWWg0OFdVZS04RVVzUHJGaVl5NEFnSktEOWxhWktUYlNXTzRyeVE?oc=5"
+        },
+        {
+          "title": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+          "source": "香港01",
+          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQaDBjclhRQ0FYMGV1cEtKYmRKcTZWMFdiNnFrY0tTeF90QkVpaTFmUWVfMXl1VnVrN0owNlBPdTQybkUtcjcyVEl4SFRyODRROUp3X002Rlp1ejI4NndkZ3ItQnRPYTRrVndtZEZueWlDTjJLaURseExhRVlZSHFCY0F5SXEzVFY4MTdWb0dnR1Z3ZGVVaTkzZ2NnT0ItR0otb1Zyek1OR1E5Wmg5Z3B6Zy1UT1NnTzJLTVFiR1VaY2J6QUlta21JS2prMmVpZzJzdTg2LXRlaVpya2dIZXJWX0lsdVFWeE11RExIOG8tZUpuQ1liZlU0Y2hWbF91QWp3bmRDTlJSZXdnUTJZQnJYNWlnVGRqc0V6ekdoOUo1Xzhyb0V4blBuR0NYVkxndDlRdmtzWXg3c0dIakVtdGRjQWtCNDdyeUxMLWx3SDdlS1lKU1FLZGxudW15N3B5LU9SVWxEZ3hGV0k2WGJEQXNiaFFOZHBLeTlZeHhEd2RyRm1jS0dGcUx5MlBGaUpyZk1yMDdOZ3A3Zi1wdDhWUmdFSzhn?oc=5"
+        },
+        {
+          "title": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+          "source": "FLIGHTCLUB中文站",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XWXB5NFBFTUtpeVhhMzJIc25hdG9aaElYZm5pdE5tWW1GMkNmNFpVMDNva3dhdWRiek5yWDN4QVUwSWlxSU1KWHVwNTc?oc=5"
+        },
+        {
+          "title": "买李宁正品跑鞋，鞋底竟被挖了个洞？",
+          "source": "搜狐网",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WUlFRSHZfOGlLMHBZLThJTFh3LWtDVGRRaFRkekp6RnF4U3BfQ3FlSzBfSVFMNk9ra1c3bEtuOHBnRU1tcUU2MFdQZk94Sm43N0Rr?oc=5"
+        },
+        {
+          "title": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華",
+          "source": "Hypebeast CN",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WVVFOVjRaWXNhcWZxZUhJV0FPb3MzTWhsdnRCVFduZzI1dV9INW1rd0ljaW9uZG96OFE0M2RfWS02cEZUSUlSUDFiNVdmT1JlZlhvejJXaDRQbkd0SzZyZGhBTlJKVFBQeGd2WUhiOFo?oc=5"
+        }
+      ],
+      "note": "证据数量只代表本周可见媒体/官方信息数量，不代表销量或搜索热度。"
+    },
+    {
+      "category": "户外服饰",
+      "evidence_count": 7,
+      "brands": [
+        "未识别品牌",
+        "The North Face",
+        "巴拉巴拉"
+      ],
+      "evidence": [
+        {
+          "title": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99",
+          "source": "北美省钱快报",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kWTc2RHcwWjRXWVE2c2YxRUNQUWMydDZwdnM3dFVjQzBmd2FQYldhSHI0cTYtNWhMSk9VOHFxSmRGLUQwLWZ3azlyUEtyOFdxMjVsVnhLMGFhQmFHTlUteUdUbDdDb0dDeHJ0c09TSVNURUwxNENj?oc=5"
+        },
+        {
+          "title": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)",
+          "source": "北美省钱快报",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcE5SV3JZbFBQOFpFYmF0UGxKNnlmdzN2QlkwOW5uRkJtakN3bVR0Ump6dXVMQVUwRzdaRWZaWWo2bm5JZGg1TjQtV3lHWlN5ZVRIYjVPd1h6azFLNmZfal9Da0pwbjVOUHE2NWdWelhBbzU3V3REVGZnTmhYRGItVXJpWFZ6Z1lVWkJOWk81T1piMFhtQmVucUtxa2dkRFhfSno5anE4SDdvby1YT1ljUGlyUlpSeUt1VGJkdEhSaW52eVdPdG1ja2dhWW53ekFYOXd5M0JjVWg?oc=5"
+        },
+        {
+          "title": "曾签下王石的“户外鼻祖”，卖冲锋衣亏了1400万，卖芯片反赚8000万",
+          "source": "36氪",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFLUNOTC1YYWhuYzh0dFQ5dTJGNHJyQ0hlTFhkRzdDajZLaDhWLXlRM3lsYjgya2txOW5EZDBFblZWdk1iY3V3MXdoMExlZw?oc=5"
+        },
+        {
+          "title": "把小恐龙穿在身上，三防面料好打理，过年带娃出门不怕脏。|巴拉巴拉|绒绒王国萌兽系列|羽绒服_新浪新闻",
+          "source": "新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yZl9zdmF6a0FSbU5uV2JQeGRWS0MzUDFaRVN5Vi02SldXUDdSVjhsckdhSUF3X2luaWpXU0x0YzlzN3VIM1VRWVFFVXFDZDhBSWFKOTNkdUZBb1J4cGkxZEFzTQ?oc=5"
+        },
+        {
+          "title": "近八千元羽绒服最小充绒量不足百克，“抗极寒”靠面料升温？羽绒服高价背后",
+          "source": "泰山财经",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTWGVCRlBaNTZKRDAwQ3A4MHpVMXl6TVNrMGhXc1Naa0RwQmRkeHlucDdnV3pnRlFXdVV5aUU2RjIzc1hhbUltOTNuRkZJUzZxRjJsVklDeS1CbF9BN3NVVkJVZ3Q5bmc?oc=5"
+        },
+        {
+          "title": "把萌兽帽子穿身上，三防面料不怕脏，两百块内的冬日温暖。|巴拉巴拉|羽绒服_新浪新闻",
+          "source": "新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOLWJWTzlndmJOeU1mcUxBQWRGVUVRTWtITUpXYURCRnRSQlNKOHI3ZTlSSHBMMFd6Nmg3U1A5Z1hsWXdPeWEzMWtwVFFlZXl0ckJBWFdKYzdWZ084ZG01UXRyYw?oc=5"
+        }
+      ],
+      "note": "证据数量只代表本周可见媒体/官方信息数量，不代表销量或搜索热度。"
+    },
+    {
+      "category": "儿童运动鞋",
+      "evidence_count": 1,
+      "brands": [
+        "特步"
+      ],
+      "evidence": [
+        {
+          "title": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻",
+          "source": "新浪网",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ZmJGMm50eTJ2eXZPQUcxYy1EOVh2RTdQQVYyYk9pMGlaQS1EVkZ5alB6TUc3VFZ5WmpmMHlzY1pmX1RwcEJmU2FIQUtmcjlWMWtjeTNnY1FiUEhuUFZJQzBHRQ?oc=5"
+        }
+      ],
+      "note": "证据数量只代表本周可见媒体/官方信息数量，不代表销量或搜索热度。"
+    },
+    {
+      "category": "运动服饰",
+      "evidence_count": 1,
+      "brands": [
+        "未识别品牌"
+      ],
+      "evidence": [
+        {
+          "title": "中金品牌服装行业2027年度展望：看好供给收缩为中国运动服饰龙头企业带来的机会",
+          "source": "AASTOCKS.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTEpLZGI4NXpOcW13UEpSVnJITm00U2VZV045WlFMU3hpN3FzUG16QWFIZUZaaG1ORng2UllnS0E5b1dTNjdtNzg4alNzalhlMU50aGctYVBmOS1BZ21iQ2pXaVEzYnZ5di1aU19GSEpfUy1QR3dmZUFoOGI4eTNkekxNU1JYdUhOQTBzaUtCQ0ZhTC1OS1FuUDlOYkN6UQ?oc=5"
+        }
+      ],
+      "note": "证据数量只代表本周可见媒体/官方信息数量，不代表销量或搜索热度。"
+    },
+    {
+      "category": "运动配件",
+      "evidence_count": 1,
+      "brands": [
+        "安踏儿童"
+      ],
+      "evidence": [
+        {
+          "title": "安踏儿童亮相广州亲子跑，儿童冬季运动装备升级",
+          "source": "huacheng.gz-cmc.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWTVXSTBsMlYxbEozTzh1U3VydHdDVXNIUnh1ckxGdC05RGFhcjlfX3ZVTDNHdHJDWXI0TU1tNTUxbDNjd1BkZUpDSXhrOEVXeWR3TjZXWnZGdEtIT0dPREpGSU5XcDJNUzlGREVfTmloZFBQSnZIREZVVzZEWjFMM2ZWME9OejJmdWc?oc=5"
+        }
+      ],
+      "note": "证据数量只代表本周可见媒体/官方信息数量，不代表销量或搜索热度。"
+    }
+  ],
+  "media_signals": [
+    {
+      "headline": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相",
+      "brand": "361°",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://k.sina.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YdTRsb3lsdGlTWEhmSkppazlPZ0p4WUZKT0tiTllHMmlVRkhkZEpfM3BGR0R4eDh5eHNxZ2JDVjRncnQ4bC0wQ1NSYzRsbUkyRWlHdV9ULVNBLU5aYUk0ajZaakI3RlNKVDRGc3luWVYwQQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T15:02+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "篮球鞋 新品 发布"
+      ],
+      "product_name": "飞燃6",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相",
+        "technology": "",
+        "price_or_release": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_67ddb33d5f708b",
+      "coverage": [
+        {
+          "headline": "361°品牌日发布年度科技新品矩阵，飞燃6、JOKER3等多款尖货亮相",
+          "source": "新浪网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-27T15:02+08:00",
+          "published_date": "2026-12-27",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_39c888f25593b1",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍",
+      "brand": "安踏",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "凤凰网",
+      "source_homepage": "https://finance.ifeng.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40eGRncFBfVThObjlDSV9WOTdIdlltT3FJYm96eFZ3WmVoRVgwN1NhZlQtNUFvNG8zSjhnUmxKM2t2REFNM21vVlA2VnM2SDcz?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T13:51+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "financial_results",
+      "query_groups": [
+        "brand_business",
+        "research",
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动品牌 中国市场",
+        "运动鞋服 行业报告",
+        "鞋服行业 数据",
+        "\"安踏\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "product_name": "中国运动鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍",
+        "technology": "",
+        "price_or_release": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_a9eb748b3b5d12",
+      "coverage": [
+        {
+          "headline": "中国运动鞋服市场格局：安踏集团2025年份额升至21.8%，2026年上半年集团收入约为耐克大中华区两倍",
+          "source": "凤凰网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-27T13:51+08:00",
+          "published_date": "2026-12-27",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_988430375d1065",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99",
+      "brand": "The North Face",
+      "category": "户外服饰",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "北美省钱快报",
+      "source_homepage": "https://www.dealmoon.ca",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kWTc2RHcwWjRXWVE2c2YxRUNQUWMydDZwdnM3dFVjQzBmd2FQYldhSHI0cTYtNWhMSk9VOHFxSmRGLUQwLWZ3azlyUEtyOFdxMjVsVnhLMGFhQmFHTlUteUdUbDdDb0dDeHJ0c09TSVNURUwxNENj?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T11:57+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"The North Face\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "1996羽绒服",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99",
+        "technology": "",
+        "price_or_release": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_66e38c50321908",
+      "coverage": [
+        {
+          "headline": "Boxing Day：Simons大上新 北面1996羽绒服$321 3折起 拉夫围巾一律$99",
+          "source": "北美省钱快报",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-27T11:57+08:00",
+          "published_date": "2026-12-27",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_5b792d3f775a26",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！",
+      "brand": "HOKA",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "北美省钱快报",
+      "source_homepage": "https://www.dealmoon.ca",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPek9KZTk3NGlJSU04NWRZX1htYlFtTjN6Qm9hakZ3OVpYOUZfU1ZuYXFrSGZTREdtQUhrTnRzdHZOb3Fjb1Y0UVFBakw5aktGOXN4Yk1aZDRGNjhzYkJPbTVBdUxYWm5oWl85T3ZiTkRaVjl3X1NpejBHcW1td1NfNlhaYzFhMWVyNUtMZTQxTGl2VVA3RXV4OGtSbGRWX3h6bWZHQV9YdXpIT0dRNDRRcUZ5WlBRcXZiTXBKWDlxazRWekF3eTdQZDh5TGtqM0tPcWgyeENEakFvMXFPN096cEFhbGZkSS1haUtFdUk1RTZJcUdSOWtScDRpVkhiN3dLQkdyN2E0SVBKT1ZvaWREVEh6S3FRUQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T11:10+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "Bondi 9",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！",
+        "technology": "",
+        "price_or_release": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_fafc68b1aded19",
+      "coverage": [
+        {
+          "headline": "HOKA Bondi 9跑鞋全网底价$120(原$200)🔥1件包邮！ 6.7折起+无门槛额外7.5折！",
+          "source": "北美省钱快报",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-26T11:10+08:00",
+          "published_date": "2026-12-26",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_6f357ff706a9b2",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)",
+      "brand": "The North Face",
+      "category": "户外服饰",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "北美省钱快报",
+      "source_homepage": "https://www.dealmoon.ca",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcE5SV3JZbFBQOFpFYmF0UGxKNnlmdzN2QlkwOW5uRkJtakN3bVR0Ump6dXVMQVUwRzdaRWZaWWo2bm5JZGg1TjQtV3lHWlN5ZVRIYjVPd1h6azFLNmZfal9Da0pwbjVOUHE2NWdWelhBbzU3V3REVGZnTmhYRGItVXJpWFZ6Z1lVWkJOWk81T1piMFhtQmVucUtxa2dkRFhfSno5anE4SDdvby1YT1ljUGlyUlpSeUt1VGJkdEhSaW52eVdPdG1ja2dhWW53ekFYOXd5M0JjVWg?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T09:43+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Salomon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"The North Face\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "550蓬羽绒服",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [
+        "针织"
+      ],
+      "official_url": "",
+      "evidence": {
+        "product": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)",
+        "technology": "",
+        "price_or_release": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_1110bce9abe4ca",
+      "coverage": [
+        {
+          "headline": "Boxing Day：SAIL 大促HH针织帽离谱史低$8、北面面包靴$49 2折起! 550蓬羽绒服$105(原$350)",
+          "source": "北美省钱快报",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-26T09:43+08:00",
+          "published_date": "2026-12-26",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_c8f6c7411356ef",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻",
+      "brand": "特步",
+      "category": "儿童运动鞋",
+      "audience": "儿童/青少年",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://www.sina.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2ZmJGMm50eTJ2eXZPQUcxYy1EOVh2RTdQQVYyYk9pMGlaQS1EVkZ5alB6TUc3VFZ5WmpmMHlzY1pmX1RwcEJmU2FIQUtmcjlWMWtjeTNnY1FiUEhuUFZJQzBHRQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T00:35+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"特步\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "这双童鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻",
+        "technology": "",
+        "price_or_release": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_87c6e0e05aa6a6",
+      "coverage": [
+        {
+          "headline": "把跑道穿在脚上，这双特步童鞋的推进感提升9%|特步|XTEP POWER|XTEP ACE_新浪新闻",
+          "source": "新浪网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-26T00:35+08:00",
+          "published_date": "2026-12-26",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_d55cfaa2c1c480",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义",
+      "brand": "安踏",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "风闻",
+      "source_homepage": "https://user.guancha.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwdTlvM0RJMERYcEQyNzQwUzdNQ3NyMzNuSGRieGNMWVYwb3ZKMWJCU25kLUVVaXJoQk1HQ213dXFaMGFzWWg0OFdVZS04RVVzUHJGaVl5NEFnSktEOWxhWktUYlNXTzRyeVE?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T21:03+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"安踏\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "是在跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义",
+        "technology": "",
+        "price_or_release": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_a3673889ac1f84",
+      "coverage": [
+        {
+          "headline": "广马破三榜登顶背后 是安踏在跑鞋品类的长期主义",
+          "source": "风闻",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-25T21:03+08:00",
+          "published_date": "2026-12-25",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_7081c336ce79e4",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
+      "brand": "Nike",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM21KMHVtRGNCVERjVU1SejhGNHhMN0Rwb3VyVDlpQkhZSHNpb2hFZmZHUE91UEtBQVhCZXVCWG45SnR0WUhDSGE3dko1NzJ2T3c5WDVoUDFsbWcyX1hVNjlsemJBMm5nLXIyX21fRktCR2VUOW1uVnZYbjlta2MwYkJuQTRycGxGQVdKQXRZNjhIME42WllKZ2FKc2o5eWc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T13:39+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "Wemby 1",
+      "product_name_basis": "model_code_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
+        "technology": "",
+        "price_or_release": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_c164792adf0d02",
+      "coverage": [
+        {
+          "headline": "消息稱 Nike 將於 2027 年秋季推出 Victor Wembanyama 簽名鞋款 Wemby 1 Totality",
+          "source": "Hypebeast CN",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-25T13:39+08:00",
+          "published_date": "2026-12-25",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_ab5e0b54c7700f",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+      "brand": "Adidas",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGtWZ1B1bTI3NmJ1TXZTLVBGYzB6MW0zWHdfbTlrRXZrWl91MHFYZ2MwNkRwUkw2bEczcXFmOW9uc0FpcFBfaXk0ekNLVndrVDc4VzIyRWVHN0pTZGFhQ3R3N212bXhDMmtzVXlKWktkV0VfUVo1SHJLekxkMTRiXzJWZkpwS1VvamtoVzBaTC0tUDJCTjA2MF9R?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T11:56+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Adidas\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "UltraBOOST",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [
+        "BOOST"
+      ],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+        "technology": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+        "price_or_release": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 40,
+      "product_id": "prd_1a9852208bc318",
+      "coverage": [
+        {
+          "headline": "Timothée Chalamet 与 adidas 以 UltraBOOST 鞋底打造《Dune》专属靴款",
+          "source": "Hypebeast CN",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-25T11:56+08:00",
+          "published_date": "2026-12-25",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_7bb57572d55d20",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+      "brand": "HOKA",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "香港01",
+      "source_homepage": "https://global.hk01.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQaDBjclhRQ0FYMGV1cEtKYmRKcTZWMFdiNnFrY0tTeF90QkVpaTFmUWVfMXl1VnVrN0owNlBPdTQybkUtcjcyVEl4SFRyODRROUp3X002Rlp1ejI4NndkZ3ItQnRPYTRrVndtZEZueWlDTjJLaURseExhRVlZSHFCY0F5SXEzVFY4MTdWb0dnR1Z3ZGVVaTkzZ2NnT0ItR0otb1Zyek1OR1E5Wmg5Z3B6Zy1UT1NnTzJLTVFiR1VaY2J6QUlta21JS2prMmVpZzJzdTg2LXRlaVpya2dIZXJWX0lsdVFWeE11RExIOG8tZUpuQ1liZlU0Y2hWbF91QWp3bmRDTlJSZXdnUTJZQnJYNWlnVGRqc0V6ekdoOUo1Xzhyb0V4blBuR0NYVkxndDlRdmtzWXg3c0dIakVtdGRjQWtCNDdyeUxMLWx3SDdlS1lKU1FLZGxudW15N3B5LU9SVWxEZ3hGV0k2WGJEQXNiaFFOZHBLeTlZeHhEd2RyRm1jS0dGcUx5MlBGaUpyZk1yMDdOZ3A3Zi1wdDhWUmdFSzhn?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T15:29+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "陈镇荣实测顶级碳板跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [
+        "碳板"
+      ],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+        "technology": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+        "price_or_release": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 40,
+      "product_id": "prd_6ce1d3016911db",
+      "coverage": [
+        {
+          "headline": "跑鞋推荐｜陈镇荣实测HOKA顶级碳板跑鞋 以最强利器征战人生初马",
+          "source": "香港01",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-24T15:29+08:00",
+          "published_date": "2026-12-24",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_3e9fc464a4bdca",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+      "brand": "Nike",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "FLIGHTCLUB中文站",
+      "source_homepage": "https://www.flightclub.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XWXB5NFBFTUtpeVhhMzJIc25hdG9aaElYZm5pdE5tWW1GMkNmNFpVMDNva3dhdWRiek5yWDN4QVUwSWlxSU1KWHVwNTc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T11:51+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "经典编织跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [
+        "Flyknit"
+      ],
+      "materials": [
+        "Flyknit"
+      ],
+      "official_url": "",
+      "evidence": {
+        "product": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+        "technology": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+        "price_or_release": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 40,
+      "product_id": "prd_408d9ad68d55ee",
+      "coverage": [
+        {
+          "headline": "经典编织跑鞋回归！Nike Flyknit Runner 即将登场！",
+          "source": "FLIGHTCLUB中文站",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-24T11:51+08:00",
+          "published_date": "2026-12-24",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_a149e7ce99a1fc",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "买李宁正品跑鞋，鞋底竟被挖了个洞？",
+      "brand": "李宁",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "搜狐网",
+      "source_homepage": "https://timeline.sohu.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WUlFRSHZfOGlLMHBZLThJTFh3LWtDVGRRaFRkekp6RnF4U3BfQ3FlSzBfSVFMNk9ra1c3bEtuOHBnRU1tcUU2MFdQZk94Sm43N0Rr?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T09:00+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "low_quality_source",
+      "event_family": "industry_event",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"李宁\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"李宁\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "买正品跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "买李宁正品跑鞋，鞋底竟被挖了个洞？",
+        "technology": "",
+        "price_or_release": "买李宁正品跑鞋，鞋底竟被挖了个洞？"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_bcb81d3116b10c",
+      "coverage": [
+        {
+          "headline": "买李宁正品跑鞋，鞋底竟被挖了个洞？",
+          "source": "搜狐网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-23T09:00+08:00",
+          "published_date": "2026-12-23",
+          "source_tier": "low",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_db99c7df4e08ff",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華",
+      "brand": "HOKA",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WVVFOVjRaWXNhcWZxZUhJV0FPb3MzTWhsdnRCVFduZzI1dV9INW1rd0ljaW9uZG96OFE0M2RfWS02cEZUSUlSUDFiNVdmT1JlZlhvejJXaDRQbkd0SzZyZGhBTlJKVFBQeGd2WUhiOFo?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-22T16:11+08:00",
+      "published_date": "2026-12-22",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "Bondi 10",
+      "product_name_basis": "model_name_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華",
+        "technology": "",
+        "price_or_release": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_eb6fa3a0467a0d",
+      "coverage": [
+        {
+          "headline": "HOKA 推出全新 Bondi 10 跑鞋，將極致緩震性能再度昇華",
+          "source": "Hypebeast CN",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-22T16:11+08:00",
+          "published_date": "2026-12-22",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_2901e8db979661",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭",
+      "brand": "安踏儿童",
+      "category": "跑鞋",
+      "audience": "儿童/青少年",
+      "scenarios": [
+        "跑步",
+        "校园运动",
+        "亲子出行"
+      ],
+      "source": "中华网",
+      "source_homepage": "https://tech.china.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByemZNRF8ySGQyMHFNWkNZM1J0RzRpcmcyY1lmOGg1TXJ1MHNTam1IcHByd0tfaGozNlE0VWxCZmg0Yk1ZT0xUaXNkZm0ybGNDN3UtSDV6QmpFenZBWWpWekNGTENCM1AtbWhTUUln?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-21T13:54+08:00",
+      "published_date": "2026-12-21",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"安踏儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "携最新足弓跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭",
+        "technology": "",
+        "price_or_release": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_a205c7ad854a4d",
+      "coverage": [
+        {
+          "headline": "安踏儿童携最新足弓跑鞋3.0助力广州亲子跑 让足弓健康走近更多家庭",
+          "source": "中华网",
+          "url": "",
+          "direct_url": "",
+          "link_status": "google_news_fallback",
+          "published_at": "2026-12-21T13:54+08:00",
+          "published_date": "2026-12-21",
+          "source_tier": "tier_3",
+          "is_official": false
+        }
+      ],
+      "source_count": 1,
+      "direct_source_count": 0,
+      "credible_source_count": 0,
+      "official_evidence_count": 0,
+      "evidence_status": "lead",
+      "verification_gate_reason": "missing_direct_source",
+      "signal_id": "pld_61940341ab173e",
+      "signal_type": "product_lead",
+      "lead_reason": "missing_direct_source",
+      "note": "具名商品证据尚未达到官方单源或两家独立可信来源的核验门槛。"
+    },
+    {
+      "headline": "Nike 携手谢伊·吉尔杰斯-亚历山大推出全新签名鞋Shai 002，将创意理念化为个性表达— NIKE, Inc.",
+      "brand": "Nike",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "About Nike",
+      "source_homepage": "https://about.nike.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYS1kbFlFTDVpQVZIcVhTUncwd3ZtV1NKaUFEX3ZPdzljWmprNXM2Q1JEdU5mOVBrVnpGMTRvMlI2QUU0UmJtY1ctclpXTEpxSi1LQWVTNlNsMkVhby1CYm1UMm5TVnBLR25lcUhtREE3ZTVGRTNqbjl4azQ4NzFkbVJZT3V4bFNBeGJTMTVsZzZMOUxKV1R3VUxWSVpaSUExb1JHVFl0NTY3YmdxVzZzTlVMNXlSVmJWcm9nRHNuRkVjZzhXcWVxZ1ctajJnYTJOMi1kZkZjc1dLWEFUNTdJ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T09:00+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "official",
+      "source_tier": "official",
+      "is_official": true,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product",
+        "official_site"
+      ],
+      "discovered_by": [
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "site:about.nike.com 鞋 发布"
+      ],
+      "signal_id": "psg_e50150f74a5a95",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "推出"
+      ],
+      "evidence": "Nike 携手谢伊·吉尔杰斯-亚历山大推出全新签名鞋Shai 002，将创意理念化为个性表达— NIKE, Inc.",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "Nike 与孟买印度人队携手推出首款球衣，开启合作新篇章— NIKE, Inc.",
+      "brand": "Nike",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "About Nike",
+      "source_homepage": "https://about.nike.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GNmIyNVNQRWZXRGRYbU1zNHBXdmdHYVQ4RUd2eDdLSnVGZllhc0U2VVZyZXhmWHFVTTNDcU5oOXdOc1FkVWRILTJIRklMYzZSZ0ctV3JQZ2xKTGttLWtwM1NzSklXd192?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-21T14:30+08:00",
+      "published_date": "2026-12-21",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "official",
+      "source_tier": "official",
+      "is_official": true,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_196a954b2bdaf2",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "推出"
+      ],
+      "evidence": "Nike 与孟买印度人队携手推出首款球衣，开启合作新篇章— NIKE, Inc.",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "麦当劳中国发布2027年线下消费新体验四大主张，开启新年“金品季”",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "微博",
+      "source_homepage": "https://weibo.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUG5MVUlidTJGeTlrZVZlVDc3QUh5VGdUS192ZU1VXy1fZHExVGVVTnVPTlNJb1hyMHRGcXU2WkJfUjhRb2hya1BLQWg2eC1NUGV0Nm5yOTE3Nm03ZEhONENrZ203dzlDWVNHMzBraElJSGY0cDI3T1ItNnQxekFoZHlkNmQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T19:24+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "weak_single_source_without_brand",
+      "event_family": "industry_event",
+      "query_groups": [
+        "research",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "零售行业 消费洞察"
+      ],
+      "signal_id": "psg_f9b3d55069424a",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发布"
+      ],
+      "evidence": "麦当劳中国发布2027年线下消费新体验四大主张，开启新年“金品季”",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "迭代精品奥莱新范式｜MIXC VILLAGE 万象滨海购物村迎来开业一周年 「雪屿奇缘」IP 盛大启幕",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "粤港澳都市网",
+      "source_homepage": "https://www.ygacity.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4Y2kyUlFwRWlUakhKSWMzampPQ09IUFpUdWNtc3dOWlhGcFBnSkptai14d2pfc3VSdTJXQ3hMR1RSdDBib3BZX1EzaXNRbjZkMEFqaWdlNkxDSGhV?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T19:20+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "store_channel",
+      "query_groups": [
+        "channel",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "奥莱 运动品牌"
+      ],
+      "signal_id": "psg_996f6fb2ed8864",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "迭代"
+      ],
+      "evidence": "迭代精品奥莱新范式｜MIXC VILLAGE 万象滨海购物村迎来开业一周年 「雪屿奇缘」IP 盛大启幕",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "元旦前后双店接连亮相，迪卡侬丰富广州假日运动消费选择",
+      "brand": "迪卡侬",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "TOM体育",
+      "source_homepage": "https://sports.tom.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Jem5xbUF6TTBrOGxKYXBkM1hLbENhTFBUdURWbUJQejFSVW1HTW9iUFd3Q1BTT19TRDd0SDlTbHdSdENUUm5hc3FNcTYtaDRvcHpLQW1Wdi0?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T16:07+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "consumer_macro",
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动消费 趋势",
+        "健康消费 体育产业",
+        "\"迪卡侬\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_ed8461ab352905",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "亮相"
+      ],
+      "evidence": "元旦前后双店接连亮相，迪卡侬丰富广州假日运动消费选择",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "官宣合作后亮相！杰伦・布朗现身比弗利山庄安踏门店举办见面会",
+      "brand": "安踏",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "企鹅体育",
+      "source_homepage": "https://m.qie.tv",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2UnhjdDY3LVhlVVkwV1R4N0JxSENLTFBCNVdLc3pETmdsanF4Q2NhMjFNeUFBZDI4eHVnSkE1WDJrXzQ1N0R3cXVrZ2VpUWZQVVBWa1g4NnU2cmcwYzlOLQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T09:20+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "store_channel",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"安踏\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_3aeb81271e3d29",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "亮相"
+      ],
+      "evidence": "官宣合作后亮相！杰伦・布朗现身比弗利山庄安踏门店举办见面会",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "Boxing Day：Champs 抄底价 | Hoka跑鞋$135(原$200)、Puma$30 4折起+无门槛额外7.5折！",
+      "brand": "Puma",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "北美省钱快报",
+      "source_homepage": "https://www.dealmoon.ca",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaHIxTUhyQW9vNXk2dC1GelJjb21qVi1TS1BXT25hX3FEMmN2dVpHQ1ZpSnM3OURib0NBbTZjQVppUHBWcEp1RzJISzJneHduOFhfb2VyQ1pDb3pjSms0R096UWRVeTBzQTVjZEVSUHozU1FQUXNvaldvbDhrUDhXWTRpdDFaQVNuSDJtWlFBMGN4bDhRNUxnc2dmTXBqempLWjlxNTRlcHFyUEZMTXJVOEtUeGp5QVh5aTFBemF5ZFVsUDg0cE5DZF8zNnl1VGpEN1VtM1FZWG9nQQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-27T03:52+08:00",
+      "published_date": "2026-12-27",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Adidas\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"Puma\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"New Balance\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_81004229b252b6",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "跑鞋"
+      ],
+      "evidence": "Boxing Day：Champs 抄底价 | Hoka跑鞋$135(原$200)、Puma$30 4折起+无门槛额外7.5折！",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "23点聊电商：电商周报：天猫/京东年货节定档；抖音千川全域投放将升级至乘方- 栏目",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "亿邦动力",
+      "source_homepage": "https://www.ebrun.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJQ1B0VTVBTS05WjVpWlJQTElacURFXzMyOWlIRlJPR1BCdGpQN0gzSi12Yjg2NnFPTlNaNjVWVmZHY21PNlN6THpIcWhZLW1YNjJvaWZB?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T23:00+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "trusted_media",
+      "source_tier": "tier_2",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "platform_channel",
+      "query_groups": [
+        "channel",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "天猫 运动户外 平台"
+      ],
+      "signal_id": "psg_ead639ca6cc4d7",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "升级"
+      ],
+      "evidence": "23点聊电商：电商周报：天猫/京东年货节定档；抖音千川全域投放将升级至乘方- 栏目",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "361°品牌日在福州举行 发布年度新品并布局“运动恢复”场景",
+      "brand": "361°",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "东南网",
+      "source_homepage": "https://fjnews.fjsen.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vRl9ONGUySTF2TFdzV1RSYTZJUUwwTExuY0JiemF0aFdZQXFHY3BVa2xSYXctRFJQTkFNa1VkbVhrVzRTZlpqYU1fa3lCSDFIeGJOd3hXY3VhdUF6VWo4VVg4b05vMEdqMktwNw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T22:45+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "跑鞋 新品 科技 发布",
+        "篮球鞋 新品 发布"
+      ],
+      "signal_id": "psg_24904889baa419",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "新品",
+        "发布"
+      ],
+      "evidence": "361°品牌日在福州举行 发布年度新品并布局“运动恢复”场景",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "为创新而来 科技新品矩阵集体亮相361°品牌日",
+      "brand": "361°",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "东方财富",
+      "source_homepage": "https://finance.eastmoney.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jN1FYMEZVZFVoY2pfVXZpOUdZNHRTLXBudnd1RlVyZjFIV1Q5Snl5cWxBWTdheVVwU1UxUkUwRndoLXFONHdnNk80ODVNakJORVo0VEhlWlFQcHBQdVZ5T3poTUV6Z3NaYU9JV3o3SGp4Zw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T21:10+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "product",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "篮球鞋 新品 科技",
+        "跑鞋 新品 科技 发布"
+      ],
+      "signal_id": "psg_e011360f2acfc6",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "新品",
+        "亮相"
+      ],
+      "evidence": "为创新而来 科技新品矩阵集体亮相361°品牌日",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "和@Salomon萨洛蒙 全新冬季系列一起徒步山野，自在穿行。 #Salomon#",
+      "brand": "Salomon",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [
+        "户外徒步"
+      ],
+      "source": "新浪网",
+      "source_homepage": "https://www.sina.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CdFBNNDhyLWd3UW1PODdmNXNvRldOYmJWUjFVTExnd1daRDNXTVlva3V5dUFHeFRlREdhNi1JOFprQzVOY2liTnhPM0FfRDZJeFFkM3VBblVsaDhpa1daOG51VQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T21:10+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Salomon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_82aac810e0f132",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "系列"
+      ],
+      "evidence": "和@Salomon萨洛蒙 全新冬季系列一起徒步山野，自在穿行。 #Salomon#",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "电商周报：天猫/京东年货节定档；抖音千川全域投放将升级至乘方- 零售",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "亿邦动力",
+      "source_homepage": "https://www.ebrun.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yNE5wN01vbDhmTzMzajhndHdPZThSdnpzQzVKUWxBcm5pRloxZzFINldCOWhVR2lUVTU3VThrTXg0VWpmaXJYUDVsLWZ3VlhRdXl3OVBn?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T19:31+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "trusted_media",
+      "source_tier": "tier_2",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "platform_channel",
+      "query_groups": [
+        "channel",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "抖音电商 运动品牌"
+      ],
+      "signal_id": "psg_8efa8d0b320a47",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "升级"
+      ],
+      "evidence": "电商周报：天猫/京东年货节定档；抖音千川全域投放将升级至乘方- 零售",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "元旦前后双店接连亮相，迪卡侬丰富广州假日运动消费选择",
+      "brand": "迪卡侬",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "搜狐网",
+      "source_homepage": "https://m.sohu.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkI5QlpKb1cyTVJQaG9mendSWEd6Mmt4Y1JJTDVOOHpTLXRUN045YXdQN2FXUU5nRzM4NXZhSW5NaU9memkzYWZrb2hKdC1ZbTNUREVNbGRPRWdZUlMxZXBxcEloN0FvTTB4LVBIVFA5WE9zMVhPNmdiOTNWSWFleTlBNU80Wnpi?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T19:02+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"迪卡侬\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_f871bff6018b59",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "亮相"
+      ],
+      "evidence": "元旦前后双店接连亮相，迪卡侬丰富广州假日运动消费选择",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "从三里屯到华尔街，从荣宝斋到米其林餐厅【LOEWE × On联名跑鞋】跨界人生，灵动闪耀",
+      "brand": "",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "搜狐网",
+      "source_homepage": "https://m.sohu.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdC05Y2tfSzJGMWpDT3BGeW1oeXVGZlFMZVFhQTlwcEkwdjktbFJMVXdheWZ5RGRkeDV2bm9xUWttcHRpUEJqNDdZbXNaeHpKMEZYLXdnNE5aLTMxSGZJTGVWSzRhQ3E5c3lfTmRVVm44WFZLVTU3VElPVmQyOG5BQ2VDN3hDSVhyakQwZQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T17:33+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "low_quality_source",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"On昂跑\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"On昂跑\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "On联名跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "从三里屯到华尔街，从荣宝斋到米其林餐厅【LOEWE × On联名跑鞋】跨界人生，灵动闪耀",
+        "technology": "",
+        "price_or_release": "从三里屯到华尔街，从荣宝斋到米其林餐厅【LOEWE × On联名跑鞋】跨界人生，灵动闪耀"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_d419e08d57ccfa",
+      "signal_id": "psg_362786f6d1a2da",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "曾签下王石的“户外鼻祖”，卖冲锋衣亏了1400万，卖芯片反赚8000万",
+      "brand": "",
+      "category": "户外服饰",
+      "audience": "成人/通用",
+      "scenarios": [
+        "户外徒步"
+      ],
+      "source": "36氪",
+      "source_homepage": "https://m.36kr.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFLUNOTC1YYWhuYzh0dFQ5dTJGNHJyQ0hlTFhkRzdDajZLaDhWLXlRM3lsYjgya2txOW5EZDBFblZWdk1iY3V3MXdoMExlZw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T16:47+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "trusted_media",
+      "source_tier": "tier_2",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "industry_event",
+      "query_groups": [
+        "consumer_macro",
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "户外消费 市场",
+        "\"始祖鸟\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"凯乐石\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_d60dba5f700f84",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "冲锋衣"
+      ],
+      "evidence": "曾签下王石的“户外鼻祖”，卖冲锋衣亏了1400万，卖芯片反赚8000万",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "传 Nike 将携手 CPFM、CDG PLAY 及 POP MART 打造 2027 年女足世界杯系列",
+      "brand": "Nike",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1paWXNRN0pQM1BVOHNacjlXM0E1dEsxRlBZWTljeFdsTlV5V0RVVUc1cnhCbTVKRUdqR29hdURLX25uT0g1VE1WZjF6c3ZxQWZCYVRiRHVqbWJoczJVc3VqdUllQnpyZnUxZV8well3R0FsNUc0U3Y5VFR6TlU0Q3FKV04xLWs3ZDZyYWx5U3lTUUtCVFBKY3JVWHRDS28?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T11:25+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"Nike\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_a4c9e95252ee51",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "系列"
+      ],
+      "evidence": "e 将携手 CPFM、CDG PLAY 及 POP MART 打造 2027 年女足世界杯系列",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "青铜器灵感！羊年主题 PUMA Suede 现已发售！",
+      "brand": "Puma",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "FLIGHTCLUB中文站",
+      "source_homepage": "https://www.flightclub.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uYmh6YXhUcURMSWFnQk4xbzFuZU9PeTJiNjB2OEt0WmpaMTdldFBiSXJhYVdlcFp0M0R0VzNRMEh5MUJ0bFA2N1BsNU0?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T11:13+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Puma\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"Puma\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_e8198049418bc2",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发售"
+      ],
+      "evidence": "青铜器灵感！羊年主题 PUMA Suede 现已发售！",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "正式官宣发布！SGA 新一代签名鞋 Shai 002 来了！",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "FLIGHTCLUB中文站",
+      "source_homepage": "https://www.flightclub.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RU1lLbExiSFJCbFdILVRTeXlyNXdTcEg5TVNIYlVwczV4TWRteXVVM01EbDNZaDlGdkhzMWdKbFduYmVBQjNsZWQ3Q2s?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T11:13+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "篮球鞋 新品 发布"
+      ],
+      "product_name": "Shai 002",
+      "product_name_basis": "model_code_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "正式官宣发布！SGA 新一代签名鞋 Shai 002 来了！",
+        "technology": "",
+        "price_or_release": "正式官宣发布！SGA 新一代签名鞋 Shai 002 来了！"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_a80a9bad987daf",
+      "signal_id": "psg_1897ebbe31c9db",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "全球轻便儿童运动鞋市场展望：电商拓宽选择，中端品牌竞争升温 - 新闻和统计",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "儿童/青少年",
+      "scenarios": [
+        "校园运动"
+      ],
+      "source": "IndexBox",
+      "source_homepage": "https://www.indexbox.io",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMUJNYmZxWlBzUHF3eVJUeXdlTjVaeDJHY2dnQ2pJRjhxMUd2UjNiOHdfeFhCUHpoZDFzbzdudWhrRmlRWFk5el9wenUzVzYyNmhFV09KN1dfTUZ5eDdYdXFTbWZCcTNxamtVRl9HY012aE14aTV2dzA0N3pGblRrQnNxLTh6QV9PWjFEUV9obHUtaTJpWXZNcmpPTzNKT1FOblpVaVRmZWd6dFAxM2lPWG13V0pDYnpqQ0dsd2dVMVJyZTZDWjFKNG56Z1YxUjFBbXBPcFNyTTQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-26T07:11+08:00",
+      "published_date": "2026-12-26",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "儿童运动鞋 新品 发布"
+      ],
+      "product_name": "全球轻便儿童运动鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "全球轻便儿童运动鞋市场展望：电商拓宽选择，中端品牌竞争升温 - 新闻和统计",
+        "technology": "",
+        "price_or_release": "全球轻便儿童运动鞋市场展望：电商拓宽选择，中端品牌竞争升温 - 新闻和统计"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_4019e6590dc370",
+      "signal_id": "psg_0a524373c305c1",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "把小恐龙穿在身上，三防面料好打理，过年带娃出门不怕脏。|巴拉巴拉|绒绒王国萌兽系列|羽绒服_新浪新闻",
+      "brand": "巴拉巴拉",
+      "category": "户外服饰",
+      "audience": "儿童/青少年",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://www.sina.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yZl9zdmF6a0FSbU5uV2JQeGRWS0MzUDFaRVN5Vi02SldXUDdSVjhsckdhSUF3X2luaWpXU0x0YzlzN3VIM1VRWVFFVXFDZDhBSWFKOTNkdUZBb1J4cGkxZEFzTQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T23:17+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"巴拉巴拉\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_6a604d8ec2d838",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "羽绒服",
+        "系列"
+      ],
+      "evidence": "把小恐龙穿在身上，三防面料好打理，过年带娃出门不怕脏。|巴拉巴拉|绒绒王国萌兽系列|羽绒服_新浪新闻",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "2026 FUGA深圳100跑山赛燃动开跑，京东运动携手凯乐石推出限时礼赠",
+      "brand": "凯乐石",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "新浪新闻_手机新浪网",
+      "source_homepage": "https://news.sina.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HTy1lN21XWVoxQzNKYUpjOXFvUnJiSmx3XzJHRWpUeDd3T3NKR1FEeDdTRS00QWRkUTBKY0VNeEV1SGRsS3lwOWhCLWdCZzRqaE5LaU9JdDgzd3ZFVnlibXhTM1BiWEdtWC0tcjI3djBBaFVkcWc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T21:50+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "channel",
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "京东 运动服饰",
+        "\"凯乐石\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"凯乐石\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_0d38a5a5eaa011",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "推出"
+      ],
+      "evidence": "2026 FUGA深圳100跑山赛燃动开跑，京东运动携手凯乐石推出限时礼赠",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "3099元起！手机圈又多了一个新品类——“耐用旗舰”",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "微博",
+      "source_homepage": "https://weibo.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVm1XWElHbGFlT2xfRW9fOFhMajlndmRyd1JmX19SQl9CS1poa1hfNzMzdzI3WFpYZmF5Rl9HVkdyUUJ0OUR4NGFkSUtydWQ2UHRaSTJENE90d2dpWFpSWGlMeDhsUXIySU9vN2w0VEk4YWRYMFRncmxLZldhc1ZkQ21VVWc3c3M?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T18:28+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "product",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "户外鞋服 新品"
+      ],
+      "signal_id": "psg_05092e8a3f4aba",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "新品"
+      ],
+      "evidence": "3099元起！手机圈又多了一个新品类——“耐用旗舰”",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "12月25日，“巨人之旅”冠军赵家驹亮相2026凯乐石FUGA深圳100跑山赛，面对深圳的冬天，赵家驹竟然也会怕冷，这场面好玩又真实",
+      "brand": "凯乐石",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "QQ News",
+      "source_homepage": "https://news.qq.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43TU1qOHB0YVVLZkYxY3QyeUtPcEY1S3dDN2RScmFNYVpSNmdBMHZjZndhRW82MWpJZ2dBdVRWdlJabWF5ajJWUFVXZzcydmk0Vm4wMHB3?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T18:22+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"凯乐石\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_bbc0b19f0c47ee",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "亮相"
+      ],
+      "evidence": "12月25日，“巨人之旅”冠军赵家驹亮相2026凯乐石FUGA深圳100跑山赛，面对深圳的冬天，赵家驹竟然也会怕冷，这场面好玩又真实",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览",
+      "brand": "",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "香港01",
+      "source_homepage": "https://global.hk01.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQZUo2d0xWWVRIYVBuNEwtUlZQbmFaLU9jUkt4RTFldl9hLVExc1JtNG92Vl9IbHZoQjBUVC1FLThMS1pQWjA2YmREQWtkd2FSU0NFN3lQNXpUbjZob0NWS2hLUWdFak84a0ZnLUFid0JsNE1BSzlEVWJaNC1PLWNmU3BSM2I1Ujh4dWF2UEFMTzg3NktTMVhJc2p2UkRFZ193VVM2TmlVbTh6enh1U2RlOWxqUTJQN3JWcHZURFRoY09mUlhnbXJHZkVya2xBaE9NYThJbDRudmlYdTMxWEVSaG1YQnZwOVV4Q1NlR3dRQlYxSEJ0WnoxdURMRlZYLS10SElHX245ZER1U0E1M2lKSTEtZmFXQWcxcE1hdUNDVW40VUlrQ203M3hLSlFHZDZmR3BqaW0wY1hSV0pMR0huQ2lhMUYtTVAyV0tOc0Y4Z0M0TVUtblBDQ2x1UThtVFVZSlBIM0RiU3JhNFc0VFNGT05HT1dLWE5LS0JSQkdhYWVJM0hIQWhuM2lzWEd4cklGRUcwZGlhRW9YNllQOXhXVWln?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T17:07+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Adidas\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"New Balance\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"HOKA\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "product_name": "碳板跑鞋",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [
+        "碳板"
+      ],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览",
+        "technology": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览",
+        "price_or_release": "碳板跑鞋推荐2027｜渣马比赛战靴实测 顶级竞速鞋配速及特性一览"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 40,
+      "product_id": "prd_d7684f856c2444",
+      "signal_id": "psg_89f5bf7f83cbaa",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "跑鞋推荐2026/2027｜ASICS Nike等跑鞋最新上架｜跑手实测介绍",
+      "brand": "ASICS",
+      "category": "跑鞋",
+      "audience": "成人/通用",
+      "scenarios": [
+        "跑步"
+      ],
+      "source": "香港01",
+      "source_homepage": "https://global.hk01.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQNGtrd0N6bHJ4MHlHczJHcGJBRlY5Ul9VcFdTMncxS0M3b0FzdmY1RjY1cGEwUGdqM1M1RUlQMzhYOEpoMExFaTJqUEhuWVVWeGc4cmZUaWl6R2xMNW81MFJCVkE0Mk14cmZGLVNuNnBfRmFOS1ZGRjFodTBSazJWYVRzUXE0d2ZZc0RrNEhPcE02WFVhLUlsTEVTQkRLM0xqeVNFcFdyZl9UbW1sbldtbGxZMFp4THFnM09JOWdaSlA1Ni02MW01c0tnbGlSZGREZWZEd1FWaGJabXFaWW52V1lFRUpSQ3k5QUhEWXQxcXBXV0ZUSVJkMjBGSE50Q3V5UklxVDEtOU91X0gwZncxYlc4c0M0Y0lZV0lXX2l5NDliWTVhNFNCb2dzYm9SNkd5eFQ4TTU0Qk9aZjg?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T16:00+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"Adidas\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"Puma\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"ASICS\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_aa130a4b324ec1",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "跑鞋"
+      ],
+      "evidence": "跑鞋推荐2026/2027｜ASICS Nike等跑鞋最新上架｜跑手实测介绍",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "The North Face 全新別注系列將 Yosemite 國家公園美景隱藏於 300 件羽絨外套及背心內",
+      "brand": "The North Face",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "Hypebeast CN",
+      "source_homepage": "https://hypebeast.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMW5mdVJqc0Q0VDhlWmUtZmkxZ29mOW0wdkpCSTFiRnpLT2FmVmNIaFlIS191TklJejY4M2E1N0lzS3JwMDlxY21VbFRDcXZnbTFDUGx1Qm1FNTVzWlBLdS13OXdhWm95NHc5el84MEYtZ21NdFdCU2hicEg2aFhjRHNOWXNZdVdmRmhERlRpdDF6RGo3WHJNcGVhQzVXVFE?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T15:22+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"The North Face\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"The North Face\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_649a0055a89974",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "系列"
+      ],
+      "evidence": "The North Face 全新別注系列將 Yosemite 國家公園美景隱藏於 300 件羽絨外套及背心內",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "把冰岛的火山岩与冰川蓝穿在脚下，这双联名鞋有点酷|66°North|Hoka|联名鞋款|冰岛_新浪新闻",
+      "brand": "HOKA",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://www.sina.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5samZ4eUVUcG82Y2tfYndZR1RvZkoxUWtoazlTUV8xdTI4RmRGX3MxVG4xRjVOcVR3U2xMc2dmUEJKc3l4Q255OHVqZ2hzbWxDQW5RcHl3R2lRcE1ETVdpTnA5dw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T13:48+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"HOKA\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_b9ff5f61a40d9e",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "联名"
+      ],
+      "evidence": "把冰岛的火山岩与冰川蓝穿在脚下，这双联名鞋有点酷|66°North|Hoka|联名鞋款|冰岛_新浪新闻",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "始祖鸟 × BEAMS BOY 联名系列正式公开",
+      "brand": "始祖鸟",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "搜狐网",
+      "source_homepage": "https://www.sohu.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mWFRkOVpmYzJDdlBCa3lMTGVUX09OaGVaR1VZSWhoaDVJNmxXSlNXRUY5M2hnRThvRGgzWkgzaDVOY3JZM1dIeV9RM0NvYzJrQ1M3WDZn?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T11:30+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "low",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "low_quality_source",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"始祖鸟\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"始祖鸟\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_d39e2e0dd2c889",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "系列",
+        "联名"
+      ],
+      "evidence": "始祖鸟 × BEAMS BOY 联名系列正式公开",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "新姚天街来了｜长沙润府配套再升级，年终清盘礼遇上新",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "湖南红网",
+      "source_homepage": "https://fdc.rednet.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nX19fVzRUWjRFN05WcEhlUGVSRXhsWXdkLVlPWnRqU0pMTnBIV05jNzJnRkY3eDNsVFh0TnZOc3p0VnctUnlpOGgwRVZUdzVYOXlZc3JwUl9XMHkzZHJQc1JHNA?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T11:17+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand_business",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动品牌 门店 旗舰店"
+      ],
+      "signal_id": "psg_af63d6a49065a1",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上新",
+        "升级"
+      ],
+      "evidence": "新姚天街来了｜长沙润府配套再升级，年终清盘礼遇上新",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "时尚WEEKLY｜拉夫劳伦于成都Ralph’s Bar臻呈岁末欢聚之夜，TF“雪映流光”度假雪屋限时主题展落地成都太古里，迪桑特呈现水沢系列DESCENTE INVISIBLE 新品",
+      "brand": "迪桑特",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "凤凰网",
+      "source_homepage": "https://feng.ifeng.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CUjVXY2x0ZDdlV1lUY3BWM1JQSnhiOHlVY19IcGd1UkJGNUtWNW5LNmlHN0dsMG5iRFNEMkRUMDlMTkNqZ3UxbUUwMzg?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T10:47+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"迪桑特\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"迪桑特\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_20b36054e527fd",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "新品",
+        "系列"
+      ],
+      "evidence": "Bar臻呈岁末欢聚之夜，TF“雪映流光”度假雪屋限时主题展落地成都太古里，迪桑特呈现水沢系列DESCENTE INVISIBLE 新品",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "近八千元羽绒服最小充绒量不足百克，“抗极寒”靠面料升温？羽绒服高价背后",
+      "brand": "",
+      "category": "户外服饰",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "泰山财经",
+      "source_homepage": "http://f.sdnews.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTWGVCRlBaNTZKRDAwQ3A4MHpVMXl6TVNrMGhXc1Naa0RwQmRkeHlucDdnV3pnRlFXdVV5aUU2RjIzc1hhbUltOTNuRkZJUzZxRjJsVklDeS1CbF9BN3NVVkJVZ3Q5bmc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T09:01+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"迪桑特\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "product_name": "近八千元羽绒服",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "近八千元羽绒服最小充绒量不足百克，“抗极寒”靠面料升温？羽绒服高价背后",
+        "technology": "",
+        "price_or_release": "近八千元羽绒服最小充绒量不足百克，“抗极寒”靠面料升温？羽绒服高价背后"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_9c1e8e511dbc26",
+      "signal_id": "psg_b65170fe89ea2d",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "以体聚力，广州豹亮相广州体育产业对接暨体育消费场景推荐会",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "QQ News",
+      "source_homepage": "https://news.qq.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pTi11MW5xYldLbEg3a2cxSHRwTDBRMS1IV1JSQ25Lc2gzUHJZQVlzd2h0Uk15ZHl4eWRVRmR2Q0I3T2ZydGRhNmMtT1RBVDJtQWxscHJn?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-25T06:51+08:00",
+      "published_date": "2026-12-25",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "macro_data",
+      "query_groups": [
+        "consumer_macro",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "体育消费 数据"
+      ],
+      "signal_id": "psg_4fb3236ed4fbe0",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "亮相"
+      ],
+      "evidence": "以体聚力，广州豹亮相广州体育产业对接暨体育消费场景推荐会",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "lululemon 甄选冬日礼赠单品惊喜上新",
+      "brand": "lululemon",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "SocialBeta",
+      "source_homepage": "https://socialbeta.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZUWFVQ1BBVnlCN0JKODZqNWtHbTYyaWw2TzFRY2k0cGJZXzJqeWRJVkdKSF8wU1oxTDVZdm4zV0pRY2d5VUk4WUxmSnhvdw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T21:49+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"lululemon\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"lululemon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_e5e919bf5df5ad",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上新"
+      ],
+      "evidence": "lululemon 甄选冬日礼赠单品惊喜上新",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "佛山消费“上新”：百万方新商业入市",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "21财经",
+      "source_homepage": "https://m.21jingji.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOalBSa1B4c3c1YkRSYWJMUkZCcjNkMS1kNExVT3hndWJnMVpOeGpiT05oQTZfUFV6YjVmNXRueG4tLTZnNnVVcjQtNlRPUnE3bUFNM1IwekNnT2lvczNFSGtPYjdYbjhsR0p2RERvQzVZMC1aSldReUZveFJ1QUlHQlZZZTJKRks3dll5cQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T19:19+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "channel",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "购物中心 运动品牌"
+      ],
+      "signal_id": "psg_1b2a05833bc241",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上新"
+      ],
+      "evidence": "佛山消费“上新”：百万方新商业入市",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "王安宇首次跨界设计鞋履，携手 FILA 推出联名款 VOLA WAY",
+      "brand": "FILA",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "新浪新闻_手机新浪网",
+      "source_homepage": "https://news.sina.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yaVBfRFlSNjNoa0YwVGpYT05NWVdMZ2IzV1pZLU13MjRYOFBmYlN1Q1BDYzZSb2dzX29QRTAtYjZjaTZ3UUpkaGxSZHdQbGlaYmNTVVRMbUNId1FEYkRaZkFyVGRfbHUwVUZkdHp6RkhNTDZ3THc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T19:13+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"FILA\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_935f23dc63c9b5",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "推出",
+        "联名"
+      ],
+      "evidence": "王安宇首次跨界设计鞋履，携手 FILA 推出联名款 VOLA WAY",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "能量八方来，上场【包】如愿！[点赞]李宁丨士力架联名HOPE 能量包，配套满印毛巾组合发售！经典包装造型，把能量感直接“背”出门满印毛巾，每一面都藏着细节“巧”思⏰12月25日上午9:00，广州乒超李宁乒乓快闪店线下率先开售晚上18:00，李宁乒乓官方线上旗舰店同",
+      "brand": "李宁",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://www.sina.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jdDI5OU9WYVNGYkdCdXZhVDJVRFRidzRteEZuOUg4R3hacnZPemFiX09yYkdSOXVSVjJzZWY1UnlkS1hBQzVra2h4cWg3YXUzLXJOVmtqMTU3QjN0VWp1cE5ISQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T19:00+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"李宁\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_189951b26c462d",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发售",
+        "开售",
+        "联名"
+      ],
+      "evidence": "能量八方来，上场【包】如愿！[点赞]李宁丨士力架联名HOPE 能量包，配套满印毛巾组合发售！经典包装造型，把能量感直接“背”出门满印毛巾，每一面都藏着细节“巧”思⏰12月25日上午9:00，广州乒超李宁乒乓快闪店线下率先开售晚上18:00，李宁乒乓官方线上旗舰店同",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "谁还在原价买耐克？同一双鞋差价390元，羊年限定刚上市就“破发”",
+      "brand": "Nike",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "凤凰网",
+      "source_homepage": "https://feng.ifeng.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OS3M1eENVNDc1REd0Rmk3cXlqX09fR2dqTnVZR1ZjTlF3RS1selRLYUlSSFFLcVBvNVRWUFdxX1JTRUtYdzRUdGU3OGo?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T18:54+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "channel",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "得物 运动鞋"
+      ],
+      "signal_id": "psg_bd403bcf833086",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上市"
+      ],
+      "evidence": "谁还在原价买耐克？同一双鞋差价390元，羊年限定刚上市就“破发”",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "欧迈驰-懂车帝正式开启官方联名合作",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "微博",
+      "source_homepage": "https://weibo.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUEdac3dxeS13a1pPT2JqTW5FNlZmemQtSXk5ci1lWVpjbjJRQ0lYZEptTl81ZHQtUHBpcjJoRnJtUHdZd3JiTWRlUkU2amhHVGhMRzRYUXZqczZDZGx5bnFTVjA1OEdRMUNKMGEzRjdmT09LdnYyXzNRbTZJUDJTOUJGYw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T17:35+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "channel",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "抖音电商 运动品牌"
+      ],
+      "signal_id": "psg_be28f8bfa9cca8",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "联名"
+      ],
+      "evidence": "欧迈驰-懂车帝正式开启官方联名合作",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "宜家新品让家「怪好玩」的",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "SocialBeta",
+      "source_homepage": "https://socialbeta.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zaWtwamU5THVISExjZ3R0OEhlM0h1cmxIemp5T2FLS2lwODZHNVFiVHVrdjZPX2VpZEVRYjRaNGh6ZFl2Qm9TMnFTU3hWZw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T16:46+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"lululemon\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_f02104f2a81c8e",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "新品"
+      ],
+      "evidence": "宜家新品让家「怪好玩」的",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "REDMI Note 18 发布，企业配 20 台却要算另一笔账",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "微博",
+      "source_homepage": "https://weibo.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHFsNTMzSFZrN0F1cWlRQUpfVjZsaExaUWhWb2x0TWNtQi0zeVZmTzcycG9FTU1vTjV0aE9qSmNjTVhQcjJaTi13MEFUTlVtSzg4Q3oxc0ZpZmYxcGRfSTUyeUZrX1hZRy11UHJweC1EanJpS1QyNVlDbzdidXVXQmhBdXVRbVU?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T16:36+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "户外鞋服 新品 发布"
+      ],
+      "product_name": "Note 18",
+      "product_name_basis": "model_code_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "REDMI Note 18 发布，企业配 20 台却要算另一笔账",
+        "technology": "",
+        "price_or_release": "REDMI Note 18 发布，企业配 20 台却要算另一笔账"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_c2e820a25793cd",
+      "signal_id": "psg_d7ea1aca8c3c7b",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "柠季上新霸道人参奶茶",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "SocialBeta",
+      "source_homepage": "https://socialbeta.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zSUlQWkxtaHk4eVRMM2Q3djYxQ1lfb2N5QVp3NlpVT05ZRUhzcmh3Z0JwelItdEhVOVAwQlRKdmlCbkVsU1QzTDNkb3dYQQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T16:32+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"安踏儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_164f179a5beb53",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上新"
+      ],
+      "evidence": "柠季上新霸道人参奶茶",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "比音勒芬上市十周年：从高尔夫赛道到多品牌户外集团",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [
+        "户外徒步"
+      ],
+      "source": "中国网",
+      "source_homepage": "http://business.china.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlbDZ4dHJ1ejR1WVdqZC1RSHVUM2F4MU0xZzUxaUFmTmRqSEJZaEJPUUNqSTZrVWlhX01BZXJvVk01RDFMdmZ4VVZpbkc5eTlyTmxCYXpSZUQwNDZNVnNHakxqQzI1T3lhZmx6bWNQYw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T15:52+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "channel",
+        "consumer_macro",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "购物中心 运动品牌",
+        "奥莱 运动品牌",
+        "户外消费 市场"
+      ],
+      "signal_id": "psg_2eb29ff7ae6374",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上市"
+      ],
+      "evidence": "比音勒芬上市十周年：从高尔夫赛道到多品牌户外集团",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "Moncler 一口气联名了三个品牌",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "SocialBeta",
+      "source_homepage": "https://socialbeta.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yWnoyMl9zeDRTZXVDcXh4al8xRFZ6dXhYcjRmSVhiQUxCcjM0Z2Z4a2xiRy1pdFlrOUJxbUZOQ1pmWWRhX3hGU2diVlpYUQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T13:49+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"安踏\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"lululemon\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"安踏儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"lululemon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_35f561f5380bf4",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "联名"
+      ],
+      "evidence": "Moncler 一口气联名了三个品牌",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "圣诞节登场！三双 Kith &Kin x New Balance 即将发售！",
+      "brand": "New Balance",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "FLIGHTCLUB中文站",
+      "source_homepage": "https://www.flightclub.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DTm15RG1BeS1PSHAtcERXeVVVSGd6WV83aWpMVzFwczdJMm02NS1xX2JUR0xwSHN3TkRiMGlUYWszaUlEVkVIdW1wTWk?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T11:51+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"New Balance\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_a2bf05ebb0da3c",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发售",
+        "登场"
+      ],
+      "evidence": "圣诞节登场！三双 Kith &Kin x New Balance 即将发售！",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "圣诞节登场！三双 Kith &Kin x New Balance 即将发售！",
+      "brand": "New Balance",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "QQ News",
+      "source_homepage": "https://news.qq.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLSVNLb3VJUHN2WklRMW5UU01ZSllaUDV0YVkzREZ1UkkyTElxZk9qM0FYcTA1TVBXdDBzX0wtYU43c25ZRFpPOHkyU2FITjdfUy1qWHlR?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T11:10+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"New Balance\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_db5e5b35475476",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发售",
+        "登场"
+      ],
+      "evidence": "圣诞节登场！三双 Kith &Kin x New Balance 即将发售！",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "海信发布影游旗舰E8T系列，芯、光、屏首次同步升级",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "微博",
+      "source_homepage": "https://weibo.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUJiVkpwVkJoQ1FTN2YzNWtRMk9TTk0tYjNNb1JIa2RBb0oxcWdMeHJuaTB2MXBQRTNGN3ZoSWFRdXYzSEhvQmg0ZmtNeFg0aTRiYURsUkJjM3laQmYtRUFHekk3ZkxBaVkwbFFFTTd3aVVTakVBUHdRX2poTjgtQXh1Uk04VDQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T10:53+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "户外鞋服 新品 发布"
+      ],
+      "signal_id": "psg_f194206579e21c",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发布",
+        "系列",
+        "升级"
+      ],
+      "evidence": "海信发布影游旗舰E8T系列，芯、光、屏首次同步升级",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "微博",
+      "source_homepage": "https://weibo.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWNFSzhjZXRpbkhjRHRuUHIyWWFUQXB0aHAwNU9zdmZQdkdkMVNsb2cyNzVqcGpsR2lmU3AwLVFOQUpGZF9jdllscnYyMW9kdGVWTzY1VnlaOEttaUk1MFdEU3VIaExmaktTOUUtdGNueEprNnYtUGEwUnIxUGNhUlFlUlR0Z2c?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T10:48+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "product",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "户外鞋服 新品",
+        "户外鞋服 新品 发布"
+      ],
+      "signal_id": "psg_dc6b72fa73f68f",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发布",
+        "系列",
+        "升级"
+      ],
+      "evidence": "海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "华为nova 17系列定档1月5日，nova 17 View 今日开启预订",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "微博",
+      "source_homepage": "https://weibo.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3M0OVlZMDlMc2U1eDBIa09GSWdldDdTa2NQSVc2ZHQ1NF9heGI0Mk9ncE5uQ2VvTWpiNVpocU12R0s0bTlLQzJHSTc3WkJvUWtDb01jYUgxMWE2MDBFZFVyTjlrTnZreThCS19rbWNyTkd3TzV2bkMzZG5vUUtwaW82Y1l4TW8?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T10:17+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "product",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "户外鞋服 新品",
+        "户外鞋服 新品 发布"
+      ],
+      "product_name": "nova 17",
+      "product_name_basis": "model_code_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "华为nova 17系列定档1月5日，nova 17 View 今日开启预订",
+        "technology": "",
+        "price_or_release": "华为nova 17系列定档1月5日，nova 17 View 今日开启预订"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_19ca129a55f017",
+      "signal_id": "psg_29594e594d3d2b",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "FILA首次集结全系列多位代言人，共同演绎「羊羊自在」新年大片",
+      "brand": "FILA",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "凤凰网财经",
+      "source_homepage": "https://finance.ifeng.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zTl9lc24xUEZlcThwZVVuUmxjRUM5eUVleGltVlVYZVZnVEZDS0I4d2hGVWFEYXFPNnZHdE5YUXRxNk94dTdoVHFqcGsyZFVM?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T10:06+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "endorsement_partnership",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"FILA\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_942a596ba16f68",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "系列"
+      ],
+      "evidence": "FILA首次集结全系列多位代言人，共同演绎「羊羊自在」新年大片",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "养乐多推出迷你装，专供食堂团餐集采等配餐渠道",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "TOM",
+      "source_homepage": "https://news.tom.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kSFFJUXdXdGZjYXVHQ2w3cWNGNzF5QjlzbXRuaXhYcnN5THl2eDZISWVSUUVQNUpJS2FBLUpPZ3hweV80M1I0Wmh5cVJBZlZod1hsdFBR?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T10:05+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"The North Face\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_d9f8ba58d6b34e",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "推出"
+      ],
+      "evidence": "养乐多推出迷你装，专供食堂团餐集采等配餐渠道",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "73Hours 携「羊羊得亿」系列祝你新年「咩烦恼」",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "SocialBeta",
+      "source_homepage": "https://socialbeta.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuVUtrbThZcHJNeFBRcGRGZVM5a19pRU5HcWExNGl0NVByOWJIaHFCZ1QyOG5mcFBqdklEMFFwS2pVZ0E4dFh6Q1lXdmR1Zw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T08:23+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"lululemon\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_7e440f17173181",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "系列"
+      ],
+      "evidence": "73Hours 携「羊羊得亿」系列祝你新年「咩烦恼」",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "中金品牌服装行业2027年度展望：看好供给收缩为中国运动服饰龙头企业带来的机会",
+      "brand": "",
+      "category": "运动服饰",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "AASTOCKS.com",
+      "source_homepage": "https://m.aastocks.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTEpLZGI4NXpOcW13UEpSVnJITm00U2VZV045WlFMU3hpN3FzUG16QWFIZUZaaG1ORng2UllnS0E5b1dTNjdtNzg4alNzalhlMU50aGctYVBmOS1BZ21iQ2pXaVEzYnZ5di1aU19GSEpfUy1QR3dmZUFoOGI4eTNkekxNU1JYdUhOQTBzaUtCQ0ZhTC1OS1FuUDlOYkN6UQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-24T07:51+08:00",
+      "published_date": "2026-12-24",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "research",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动鞋服 行业报告",
+        "鞋服行业 数据"
+      ],
+      "product_name": "看好供给收缩为中国运动服",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "中金品牌服装行业2027年度展望：看好供给收缩为中国运动服饰龙头企业带来的机会",
+        "technology": "",
+        "price_or_release": "中金品牌服装行业2027年度展望：看好供给收缩为中国运动服饰龙头企业带来的机会"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 33,
+      "product_id": "prd_77a461497b4275",
+      "signal_id": "psg_33a4e674ad97c3",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "不止联名溢价：运动品牌跨界温柔革新并释放长期力量",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "财联社",
+      "source_homepage": "https://www.cls.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9seFZDUEZPbHlLOEpRY0VlU19aOVJyX3RyX2kzcUUtYXBoS3BONm5ubWNHeEN3eGhhOVBBZHhoeVljOHdQRFZrMw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T22:24+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "research",
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动鞋服 行业报告",
+        "\"New Balance\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"Salomon\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_1a32e49173f620",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "联名"
+      ],
+      "evidence": "不止联名溢价：运动品牌跨界温柔革新并释放长期力量",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "火爆！静安新晋“排队王”，热门产品开售即罄，巨富长又添一个时尚消费地标_上观新闻",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "上观",
+      "source_homepage": "https://www.jfdaily.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ySmtIWjBrSDdHMVRvSVJJQ1NDX3hXbEFGaWJnb1VWX3YxT2ZmWm5zYkpFX3Z3Tko4LTktUlNrQVF4SFFJLS1DUGJjb2taS3ZoN2FublJadTQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T19:35+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand_business",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动品牌 门店 旗舰店"
+      ],
+      "signal_id": "psg_5954cd39a45a13",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "开售"
+      ],
+      "evidence": "火爆！静安新晋“排队王”，热门产品开售即罄，巨富长又添一个时尚消费地标_上观新闻",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "FILA首次集结全系列多位代言人，共同演绎「羊羊自在」新年大片_中国大陆_新闻",
+      "brand": "FILA",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "华人头条",
+      "source_homepage": "https://www.52hrtt.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iUVlwTjlpZEdmVXYwODh4RzNfeUZIRVJJanNZMk5QOUpMQVg3UTJjX0xYMzcyTVp3WmpMazdKREVCQ0hESF81RFlGQTJLTzVzQ3FYUWFabHNZOWF6Ync?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T18:06+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "endorsement_partnership",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "\"FILA\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)"
+      ],
+      "signal_id": "psg_174e4361eafb6c",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "系列"
+      ],
+      "evidence": "FILA首次集结全系列多位代言人，共同演绎「羊羊自在」新年大片_中国大陆_新闻",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "羊年还没到 “羊”已经不够分了！运动品牌扎堆推出“羊年限定”，记者实探线下门店",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "杭州新闻",
+      "source_homepage": "https://news.hangzhou.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OSUtqaWtsM29yNlBLYkQ5QjJ1U0JwYXQ4YUVuTVJLS0JxX1JGQVEzTVBCMkdFdVVlOFp3WUItcTN4X0RJYmxQbUtRV3B5dTZUeWhTdDJiYXFvNjd0a0xaWWxXdlNkNkJjdGZIYkJ1S0s1TWNJd01WZjhJQks?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T16:47+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"On昂跑\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"HOKA\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"On昂跑\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"迪桑特\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_7959c5848f28ed",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "推出"
+      ],
+      "evidence": "羊年还没到 “羊”已经不够分了！运动品牌扎堆推出“羊年限定”，记者实探线下门店",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "知名品牌云集！天荟广场上新→_上观新闻",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "上观",
+      "source_homepage": "https://www.jfdaily.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDbjZVYTNZUFhNdGxyNklZUEZOZkdDZ01xR2dELXNPWHZwd2MwbGxnaEdVQTB2b0lhQ1ptS3ZpWlVJcnlNNXFUVW9RX0VVNVkxeF9NaHJoOEo?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T16:02+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"凯乐石\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_faad826f7f1098",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上新"
+      ],
+      "evidence": "知名品牌云集！天荟广场上新→_上观新闻",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "“冰雪户外第一股”坦博尔港交所上市",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [
+        "户外徒步"
+      ],
+      "source": "经济观察网",
+      "source_homepage": "http://www.eeo.com.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SaVNVelo0RzEyR29RalBkbGttOUJRUFZTZnMxM1BibWp4S29yMzVnd0xhY3AwVkh0WkZIT2tqQ3JKcGpuRjdmekF3ZUFpVjdLV0JfakJkMng?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T14:27+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "product",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "轻户外 功能服饰"
+      ],
+      "signal_id": "psg_99130d90d454e2",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "上市"
+      ],
+      "evidence": "“冰雪户外第一股”坦博尔港交所上市",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "把萌兽帽子穿身上，三防面料不怕脏，两百块内的冬日温暖。|巴拉巴拉|羽绒服_新浪新闻",
+      "brand": "巴拉巴拉",
+      "category": "户外服饰",
+      "audience": "儿童/青少年",
+      "scenarios": [],
+      "source": "新浪网",
+      "source_homepage": "https://www.sina.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOLWJWTzlndmJOeU1mcUxBQWRGVUVRTWtITUpXYURCRnRSQlNKOHI3ZTlSSHBMMFd6Nmg3U1A5Z1hsWXdPeWEzMWtwVFFlZXl0ckJBWFdKYzdWZ084ZG01UXRyYw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T14:00+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"巴拉巴拉\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_69adcfc8f53d3b",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "羽绒服"
+      ],
+      "evidence": "把萌兽帽子穿身上，三防面料不怕脏，两百块内的冬日温暖。|巴拉巴拉|羽绒服_新浪新闻",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "拆解IFBH 2025财报：if品牌增速放缓，新品牌折戟，全年净利降三成",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "文轩新闻",
+      "source_homepage": "https://www.wenxuan.news",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XSllTRjhISWNtWWhlcUV6aDdtN1hzODd4ZGJtT1lwQkxhQ2xUbk5lR3NiTnVXMnR0T3dVcGNPMG5vd29hek41X0Uyck1ibjA?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T09:58+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "financial_results",
+      "query_groups": [
+        "brand_business",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "运动品牌 财报 业绩"
+      ],
+      "signal_id": "psg_6638da9f25fca9",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "新品"
+      ],
+      "evidence": "拆解IFBH 2025财报：if品牌增速放缓，新品牌折戟，全年净利降三成",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "权威发布｜全域数字化转型特色引领区！威海“十五五”数字化发展规划出炉",
+      "brand": "",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "威海新闻网",
+      "source_homepage": "https://www.whnews.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83VGJJOWJ3RkZzbkd6aEIxMFF1QnVYMGtOVGJZSWg4SmZGNDktTWM4WWU5NlV5MzNicnVPUVU2QVc5eFJob1ZhTHVDaDZGa3dUb0d6aEduZ1haN24zQmU5SlhqNDU4MTR5UWQ1bk5DRQ?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-23T09:23+08:00",
+      "published_date": "2026-12-23",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "research",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "鞋服行业 数据"
+      ],
+      "signal_id": "psg_a7aee72073f3f5",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "发布"
+      ],
+      "evidence": "权威发布｜全域数字化转型特色引领区！威海“十五五”数字化发展规划出炉",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "迪桑特水沢羽绒系列发布INVISIBLE新品",
+      "brand": "迪桑特",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "QQ News",
+      "source_homepage": "https://news.qq.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WdGRkSFlrQ1JmcWNYcmpoYUstVkwya0ROeWplVmZHVkxtOWZVYlFGemRuU2ZVRFNCakV4dGxPMlBvUWQyVW9BMWxwQkhlVkg1OEdzazFR?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-22T23:45+08:00",
+      "published_date": "2026-12-22",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "product"
+      ],
+      "discovered_by": [
+        "户外鞋服 新品 发布"
+      ],
+      "signal_id": "psg_d80f03d76cc985",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "新品",
+        "发布",
+        "系列"
+      ],
+      "evidence": "迪桑特水沢羽绒系列发布INVISIBLE新品",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "潮讯 | lululemon推出2026秋冬外套系列，迪桑特静安嘉里中心城市概念店开幕，HUNTER大秀纪念品牌双周年，GENTLE MONSTER西岸梦中心店启幕",
+      "brand": "lululemon",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [
+        "城市通勤"
+      ],
+      "source": "Tiger Brokers",
+      "source_homepage": "https://www.itiger.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBybUJGcGJnbml2VENPYm9JLU9uSlByS2RxWlo5YjFQWldualRWU01kbjkwWTY3UnNpbUZIZXk3RFVHRGxVS2hXRC1zMWhLbV9xVjEzOGtR?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-22T18:58+08:00",
+      "published_date": "2026-12-22",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "product_launch",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"迪桑特\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"迪桑特\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_c0d0a79f58901b",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "推出",
+        "系列"
+      ],
+      "evidence": "潮讯 | lululemon推出2026秋冬外套系列，迪桑特静安嘉里中心城市概念店开幕，HUNTER大秀纪念品牌双周年，GENTLE MONSTER西岸梦中心店启幕",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "安踏儿童亮相广州亲子跑，儿童冬季运动装备升级",
+      "brand": "安踏儿童",
+      "category": "运动配件",
+      "audience": "儿童/青少年",
+      "scenarios": [
+        "校园运动",
+        "亲子出行"
+      ],
+      "source": "huacheng.gz-cmc.com",
+      "source_homepage": "https://huacheng.gz-cmc.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWTVXSTBsMlYxbEozTzh1U3VydHdDVXNIUnh1ckxGdC05RGFhcjlfX3ZVTDNHdHJDWXI0TU1tNTUxbDNjd1BkZUpDSXhrOEVXeWR3TjZXWnZGdEtIT0dPREpGSU5XcDJNUzlGREVfTmloZFBQSnZIREZVVzZEWjFMM2ZWME9OejJmdWc?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-22T15:36+08:00",
+      "published_date": "2026-12-22",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": true,
+      "core_exclusion_reason": "",
+      "event_family": "",
+      "query_groups": [
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"安踏儿童\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)",
+        "\"安踏\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_5e057183d33d25",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "运动装备",
+        "亮相",
+        "升级"
+      ],
+      "evidence": "安踏儿童亮相广州亲子跑，儿童冬季运动装备升级",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    },
+    {
+      "headline": "刚上市的“波司登平替”，卖起了3699元的羽绒服",
+      "brand": "",
+      "category": "户外服饰",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "澎湃新闻",
+      "source_homepage": "https://www.thepaper.cn",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5T2NQejYtUmVQejNJTFpyeUV4ZEdUSDQtMXp4VExNXzBkQnhQZGdsaE55M1NLcXQxUWpfbm1hcFB2dHY4eG1MZFd5cVBmbDBFdWNpYi1ucEZmalNCVEdIRw?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-22T15:02+08:00",
+      "published_date": "2026-12-22",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "trusted_media",
+      "source_tier": "tier_2",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "industry_event",
+      "query_groups": [
+        "product",
+        "channel",
+        "weekly_source_pool"
+      ],
+      "discovered_by": [
+        "轻户外 功能服饰",
+        "天猫 运动户外 平台"
+      ],
+      "product_name": "卖起了3699元的羽绒服",
+      "product_name_basis": "product_phrase_in_source",
+      "model_code": "",
+      "release_date": "",
+      "release_date_basis": "not_disclosed",
+      "price": {
+        "value": null,
+        "currency": "",
+        "display": "",
+        "basis": "not_disclosed"
+      },
+      "technologies": [],
+      "materials": [],
+      "official_url": "",
+      "evidence": {
+        "product": "刚上市的“波司登平替”，卖起了3699元的羽绒服",
+        "technology": "",
+        "price_or_release": "刚上市的“波司登平替”，卖起了3699元的羽绒服"
+      },
+      "status": "new",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "confidence_score": 43,
+      "product_id": "prd_dd82e45f4c61e4",
+      "signal_id": "psg_3d85a954a864cf",
+      "signal_type": "generic_product_signal",
+      "note": "品牌或具体商品名不足，已降级为普通商品媒体信号。"
+    },
+    {
+      "headline": "终于轮到它了！Supreme x Nike 联名新鞋曝光！",
+      "brand": "Nike",
+      "category": "商品趋势",
+      "audience": "成人/通用",
+      "scenarios": [],
+      "source": "QQ News",
+      "source_homepage": "https://news.qq.com",
+      "article_url": "",
+      "direct_url": "",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UjlmY0VXZG9fbzhrOXMxci1kb3UtazlLOUhTeWZEQmc3NDM2dklLMUM2MzFHcUt0SmZFaEdEUEVWVl9WUFZHZ1hVVkN5dDg3MGp5YjRn?oc=5",
+      "link_status": "google_news_fallback",
+      "published_at": "2026-12-22T09:11+08:00",
+      "published_date": "2026-12-22",
+      "image_url": "",
+      "image_source": "",
+      "image_source_url": "",
+      "verification": "media",
+      "source_tier": "tier_3",
+      "is_official": false,
+      "core_eligible": false,
+      "core_exclusion_reason": "editorial_score_below_core_threshold",
+      "event_family": "collaboration",
+      "query_groups": [
+        "brand",
+        "weekly_source_pool",
+        "brand_product"
+      ],
+      "discovered_by": [
+        "\"Nike\" (战略 OR 财报 OR 新品 OR 门店 OR 渠道 OR 中国市场 OR 签约 OR 联名)",
+        "\"Nike\" (新品 OR 新款 OR 发布 OR 首发 OR 上新 OR 跑鞋 OR 篮球鞋 OR 童鞋 OR 户外鞋)"
+      ],
+      "signal_id": "psg_c5b0ac11cae5d7",
+      "signal_type": "product_media_signal",
+      "keywords": [
+        "联名"
+      ],
+      "evidence": "终于轮到它了！Supreme x Nike 联名新鞋曝光！",
+      "note": "未识别到可核验的具体产品名，只作为媒体信号，不进入真实产品清单。"
+    }
+  ]
+}
