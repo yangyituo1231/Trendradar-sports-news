@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 05:06:28",
+  "generated_at": "2026-12-30 08:51:25",
   "source": "Open-Meteo",
   "regions": {
     "north": {
@@ -7,24 +7,24 @@
       "city": "Beijing",
       "days": [
         {
-          "date": "2026-12-29",
-          "weather": "晴",
-          "temp_max": 3.1,
-          "temp_min": -6.0,
-          "alert": ""
-        },
-        {
           "date": "2026-12-30",
           "weather": "阴",
-          "temp_max": 2.0,
-          "temp_min": -6.4,
+          "temp_max": 1.9,
+          "temp_min": -5.6,
           "alert": ""
         },
         {
           "date": "2026-12-31",
           "weather": "阴",
-          "temp_max": 1.6,
-          "temp_min": -10.6,
+          "temp_max": 0.2,
+          "temp_min": -11.0,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-01",
+          "weather": "晴",
+          "temp_max": -2.6,
+          "temp_min": -13.2,
           "alert": ""
         }
       ]
@@ -34,24 +34,24 @@
       "city": "Shanghai",
       "days": [
         {
-          "date": "2026-12-29",
-          "weather": "阴",
-          "temp_max": 10.5,
-          "temp_min": -0.4,
-          "alert": ""
-        },
-        {
           "date": "2026-12-30",
           "weather": "阴",
-          "temp_max": 13.8,
-          "temp_min": 3.9,
+          "temp_max": 13.5,
+          "temp_min": 4.1,
           "alert": ""
         },
         {
           "date": "2026-12-31",
           "weather": "小雨",
-          "temp_max": 11.7,
-          "temp_min": 3.7,
+          "temp_max": 12.5,
+          "temp_min": 3.2,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-01",
+          "weather": "阴",
+          "temp_max": 3.1,
+          "temp_min": -2.9,
           "alert": ""
         }
       ]
@@ -61,24 +61,24 @@
       "city": "Guangzhou",
       "days": [
         {
-          "date": "2026-12-29",
-          "weather": "阴",
-          "temp_max": 19.7,
-          "temp_min": 9.4,
-          "alert": ""
-        },
-        {
           "date": "2026-12-30",
-          "weather": "阴",
-          "temp_max": 22.1,
-          "temp_min": 11.0,
+          "weather": "小雨",
+          "temp_max": 20.1,
+          "temp_min": 13.2,
           "alert": ""
         },
         {
           "date": "2026-12-31",
-          "weather": "中雨",
-          "temp_max": 21.6,
-          "temp_min": 16.0,
+          "weather": "小雨",
+          "temp_max": 22.7,
+          "temp_min": 16.1,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-01",
+          "weather": "阴",
+          "temp_max": 16.1,
+          "temp_min": 13.0,
           "alert": ""
         }
       ]
@@ -88,24 +88,24 @@
       "city": "Chengdu",
       "days": [
         {
-          "date": "2026-12-29",
-          "weather": "阴",
-          "temp_max": 12.3,
-          "temp_min": 2.4,
-          "alert": ""
-        },
-        {
           "date": "2026-12-30",
           "weather": "阴",
-          "temp_max": 11.3,
-          "temp_min": 3.1,
+          "temp_max": 10.1,
+          "temp_min": 2.5,
           "alert": ""
         },
         {
           "date": "2026-12-31",
-          "weather": "阴",
-          "temp_max": 12.6,
-          "temp_min": 5.2,
+          "weather": "多云",
+          "temp_max": 11.9,
+          "temp_min": 4.0,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-01",
+          "weather": "小雨",
+          "temp_max": 10.2,
+          "temp_min": 3.2,
           "alert": ""
         }
       ]
@@ -115,24 +115,24 @@
       "city": "Xi'an",
       "days": [
         {
-          "date": "2026-12-29",
-          "weather": "阴",
-          "temp_max": 6.2,
-          "temp_min": -2.8,
-          "alert": ""
-        },
-        {
           "date": "2026-12-30",
-          "weather": "阴",
-          "temp_max": 5.5,
-          "temp_min": -3.2,
+          "weather": "多云",
+          "temp_max": 7.1,
+          "temp_min": -2.6,
           "alert": ""
         },
         {
           "date": "2026-12-31",
           "weather": "阴",
-          "temp_max": 6.5,
-          "temp_min": -0.5,
+          "temp_max": 6.0,
+          "temp_min": -0.8,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-01",
+          "weather": "阴",
+          "temp_max": 1.3,
+          "temp_min": -3.8,
           "alert": ""
         }
       ]
