@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 08:32:14",
+  "generated_at": "2026-12-31 04:02:28",
   "source": "Open-Meteo",
   "regions": {
     "north": {
@@ -10,21 +10,21 @@
           "date": "2026-12-31",
           "weather": "阴",
           "temp_max": 1.2,
-          "temp_min": -10.4,
+          "temp_min": -10.9,
           "alert": ""
         },
         {
           "date": "2027-01-01",
           "weather": "晴",
-          "temp_max": -2.5,
-          "temp_min": -13.0,
+          "temp_max": -2.7,
+          "temp_min": -12.9,
           "alert": ""
         },
         {
           "date": "2027-01-02",
-          "weather": "晴到多云",
-          "temp_max": 3.2,
-          "temp_min": -8.1,
+          "weather": "多云",
+          "temp_max": 2.9,
+          "temp_min": -9.0,
           "alert": ""
         }
       ]
@@ -37,21 +37,21 @@
           "date": "2026-12-31",
           "weather": "小雨",
           "temp_max": 12.3,
-          "temp_min": 3.2,
+          "temp_min": 3.5,
           "alert": ""
         },
         {
           "date": "2027-01-01",
           "weather": "阴",
-          "temp_max": 3.1,
-          "temp_min": -2.6,
+          "temp_max": 3.4,
+          "temp_min": -2.5,
           "alert": ""
         },
         {
           "date": "2027-01-02",
           "weather": "阴",
-          "temp_max": 5.0,
-          "temp_min": -3.6,
+          "temp_max": 5.2,
+          "temp_min": -3.5,
           "alert": ""
         }
       ]
@@ -63,22 +63,22 @@
         {
           "date": "2026-12-31",
           "weather": "小雨",
-          "temp_max": 24.4,
-          "temp_min": 15.6,
+          "temp_max": 24.3,
+          "temp_min": 15.3,
           "alert": ""
         },
         {
           "date": "2027-01-01",
           "weather": "阴",
-          "temp_max": 15.6,
-          "temp_min": 12.8,
+          "temp_max": 16.1,
+          "temp_min": 11.0,
           "alert": ""
         },
         {
           "date": "2027-01-02",
           "weather": "阴",
-          "temp_max": 14.7,
-          "temp_min": 10.7,
+          "temp_max": 14.0,
+          "temp_min": 9.6,
           "alert": ""
         }
       ]
@@ -90,22 +90,22 @@
         {
           "date": "2026-12-31",
           "weather": "阴",
-          "temp_max": 11.5,
-          "temp_min": 3.4,
+          "temp_max": 11.6,
+          "temp_min": 3.8,
           "alert": ""
         },
         {
           "date": "2027-01-01",
           "weather": "小雨",
-          "temp_max": 9.8,
-          "temp_min": 2.8,
+          "temp_max": 9.6,
+          "temp_min": 3.2,
           "alert": ""
         },
         {
           "date": "2027-01-02",
           "weather": "小雨",
-          "temp_max": 10.7,
-          "temp_min": 1.6,
+          "temp_max": 10.5,
+          "temp_min": 1.0,
           "alert": ""
         }
       ]
@@ -117,22 +117,22 @@
         {
           "date": "2026-12-31",
           "weather": "多云",
-          "temp_max": 6.6,
-          "temp_min": -0.5,
+          "temp_max": 6.5,
+          "temp_min": -0.9,
           "alert": ""
         },
         {
           "date": "2027-01-01",
           "weather": "阴",
-          "temp_max": 1.8,
-          "temp_min": -3.5,
+          "temp_max": 1.9,
+          "temp_min": -3.3,
           "alert": ""
         },
         {
           "date": "2027-01-02",
           "weather": "阴",
-          "temp_max": 5.9,
-          "temp_min": -2.1,
+          "temp_max": 5.8,
+          "temp_min": -2.3,
           "alert": ""
         }
       ]
