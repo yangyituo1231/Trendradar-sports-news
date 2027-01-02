@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 04:20:04",
+  "generated_at": "2027-01-02 08:50:27",
   "source": "Open-Meteo",
   "regions": {
     "north": {
@@ -7,24 +7,24 @@
       "city": "Beijing",
       "days": [
         {
-          "date": "2027-01-01",
-          "weather": "晴到多云",
-          "temp_max": -3.1,
-          "temp_min": -13.0,
-          "alert": ""
-        },
-        {
           "date": "2027-01-02",
-          "weather": "多云",
-          "temp_max": 2.4,
-          "temp_min": -9.2,
+          "weather": "晴到多云",
+          "temp_max": 3.1,
+          "temp_min": -5.1,
           "alert": ""
         },
         {
           "date": "2027-01-03",
           "weather": "晴到多云",
-          "temp_max": 4.7,
-          "temp_min": -7.1,
+          "temp_max": 4.6,
+          "temp_min": -6.5,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-04",
+          "weather": "晴到多云",
+          "temp_max": 0.9,
+          "temp_min": -5.7,
           "alert": ""
         }
       ]
@@ -34,24 +34,24 @@
       "city": "Shanghai",
       "days": [
         {
-          "date": "2027-01-01",
-          "weather": "阴",
-          "temp_max": 3.7,
-          "temp_min": -2.3,
-          "alert": ""
-        },
-        {
           "date": "2027-01-02",
           "weather": "阴",
-          "temp_max": 5.4,
-          "temp_min": -3.2,
+          "temp_max": 5.9,
+          "temp_min": -2.7,
           "alert": ""
         },
         {
           "date": "2027-01-03",
           "weather": "阴",
-          "temp_max": 7.3,
-          "temp_min": -2.3,
+          "temp_max": 7.4,
+          "temp_min": -1.9,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-04",
+          "weather": "阴",
+          "temp_max": 9.5,
+          "temp_min": -0.2,
           "alert": ""
         }
       ]
@@ -61,24 +61,24 @@
       "city": "Guangzhou",
       "days": [
         {
-          "date": "2027-01-01",
-          "weather": "阴",
-          "temp_max": 16.6,
-          "temp_min": 12.0,
-          "alert": ""
-        },
-        {
           "date": "2027-01-02",
           "weather": "阴",
-          "temp_max": 16.7,
-          "temp_min": 10.1,
+          "temp_max": 15.4,
+          "temp_min": 10.4,
           "alert": ""
         },
         {
           "date": "2027-01-03",
           "weather": "阴",
-          "temp_max": 17.7,
-          "temp_min": 7.5,
+          "temp_max": 17.6,
+          "temp_min": 7.9,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-04",
+          "weather": "阴",
+          "temp_max": 18.5,
+          "temp_min": 7.9,
           "alert": ""
         }
       ]
@@ -88,24 +88,24 @@
       "city": "Chengdu",
       "days": [
         {
-          "date": "2027-01-01",
-          "weather": "小雨",
-          "temp_max": 10.0,
-          "temp_min": 4.5,
-          "alert": ""
-        },
-        {
           "date": "2027-01-02",
           "weather": "小雨",
-          "temp_max": 10.6,
-          "temp_min": 1.8,
+          "temp_max": 10.2,
+          "temp_min": 1.5,
           "alert": ""
         },
         {
           "date": "2027-01-03",
           "weather": "阴",
-          "temp_max": 10.8,
-          "temp_min": 0.2,
+          "temp_max": 10.6,
+          "temp_min": 0.5,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-04",
+          "weather": "阴",
+          "temp_max": 12.1,
+          "temp_min": 1.2,
           "alert": ""
         }
       ]
@@ -115,24 +115,24 @@
       "city": "Xi'an",
       "days": [
         {
-          "date": "2027-01-01",
-          "weather": "阴",
-          "temp_max": 2.1,
-          "temp_min": -3.3,
-          "alert": ""
-        },
-        {
           "date": "2027-01-02",
           "weather": "阴",
-          "temp_max": 5.8,
-          "temp_min": -2.1,
+          "temp_max": 5.1,
+          "temp_min": -2.3,
           "alert": ""
         },
         {
           "date": "2027-01-03",
-          "weather": "阴",
+          "weather": "多云",
           "temp_max": 6.5,
-          "temp_min": -3.3,
+          "temp_min": -3.5,
+          "alert": ""
+        },
+        {
+          "date": "2027-01-04",
+          "weather": "阴",
+          "temp_max": 6.4,
+          "temp_min": -1.5,
           "alert": ""
         }
       ]
